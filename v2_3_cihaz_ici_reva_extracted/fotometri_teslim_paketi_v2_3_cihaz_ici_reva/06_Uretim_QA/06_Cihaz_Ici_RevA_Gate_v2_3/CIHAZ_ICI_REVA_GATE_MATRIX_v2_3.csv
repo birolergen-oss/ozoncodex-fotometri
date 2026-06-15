@@ -1,0 +1,10 @@
+Gate_ID,Baslik,Kosul,Durum,Bloklayici
+GATE-MECH-001,Cihaz ici hacim referansi,360 x 220 x 245 mm ic hacim kabul edildi,PASS,No
+GATE-MECH-002,Fotometri modul rezervi,180 x 75 x 75 mm rezerv ayrildi,PASS,No
+GATE-MECH-003,Bracket brief,190 x 85 x 3 mm bracket tanimlandi,PASS,No
+GATE-MECH-004,Hortum/egzoz akisi,O3 giris -> koruma -> hucre -> destroyer -> egzoz tanimli,PASS,No
+GATE-PCB-001,PCB routing,Gercek routing tamamlanmali,OPEN,Yes
+GATE-PCB-002,DRC/ERC,Temiz DRC/ERC raporu alinmali,OPEN,Yes
+GATE-PCB-003,Uretim ciktilari,Gerber/drill/BOM/pick-place guncellenmeli,OPEN,Yes
+GATE-TEST-001,EVT test,Gercek donanim uzerinde test loglari alinmali,OPEN,Yes
+GATE-CAD-001,CAD blok model,Rev-A blok CAD model uretilmeli,OPEN,No

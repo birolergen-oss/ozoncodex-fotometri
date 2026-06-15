@@ -1,0 +1,10 @@
+﻿ID,Oncelik,Sorumlu,Is, Kabul_Kriteri,Durum
+REV-B-001,P0,Sistem,Uzun mekanik hucre + ayrik kontrol PCB mimarisini koru,Mimari dokumanlarda tek karar olarak yer alir,KAPANDI
+REV-B-002,P0,Mekanik tasarimci,250-350 mm fiziksel hucre CAD taslagi hazirla,STEP/DXF ve montaj delikleri hazir; O-ring/preamp yuvasi/UV kablo/gaz port detaylandirildi (v2.7 KONSOLIDE),"ILERLEMEDE - v2.7 KONSOLIDE detaylandirma tamamlandi, O-ring seri no ve fitting tedariki acik"
+REV-B-003,P0,Optik tasarimci,0.6 mm Gate A3 aktif optik yol/cuvette gap icin optik eksen tasarla,UV kaynak ve dedektor hizasi tanimli; 0.6 mm shim yontemi secildi,KAPANDI - Gate A3
+REV-B-004,P0,Donanimci,TIA/preamp konumunu kesinlestir,Tercih optik hucreye yakin kucuk preamp karti - TIA_KONUM_KARARI_v2_7.md ile onaylandi,KAPANDI
+REV-B-005,P0,PCB tasarimci,Uzun hucre arayuzune gore yeni PCB sematik/layout hazirla,ERC/DRC temiz KiCad tasarimi,"ILERLEMEDE - KiCad sematik giris rehberi + net listesi (42 net, 30 bilesen) hazirlandi (KICAD_SEMATIK_GIRIS_REHBERI_v2_7_konsolide.md). PCB tasarimci sematigi KiCad'da girip ERC calistiracak. Acik: U_UVDRV IC secimi."
+REV-B-006,P0,Guvenlik,Ozon destructor/tahliye ve kacak interlocklarini tanimla,Guvenlik sinyalleri PCB_IO_GEREKSINIM_TABLOSU_v2_7.csv'de tanimli; firmware T/P/debi kompanzasyonu Gate B1 ile zorunlu yapildi (35/35 PASS),KAPANDI - Gate B1 (firmware) / PCB pinout tanimli
+REV-B-007,P0,Test,0.4/0.6/0.8 mm aktif yol dogrulama test planini uygula; 1.0 mm doyum siniri kontrolu yap,0.6 mm ana hedef bench veriyle dogrulandi,OPEN
+
+

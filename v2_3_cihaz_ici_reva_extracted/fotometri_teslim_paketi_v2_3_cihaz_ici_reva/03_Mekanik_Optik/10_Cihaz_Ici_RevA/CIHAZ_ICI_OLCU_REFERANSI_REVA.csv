@@ -1,0 +1,27 @@
+Kategori,Parametre,Deger,Birim,Not
+Ana cihaz,Dis en,420,mm,Referans kasa
+Ana cihaz,Dis yukseklik,285,mm,Referans kasa
+Ana cihaz,Dis derinlik,315,mm,Referans kasa
+Ana cihaz,Ic kullanilabilir en,360,mm,Rev-A hacim
+Ana cihaz,Ic kullanilabilir yukseklik,220,mm,Rev-A hacim
+Ana cihaz,Ic kullanilabilir derinlik,245,mm,Rev-A hacim
+Ana cihaz,On panel egimi,8,derece,Ergonomi referansi
+Ana cihaz,Kasa et kalinligi,3,mm,ABS/PC varsayimi
+Fotometri modul,Toplam rezerv en,180,mm,Cihaz ici modul
+Fotometri modul,Toplam rezerv yukseklik,75,mm,Cihaz ici modul
+Fotometri modul,Toplam rezerv derinlik,75,mm,Cihaz ici modul
+Fotometri modul,Bracket en,190,mm,Tasiyici plaka
+Fotometri modul,Bracket derinlik,85,mm,Tasiyici plaka
+Fotometri modul,Bracket kalinlik,3,mm,Aluminyum/sert plastik
+Optik hucre,Hucre govde uzunluk,90,mm,Rev-A
+Optik hucre,Hucre govde en,35,mm,Rev-A
+Optik hucre,Hucre govde yukseklik,35,mm,Rev-A
+Optik hucre,Ana aktif optik yol,2,mm,0.1-80 araligi icin
+Optik hucre,Opsiyonel ikinci yol,10,mm,Dusuk aralik/hassasiyet opsiyonu
+Gaz hatti,Gaz kanali capi,4,mm,Ic kanal
+Gaz hatti,Hortum dis cap uyumu,6,mm,Push-in fitting uyumu
+Mekanik bosluk,Hucre cevresi servis boslugu,20,mm,Minimum
+Mekanik bosluk,Fitting cikis boslugu,40,mm,Minimum hedef
+Mekanik bosluk,Hortum donus radiusu,35,mm,R25-R35 araligi
+Mekanik bosluk,Modul sokme boslugu,50,mm,Minimum
+EMC/gurultu,Analog-HV/guc mesafesi,80,mm,Tercih edilen minimum

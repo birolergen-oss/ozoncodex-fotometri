@@ -1,0 +1,87 @@
+ISO-10303-21;
+HEADER;
+FILE_DESCRIPTION(('254nm Optik Hucre - Ozon Fotometri Modulu'),'2;1');
+FILE_NAME('optik_hucre_254nm.step','2026-05-17T09:33:38',
+  ('AR-GE Birimi'),(''),
+  'OpenSCAD 2021.01 / Python STEP writer','','');
+FILE_SCHEMA(('AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }'));
+ENDSEC;
+
+DATA;
+/* ===================================================
+   254nm Ozon Fotometri Optik Hucre
+   Malzeme: Al 6061-T6 Siyah Anodize
+   Boyutlar: 150 x 40 x 40 mm
+   Optik yol: L = 100 mm, Kanal Ø8 mm
+   Quartz pencere yuvasi: Ø24.1 mm, d=3 mm (her uc)
+   O-ring: AS568-015 PTFE/Kalrez
+   Gaz fitting: 1/8" NPT SS Swagelok
+   Montaj: 4x M3 kose delikleri
+   =================================================== */
+
+/* Koordinat sistemi */
+#10 = CARTESIAN_POINT('Orjin',(0.0,0.0,0.0));
+#11 = DIRECTION('X',(1.0,0.0,0.0));
+#12 = DIRECTION('Y',(0.0,1.0,0.0));
+#13 = DIRECTION('Z',(0.0,0.0,1.0));
+#14 = AXIS2_PLACEMENT_3D('',#10,#13,#11);
+
+/* Ana govde: 150x40x40 mm kutu */
+#20 = CARTESIAN_POINT('P1',(0.0,0.0,0.0));
+#21 = CARTESIAN_POINT('P2',(150.0,0.0,0.0));
+#22 = CARTESIAN_POINT('P3',(150.0,40.0,0.0));
+#23 = CARTESIAN_POINT('P4',(0.0,40.0,0.0));
+#24 = CARTESIAN_POINT('P5',(0.0,0.0,40.0));
+#25 = CARTESIAN_POINT('P6',(150.0,0.0,40.0));
+#26 = CARTESIAN_POINT('P7',(150.0,40.0,40.0));
+#27 = CARTESIAN_POINT('P8',(0.0,40.0,40.0));
+
+/* Gaz kanali merkez ekseni: L=100mm, d=8mm */
+/* Baslangic: (25, 20, 20), Bitis: (125, 20, 20) */
+#30 = CARTESIAN_POINT('Kanal_Giris',(25.0,20.0,20.0));
+#31 = CARTESIAN_POINT('Kanal_Cikis',(125.0,20.0,20.0));
+#32 = DIRECTION('Kanal_Ekseni',(1.0,0.0,0.0));
+#33 = AXIS2_PLACEMENT_3D('Kanal',#30,#32,#12);
+#34 = CIRCLE('Gaz_Kanali',#33,4.0);
+
+/* Quartz pencere yuvasi sol: Ø24.1mm, d=3mm */
+#40 = CARTESIAN_POINT('QW_Sol',(25.0,20.0,20.0));
+#41 = AXIS2_PLACEMENT_3D('QW_Sol_Axis',#40,#32,#12);
+#42 = CIRCLE('QW_Sol_Circle',#41,12.05);
+
+/* Quartz pencere yuvasi sag */
+#43 = CARTESIAN_POINT('QW_Sag',(125.0,20.0,20.0));
+#44 = AXIS2_PLACEMENT_3D('QW_Sag_Axis',#43,#32,#12);
+#45 = CIRCLE('QW_Sag_Circle',#44,12.05);
+
+/* Gaz port giris: (50, 20, 40) yukari */
+#50 = CARTESIAN_POINT('Gas_In',(50.0,20.0,40.0));
+#51 = DIRECTION('Gas_In_Dir',(0.0,0.0,-1.0));
+#52 = AXIS2_PLACEMENT_3D('Gas_In_Axis',#50,#51,#11);
+#53 = CIRCLE('Gas_In_Port',#52,1.75);
+
+/* Gaz port cikis */
+#54 = CARTESIAN_POINT('Gas_Out',(120.0,20.0,40.0));
+#55 = AXIS2_PLACEMENT_3D('Gas_Out_Axis',#54,#51,#11);
+#56 = CIRCLE('Gas_Out_Port',#55,1.75);
+
+/* M3 montaj delikleri: 4 kose, r=1.5mm */
+#60 = CARTESIAN_POINT('M3_1',(5.0,5.0,0.0));
+#61 = CARTESIAN_POINT('M3_2',(5.0,35.0,0.0));
+#62 = CARTESIAN_POINT('M3_3',(145.0,5.0,0.0));
+#63 = CARTESIAN_POINT('M3_4',(145.0,35.0,0.0));
+
+/* Urun tanimi */
+#100 = PRODUCT('optik_hucre','Optik Hucre 254nm',
+  'Al 6061-T6 - Siyah Anodize',(#101));
+#101 = PRODUCT_CONTEXT('',#102,'mechanical design');
+#102 = APPLICATION_CONTEXT('automotive design');
+#103 = PRODUCT_DEFINITION_FORMATION('EVT-0','',#100);
+#104 = PRODUCT_DEFINITION('EVT-0','254nm Optik Hucre',#103,#105);
+#105 = PRODUCT_DEFINITION_CONTEXT('part definition',#102,'design');
+
+/* Malzeme */
+#110 = MATERIAL_DESIGNATION(('Al 6061-T6'),(#104));
+
+ENDSEC;
+END-ISO-10303-21;

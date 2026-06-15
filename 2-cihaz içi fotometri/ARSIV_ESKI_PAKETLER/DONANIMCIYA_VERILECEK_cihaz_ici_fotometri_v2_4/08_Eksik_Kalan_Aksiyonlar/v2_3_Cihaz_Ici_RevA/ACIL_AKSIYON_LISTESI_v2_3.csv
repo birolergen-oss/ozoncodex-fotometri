@@ -1,0 +1,9 @@
+ID,Aksiyon,Alan,Sahip,Oncelik,Durum,Kapanis_Kriteri
+A-001,Cihaz ici Rev-A blok CAD modelini hazirla,Mekanik,3D modelci,P0,OPEN,Blok modelde fotometri/bracket/hortum/destroyer/fan gosterilecek
+A-002,Optik hucre 2 mm ana yol ve 10 mm opsiyonlu yol icin CAD detayi hazirla,Mekanik/Optik,3D modelci,P0,OPEN,90 x 35 x 35 mm hucre modeli Rev-A olculere uygun olacak
+A-003,Bracket montaj delikleri ve servis bosluklarini ciz,Mekanik,3D modelci,P0,OPEN,4 x M3 ve servis bosluklari CAD'de gosterilecek
+A-004,Hortum guzergahi ve egzoz/destroyer yerlesimini ciz,Pnomatik/Mekanik,3D modelci,P0,OPEN,R25-R35 hortum radiusu ve arka egzoz gosterilecek
+A-005,PCB unassigned pad/net sorunlarini kapat,PCB,PCB tasarimci,P0,OPEN,Unassigned pad listesi sifir olacak
+A-006,PCB DRC/ERC temizligi yap,PCB,PCB tasarimci,P0,OPEN,Temiz DRC ve ERC raporu alinacak
+A-007,Gerber/drill/BOM/pick-place ciktilarini yenile,PCB,PCB tasarimci,P0,OPEN,Fab handoff klasoru guncellenecek
+A-008,EVT donanim testlerini planla,Test/QA,Test sorumlusu,P1,OPEN,EVT acceptance test loglari hazirlanacak

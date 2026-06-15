@@ -1,0 +1,8 @@
+Test,Fixture ready,Script ready,Physical hardware needed,Acceptance
+Power rail check,YES,YES,YES,3V3_A/D within +/-5%
+TIA dark offset,YES,YES,YES,<5 mV target
+ADC noise,YES,YES,YES,RMS threshold per DVT
+UV zero absorbance,YES,YES,YES,A < 0.005
+Span gas,YES,YES,YES,+/-10% EVT
+HV noise,YES,YES,YES,No false alarm/no saturation
+8h drift,YES,YES,YES,<3% after warm-up

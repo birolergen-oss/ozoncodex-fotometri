@@ -1,0 +1,9 @@
+Konnektör,Pin,Sinyal,Yön,Seviye,Kablo/EMC notu
+J1,1,+12V_IN,Giriş,12 VDC,GND ile burmalı çift
+J1,2,GND_PWR,-,0 V,Güç dönüşü
+J1,3,UART_TX,Çıkış,3.3 V TTL,Seri direnç + ESD footprint
+J1,4,UART_RX,Giriş,3.3 V TTL,Seri direnç + ESD footprint
+J1,5,ALARM_N,Çıkış,Open-drain,Ana kart pull-up kullanır
+J1,6,MOD_EN,Giriş,3.3 V TTL,Default durum belirlenmeli
+J1,7,CAL_IN,Giriş,3.3 V TTL,Debounce + ESD
+J1,8,CHASSIS,-,Şase,Kablo ekranı/metal gövde

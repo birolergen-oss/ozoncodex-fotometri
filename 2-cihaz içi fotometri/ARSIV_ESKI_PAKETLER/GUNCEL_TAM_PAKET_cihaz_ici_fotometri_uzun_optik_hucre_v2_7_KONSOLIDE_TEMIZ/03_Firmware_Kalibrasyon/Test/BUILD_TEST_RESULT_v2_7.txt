@@ -1,0 +1,59 @@
+﻿GATE B1 TESTÄ° (REV-B-006) â€” 35 PASS / 0 FAIL
+Tarih: 2026-06-14
+AraÃ§: gcc (host build, stub HAL)
+Versiyon: v2.7
+
+DEÄžÄ°ÅžÄ°KLÄ°K Ã–ZETÄ° â€” T/P/Debi Kompanzasyonu ZORUNLU
+
+1. AdcPkt_t struct'Ä±na eklendi:
+   - pressure_kpa (basÄ±nÃ§, kPa)
+   - flow_ml_min (debi, mL/dak)
+
+2. PhotoResult_t struct'Ä±na eklendi:
+   - pressure_kpa, flow_ml_min (passthrough)
+   - ug_ml_norm (T/P normalize edilmiÅŸ Ã§Ä±ktÄ±)
+
+3. PhotoStatus_t'ye yeni durumlar:
+   - PS_NO_PRESSURE  (8) â€” basÄ±nÃ§ sensÃ¶rÃ¼ yok/aralÄ±k dÄ±ÅŸÄ±
+   - PS_NO_FLOW      (9) â€” debi sensÃ¶rÃ¼ yok/arÄ±zalÄ±
+   - PS_FLOW_FAULT  (10) â€” debi FLOW_MIN_ML_MIN altÄ±nda
+
+4. Yeni eÅŸik sabitleri:
+   - PRESSURE_MIN_KPA=50, PRESSURE_MAX_KPA=150, PRESSURE_FAULT_KPA=0
+   - FLOW_MIN_ML_MIN=50, FLOW_MAX_ML_MIN=2000, FLOW_FAULT_ML_MIN=0
+
+5. photo_calc() iÃ§inde:
+   - BasÄ±nÃ§ kompanzasyonu artÄ±k AKTÄ°F (eskiden yorum satÄ±rÄ±ndaydÄ±):
+     corr_P = P0_KPA / pressure_kpa  (geÃ§erliyse)
+   - Debi doÄŸrulama eklendi (FLOW_OK mantÄ±ÄŸÄ±)
+   - Durum Ã¶nceliÄŸi: FAULT/SATURATED > FLOW_FAULT > NO_FLOW >
+     NO_PRESSURE > LOW_SIG/LAMP_WARN/OK
+
+6. CAL_MAGIC: "O3M6" â†’ "O3M7" (Flash silinmeli!)
+   CAL_VERSION: 0x0006 â†’ 0x0007
+
+7. UART CSV log geniÅŸletildi:
+   tick_ms,adc_ref,adc_meas,v0_mV,v_mV,ln_ratio,
+   ug_ml,ug_ml_norm,ppm,temp_C,pressure_kPa,flow_mlmin,k,span,status
+
+TEST SONUÃ‡LARI (35/35 PASS):
+T01-T08: v2.4 testleri (regresyon) â€” hepsi PASS, P/Flow nominal
+         deÄŸerlerle (101.3 kPa, 250 mL/dak) gÃ¼ncellendi
+T09: BasÄ±nÃ§=0 â†’ PS_NO_PRESSURE, Ã¶lÃ§Ã¼m devam ediyor
+T10: BasÄ±nÃ§=200kPa (aralÄ±k dÄ±ÅŸÄ±) â†’ PS_NO_PRESSURE
+T11: Debi=0 â†’ PS_NO_FLOW
+T12: Debi=30mL/dak (FLOW_MIN=50 altÄ±) â†’ PS_FLOW_FAULT
+T13: ug_ml_norm == ug_ml (geÃ§erli sensÃ¶rlerle tutarlÄ±)
+T14: Nominal koÅŸullarda PS_OK korunuyor (regresyon)
+
+Ã–NEMLÄ° â€” DONANIM ENTEGRASYONU Ä°Ã‡Ä°N AÃ‡IK:
+- BasÄ±nÃ§ sensÃ¶rÃ¼: BMP388 veya eÅŸdeÄŸer, I2C, ana PCB'ye eklenecek
+  (PCB_ELEKTRONIK_REV_B_ETKI_NOTU_v2_6.md â€” "BasÄ±nÃ§ sensÃ¶rÃ¼ giriÅŸi
+  zorunlu/ana opsiyon" â†’ bu firmware gÃ¼ncellemesiyle ZORUNLU oldu)
+- Debi sensÃ¶rÃ¼: FLOW_OK dijital giriÅŸi veya analog debi sensÃ¶rÃ¼
+  ADC kanalÄ± â€” donanÄ±m seÃ§imi PCB yeniden yerleÅŸiminde (REV-B-005)
+  netleÅŸecek
+- ADC_Task'Ä±n AdcPkt_t doldurma mantÄ±ÄŸÄ± bu iki yeni alanÄ±
+  okuyacak ÅŸekilde gÃ¼ncellenecek (henÃ¼z stub)
+
+

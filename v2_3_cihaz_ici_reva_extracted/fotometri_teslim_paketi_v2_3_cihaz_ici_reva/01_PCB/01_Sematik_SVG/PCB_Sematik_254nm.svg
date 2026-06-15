@@ -1,0 +1,467 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 960" width="1200" height="960" font-family="Arial,sans-serif" font-size="9">
+<rect width="1200" height="960" fill="white"/>
+<defs>
+<marker id="a" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto">
+  <path d="M0,0 L7,3.5 L0,7 Z" fill="#000"/>
+</marker>
+<marker id="ab" markerWidth="7" markerHeight="7" refX="3.5" refY="3.5" orient="auto">
+  <path d="M7,0 L0,3.5 L7,7 Z" fill="#000"/>
+</marker>
+</defs>
+
+<!-- ═══ BAŞLIK BLOĞU ═══ -->
+<rect x="0" y="880" width="1200" height="80" fill="white" stroke="#000" stroke-width="1"/>
+<line x1="0" y1="898" x2="1200" y2="898" stroke="#000" stroke-width="0.5"/>
+<line x1="720" y1="898" x2="720" y2="960" stroke="#000" stroke-width="0.5"/>
+<line x1="920" y1="898" x2="920" y2="960" stroke="#000" stroke-width="0.5"/>
+<line x1="720" y1="929" x2="1200" y2="929" stroke="#000" stroke-width="0.5"/>
+<text x="8" y="892" font-size="12" font-weight="bold">254 nm OZON FOTOMETRİ MODÜLÜ — PCB ŞEMATİĞİ v1.0</text>
+<text x="8" y="912" font-size="8.5">MCU: STM32G431CBU6 (Cortex-M4 FPU, 170MHz) | Opamp: OPA2188AIDR dual TIA | Dedektör: Hamamatsu S12742-254 × 2</text>
+<text x="8" y="926" font-size="8.5">Güç: 12V DC giriş → LT3042 (3.3V analog) + AP2112K (3.3V dijital) | Ekran: SSD1306 128×64 OLED I2C</text>
+<text x="8" y="940" font-size="8.5">Çıkış: UART (STM32 entegrasyon) + 0–10V analog (DAC+OpAmp) | Alarm: ALARM_N aktif-düşük GPIO</text>
+<text x="8" y="954" font-size="8.5">Referans: AR-GE Birimi | Tarih: 2026-05-15 | Doküman: FM-SCH-002-254nm | Revizyon: EVT-0</text>
+<text x="728" y="914" font-size="8.5">Hazırlayan: AR-GE</text>
+<text x="928" y="914" font-size="8.5">Ölçek: Ölçeksiz</text>
+<text x="728" y="946" font-size="8.5">Onay: _____________</text>
+<text x="928" y="946" font-size="8.5">Doküman No: FM-SCH-002</text>
+
+<!-- ════════════════════════════════════════════════════
+     BLOK A — GÜÇ GİRİŞİ ve REGÜLASYON
+════════════════════════════════════════════════════ -->
+<text x="20" y="22" font-size="10" font-weight="bold" fill="#1E4E8C">BLOK A — GÜÇ GİRİŞİ ve REGÜLASYON</text>
+
+<!-- J1 Ana Konektör -->
+<rect x="20" y="30" width="85" height="140" rx="3" fill="white" stroke="#000" stroke-width="1.2"/>
+<text x="62" y="44" text-anchor="middle" font-weight="bold">J1</text>
+<text x="62" y="56" text-anchor="middle" font-size="8">Molex 8-pin</text>
+<text x="25" y="72" font-size="7.5" fill="#cc0000">1: +12V_IN</text>
+<text x="25" y="85" font-size="7.5">2: GND_PWR</text>
+<text x="25" y="98" font-size="7.5" fill="#0066cc">3: UART1_TX</text>
+<text x="25" y="111" font-size="7.5" fill="#0066cc">4: UART1_RX</text>
+<text x="25" y="124" font-size="7.5" fill="#cc6600">5: ALARM_N</text>
+<text x="25" y="137" font-size="7.5" fill="#006600">6: MOD_EN</text>
+<text x="25" y="150" font-size="7.5" fill="#555">7: GND_REF</text>
+<text x="25" y="163" font-size="7.5" fill="#555">8: RESERVED</text>
+
+<!-- J1 çıkış hatları -->
+<line x1="105" y1="69" x2="145" y2="69" stroke="#cc0000" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="105" y1="82" x2="145" y2="82" stroke="#000" stroke-width="1.2" marker-end="url(#a)"/>
+
+<!-- TVS D1 -->
+<rect x="145" y="62" width="32" height="14" rx="2" fill="#fff8cc" stroke="#cc8800" stroke-width="0.8"/>
+<text x="161" y="72" text-anchor="middle" font-size="7" fill="#cc8800">D1 TVS</text>
+<line x1="177" y1="69" x2="210" y2="69" stroke="#cc0000" stroke-width="1.5"/>
+
+<!-- F1 Polyfuse -->
+<rect x="210" y="62" width="32" height="14" rx="2" fill="#fff8cc" stroke="#cc8800" stroke-width="0.8"/>
+<text x="226" y="72" text-anchor="middle" font-size="7" fill="#cc8800">F1 500mA</text>
+<line x1="242" y1="69" x2="275" y2="69" stroke="#cc0000" stroke-width="1.5"/>
+
+<!-- L1 Ferrite Bead -->
+<rect x="275" y="62" width="30" height="14" rx="2" fill="#e8e8ff" stroke="#3C3489" stroke-width="0.8"/>
+<text x="290" y="72" text-anchor="middle" font-size="7" fill="#3C3489">L1 FB</text>
+<line x1="305" y1="69" x2="345" y2="69" stroke="#cc0000" stroke-width="1.5"/>
+
+<!-- U3 LT3042 — Analog LDO -->
+<rect x="345" y="50" width="80" height="60" rx="4" fill="#E1F5EE" stroke="#0F6E56" stroke-width="1.2"/>
+<text x="385" y="68" text-anchor="middle" font-weight="bold" fill="#0F6E56">U3 LT3042</text>
+<text x="385" y="80" text-anchor="middle" font-size="8" fill="#0F6E56">3.3V Analog</text>
+<text x="385" y="92" text-anchor="middle" font-size="7" fill="#555">0.8µV gürültü</text>
+<text x="385" y="104" text-anchor="middle" font-size="7" fill="#555">200mA max</text>
+<!-- Giriş -->
+<line x1="345" y1="69" x2="320" y2="69" stroke="#cc0000" stroke-width="1.5"/>
+<!-- GND -->
+<line x1="385" y1="110" x2="385" y2="125" stroke="#000" stroke-width="1"/>
+<line x1="375" y1="125" x2="395" y2="125" stroke="#000" stroke-width="1.5"/>
+<text x="385" y="135" text-anchor="middle" font-size="8">GND_A</text>
+<!-- Çıkış +3.3V_A -->
+<line x1="425" y1="69" x2="480" y2="69" stroke="#006600" stroke-width="1.5"/>
+<text x="483" y="72" font-size="8.5" fill="#006600" font-weight="bold">+3.3V_A</text>
+<!-- Bypass caps -->
+<rect x="430" y="50" width="18" height="10" rx="1" fill="white" stroke="#555" stroke-width="0.6"/>
+<text x="439" y="58" text-anchor="middle" font-size="6.5">10µF</text>
+<rect x="452" y="50" width="18" height="10" rx="1" fill="white" stroke="#555" stroke-width="0.6"/>
+<text x="461" y="58" text-anchor="middle" font-size="6.5">100nF</text>
+
+<!-- U4 AP2112K — Dijital LDO -->
+<rect x="345" y="140" width="80" height="55" rx="4" fill="#E6F1FB" stroke="#185FA5" stroke-width="1.2"/>
+<text x="385" y="158" text-anchor="middle" font-weight="bold" fill="#185FA5">U4 AP2112K</text>
+<text x="385" y="170" text-anchor="middle" font-size="8" fill="#185FA5">3.3V Dijital</text>
+<text x="385" y="182" text-anchor="middle" font-size="7" fill="#555">600mA max</text>
+<!-- Giriş (12V hattından) -->
+<line x1="320" y1="69" x2="320" y2="167" stroke="#cc0000" stroke-width="1.2"/>
+<line x1="320" y1="167" x2="345" y2="167" stroke="#cc0000" stroke-width="1.2"/>
+<!-- GND -->
+<line x1="385" y1="195" x2="385" y2="210" stroke="#000" stroke-width="1"/>
+<line x1="375" y1="210" x2="395" y2="210" stroke="#000" stroke-width="1.5"/>
+<!-- Çıkış +3.3V_D -->
+<line x1="425" y1="167" x2="480" y2="167" stroke="#185FA5" stroke-width="1.5"/>
+<text x="483" y="170" font-size="8.5" fill="#185FA5" font-weight="bold">+3.3V_D</text>
+
+<!-- GND şin hattı -->
+<line x1="145" y1="82" x2="145" y2="230" stroke="#000" stroke-width="1"/>
+<line x1="145" y1="230" x2="560" y2="230" stroke="#000" stroke-width="1"/>
+<text x="350" y="243" text-anchor="middle" font-size="8.5" font-weight="bold">GND (Analog+Dijital — tek noktada birleşir, ferrite bead ile ayrılır)</text>
+
+<!-- ════════════════════════════════════════════════════
+     BLOK B — TIA REFERANS KANALI (Kanal A)
+════════════════════════════════════════════════════ -->
+<text x="20" y="275" font-size="10" font-weight="bold" fill="#0F6E56">BLOK B — TIA REFERANS KANALI (Kanal A — I₀ ölçümü)</text>
+
+<!-- PD-REF Sembol -->
+<g transform="translate(25,290)">
+  <circle cx="28" cy="28" r="20" fill="none" stroke="#000" stroke-width="1.2"/>
+  <polygon points="18,16 38,28 18,40" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8"/>
+  <line x1="24" y1="12" x2="18" y2="5" stroke="#EF9F27" stroke-width="1.2"/>
+  <line x1="30" y1="9"  x2="24" y2="2" stroke="#EF9F27" stroke-width="1.2"/>
+  <text x="28" y="62" text-anchor="middle" font-weight="bold" font-size="8">D1 PD-REF</text>
+  <text x="28" y="73" text-anchor="middle" font-size="7">S12742-254</text>
+  <text x="28" y="83" text-anchor="middle" font-size="7" fill="#555">254 nm</text>
+  <!-- Katot (→ TIA − girişi) -->
+  <line x1="48" y1="28" x2="72" y2="28" stroke="#000" stroke-width="1.2"/>
+  <!-- Anot (→ GND) -->
+  <line x1="8"  y1="28" x2="-5"  y2="28" stroke="#000" stroke-width="1"/>
+  <line x1="-5" y1="28" x2="-5"  y2="85" stroke="#000" stroke-width="1"/>
+  <line x1="-13" y1="85" x2="3"  y2="85" stroke="#000" stroke-width="1.5"/>
+</g>
+<!-- Guard ring notu -->
+<rect x="20" y="378" width="90" height="22" rx="2" fill="#FCEBEB" stroke="#A32D2D" stroke-width="0.8"/>
+<text x="65" y="391" text-anchor="middle" font-size="7.5" fill="#A32D2D">⚠ GUARD RING</text>
+<text x="65" y="400" text-anchor="middle" font-size="6.5" fill="#A32D2D">TIA − giriş etrafı</text>
+
+<!-- OPA2188 U2A -->
+<g transform="translate(135,285)">
+  <polygon points="0,0 0,68 54,34" fill="white" stroke="#000" stroke-width="1.2"/>
+  <text x="18" y="28" font-weight="bold" font-size="8">U2A</text>
+  <text x="18" y="40" font-size="7.5">OPA2188</text>
+  <!-- − giriş -->
+  <line x1="-38" y1="20" x2="0" y2="20" stroke="#000" stroke-width="1.2"/>
+  <text x="-4" y="18" font-size="10" text-anchor="end">−</text>
+  <!-- + giriş → 10kΩ → GND -->
+  <line x1="-38" y1="48" x2="0"  y2="48" stroke="#000" stroke-width="1"/>
+  <text x="-4" y="46" font-size="10" text-anchor="end">+</text>
+  <line x1="-38" y1="48" x2="-38" y2="85" stroke="#000" stroke-width="1"/>
+  <rect x="-50" y="85" width="24" height="13" rx="1" fill="white" stroke="#555" stroke-width="0.7"/>
+  <text x="-38" y="95" text-anchor="middle" font-size="7">R1 10kΩ</text>
+  <line x1="-38" y1="98" x2="-38" y2="112" stroke="#000" stroke-width="1"/>
+  <line x1="-46" y1="112" x2="-30" y2="112" stroke="#000" stroke-width="1.5"/>
+  <!-- Çıkış -->
+  <line x1="54" y1="34" x2="95" y2="34" stroke="#000" stroke-width="1.2"/>
+  <!-- Besleme -->
+  <line x1="27" y1="0"  x2="27" y2="-14" stroke="#006600" stroke-width="0.8"/>
+  <text x="27" y="-16" text-anchor="middle" font-size="7" fill="#006600">+3.3V_A</text>
+  <line x1="27" y1="68" x2="27" y2="80" stroke="#000" stroke-width="0.8"/>
+  <line x1="18" y1="80" x2="36" y2="80" stroke="#000" stroke-width="1.2"/>
+</g>
+
+<!-- Rf1 geri besleme -->
+<line x1="230" y1="285" x2="230" y2="309" stroke="#000" stroke-width="1"/>
+<rect x="218" y="254" width="24" height="14" rx="2" fill="white" stroke="#000" stroke-width="1"/>
+<text x="230" y="262" text-anchor="middle" font-size="7.5" font-weight="bold">Rf1</text>
+<text x="230" y="273" text-anchor="middle" font-size="6.5">10MΩ 0.1%</text>
+<line x1="230" y1="254" x2="230" y2="240" stroke="#000" stroke-width="1"/>
+<line x1="135" y1="240" x2="230" y2="240" stroke="#000" stroke-width="1"/>
+<line x1="135" y1="240" x2="135" y2="305" stroke="#000" stroke-width="1"/>
+<line x1="97" y1="318" x2="97" y2="305" stroke="#000" stroke-width="1"/>
+<line x1="97" y1="305" x2="135" y2="305" stroke="#000" stroke-width="1"/>
+
+<!-- Cf1 paralel Rf1 -->
+<rect x="246" y="254" width="16" height="14" rx="1" fill="#EEEDF8" stroke="#3C3489" stroke-width="0.8"/>
+<text x="254" y="264" text-anchor="middle" font-size="6.5" fill="#3C3489">Cf1 10pF</text>
+<line x1="246" y1="261" x2="242" y2="261" stroke="#3C3489" stroke-width="0.7"/>
+<line x1="262" y1="261" x2="270" y2="261" stroke="#3C3489" stroke-width="0.7"/>
+<line x1="270" y1="261" x2="270" y2="240" stroke="#3C3489" stroke-width="0.7"/>
+<line x1="230" y1="240" x2="270" y2="240" stroke="#3C3489" stroke-width="0.7"/>
+
+<!-- ADC filtre Kanal A -->
+<line x1="230" y1="319" x2="310" y2="319" stroke="#000" stroke-width="1.2"/>
+<rect x="310" y="313" width="22" height="12" rx="1" fill="white" stroke="#555" stroke-width="0.8"/>
+<text x="321" y="322" text-anchor="middle" font-size="7">R3 1kΩ</text>
+<line x1="332" y1="319" x2="370" y2="319" stroke="#000" stroke-width="1.2"/>
+<rect x="370" y="313" width="16" height="12" rx="1" fill="#EEEDF8" stroke="#3C3489" stroke-width="0.7"/>
+<text x="378" y="322" text-anchor="middle" font-size="6.5" fill="#3C3489">100nF</text>
+<line x1="378" y1="325" x2="378" y2="337" stroke="#3C3489" stroke-width="0.7"/>
+<line x1="371" y1="337" x2="385" y2="337" stroke="#3C3489" stroke-width="1.2"/>
+<line x1="386" y1="319" x2="440" y2="319" stroke="#0F6E56" stroke-width="1.2"/>
+<text x="443" y="323" font-size="8" fill="#0F6E56" font-weight="bold">→ ADC_IN1 (PA0)</text>
+
+<!-- ════════════════════════════════════════════════════
+     BLOK C — TIA ÖLÇÜM KANALI (Kanal B)
+════════════════════════════════════════════════════ -->
+<text x="20" y="430" font-size="10" font-weight="bold" fill="#185FA5">BLOK C — TIA ÖLÇÜM KANALI (Kanal B — I ölçümü)</text>
+
+<!-- PD-MEAS Sembol -->
+<g transform="translate(25,445)">
+  <circle cx="28" cy="28" r="20" fill="none" stroke="#000" stroke-width="1.2"/>
+  <polygon points="18,16 38,28 18,40" fill="#FAEEDA" stroke="#BA7517" stroke-width="0.8"/>
+  <line x1="24" y1="12" x2="18" y2="5" stroke="#EF9F27" stroke-width="1.2"/>
+  <line x1="30" y1="9"  x2="24" y2="2" stroke="#EF9F27" stroke-width="1.2"/>
+  <text x="28" y="62" text-anchor="middle" font-weight="bold" font-size="8">D2 PD-MEAS</text>
+  <text x="28" y="73" text-anchor="middle" font-size="7">S12742-254</text>
+  <text x="28" y="83" text-anchor="middle" font-size="7" fill="#555">254 nm</text>
+  <line x1="48" y1="28" x2="72" y2="28" stroke="#000" stroke-width="1.2"/>
+  <line x1="8"  y1="28" x2="-5"  y2="28" stroke="#000" stroke-width="1"/>
+  <line x1="-5" y1="28" x2="-5"  y2="85" stroke="#000" stroke-width="1"/>
+  <line x1="-13" y1="85" x2="3"  y2="85" stroke="#000" stroke-width="1.5"/>
+</g>
+
+<!-- OPA2188 U2B -->
+<g transform="translate(135,440)">
+  <polygon points="0,0 0,68 54,34" fill="white" stroke="#000" stroke-width="1.2"/>
+  <text x="18" y="28" font-weight="bold" font-size="8">U2B</text>
+  <text x="18" y="40" font-size="7.5">OPA2188</text>
+  <line x1="-38" y1="20" x2="0" y2="20" stroke="#000" stroke-width="1.2"/>
+  <text x="-4" y="18" font-size="10" text-anchor="end">−</text>
+  <line x1="-38" y1="48" x2="0"  y2="48" stroke="#000" stroke-width="1"/>
+  <text x="-4" y="46" font-size="10" text-anchor="end">+</text>
+  <line x1="-38" y1="48" x2="-38" y2="85" stroke="#000" stroke-width="1"/>
+  <rect x="-50" y="85" width="24" height="13" rx="1" fill="white" stroke="#555" stroke-width="0.7"/>
+  <text x="-38" y="95" text-anchor="middle" font-size="7">R2 10kΩ</text>
+  <line x1="-38" y1="98" x2="-38" y2="112" stroke="#000" stroke-width="1"/>
+  <line x1="-46" y1="112" x2="-30" y2="112" stroke="#000" stroke-width="1.5"/>
+  <line x1="54" y1="34" x2="95" y2="34" stroke="#000" stroke-width="1.2"/>
+  <line x1="27" y1="0"  x2="27" y2="-14" stroke="#006600" stroke-width="0.8"/>
+  <text x="27" y="-16" text-anchor="middle" font-size="7" fill="#006600">+3.3V_A</text>
+  <line x1="27" y1="68" x2="27" y2="80" stroke="#000" stroke-width="0.8"/>
+  <line x1="18" y1="80" x2="36" y2="80" stroke="#000" stroke-width="1.2"/>
+</g>
+
+<!-- Rf2 -->
+<line x1="230" y1="440" x2="230" y2="464" stroke="#000" stroke-width="1"/>
+<rect x="218" y="409" width="24" height="14" rx="2" fill="white" stroke="#000" stroke-width="1"/>
+<text x="230" y="417" text-anchor="middle" font-size="7.5" font-weight="bold">Rf2</text>
+<text x="230" y="428" text-anchor="middle" font-size="6.5">10MΩ 0.1%</text>
+<line x1="230" y1="409" x2="230" y2="395" stroke="#000" stroke-width="1"/>
+<line x1="135" y1="395" x2="230" y2="395" stroke="#000" stroke-width="1"/>
+<line x1="135" y1="395" x2="135" y2="460" stroke="#000" stroke-width="1"/>
+<line x1="97" y1="473" x2="97" y2="460" stroke="#000" stroke-width="1"/>
+<line x1="97" y1="460" x2="135" y2="460" stroke="#000" stroke-width="1"/>
+
+<!-- Cf2 -->
+<rect x="246" y="409" width="16" height="14" rx="1" fill="#EEEDF8" stroke="#3C3489" stroke-width="0.8"/>
+<text x="254" y="419" text-anchor="middle" font-size="6.5" fill="#3C3489">Cf2 10pF</text>
+<line x1="246" y1="416" x2="242" y2="416" stroke="#3C3489" stroke-width="0.7"/>
+<line x1="262" y1="416" x2="270" y2="416" stroke="#3C3489" stroke-width="0.7"/>
+<line x1="270" y1="416" x2="270" y2="395" stroke="#3C3489" stroke-width="0.7"/>
+<line x1="230" y1="395" x2="270" y2="395" stroke="#3C3489" stroke-width="0.7"/>
+
+<!-- ADC filtre Kanal B -->
+<line x1="230" y1="474" x2="310" y2="474" stroke="#000" stroke-width="1.2"/>
+<rect x="310" y="468" width="22" height="12" rx="1" fill="white" stroke="#555" stroke-width="0.8"/>
+<text x="321" y="477" text-anchor="middle" font-size="7">R4 1kΩ</text>
+<line x1="332" y1="474" x2="370" y2="474" stroke="#000" stroke-width="1.2"/>
+<rect x="370" y="468" width="16" height="12" rx="1" fill="#EEEDF8" stroke="#3C3489" stroke-width="0.7"/>
+<text x="378" y="477" text-anchor="middle" font-size="6.5" fill="#3C3489">100nF</text>
+<line x1="378" y1="480" x2="378" y2="492" stroke="#3C3489" stroke-width="0.7"/>
+<line x1="371" y1="492" x2="385" y2="492" stroke="#3C3489" stroke-width="1.2"/>
+<line x1="386" y1="474" x2="440" y2="474" stroke="#185FA5" stroke-width="1.2"/>
+<text x="443" y="478" font-size="8" fill="#185FA5" font-weight="bold">→ ADC_IN2 (PA1)</text>
+
+<!-- ════════════════════════════════════════════════════
+     BLOK D — STM32G431 MCU
+════════════════════════════════════════════════════ -->
+<text x="570" y="22" font-size="10" font-weight="bold" fill="#1E4E8C">BLOK D — STM32G431CBU6 MCU</text>
+<rect x="570" y="30" width="260" height="430" rx="6" fill="white" stroke="#1E4E8C" stroke-width="1.5"/>
+<text x="700" y="52" text-anchor="middle" font-weight="bold" fill="#1E4E8C" font-size="10">U1 — STM32G431CBU6</text>
+<text x="700" y="64" text-anchor="middle" font-size="7.5" fill="#555">Cortex-M4 FPU | 170 MHz | UFQFPN-48</text>
+<line x1="570" y1="70" x2="830" y2="70" stroke="#1E4E8C" stroke-width="0.5"/>
+
+<!-- ADC girişleri -->
+<text x="578" y="86" font-size="8" font-weight="bold" fill="#0F6E56">ADC1 Girişleri</text>
+<text x="578" y="100">PA0 / ADC1_IN1 — ADC_REF</text>
+<text x="578" y="113">PA1 / ADC1_IN2 — ADC_MEAS</text>
+<text x="578" y="126">PA2 / ADC1_IN3 — ADC_TEMP (NTC)</text>
+<text x="578" y="139">PA3 / ADC1_IN4 — ADC_SPARE</text>
+<line x1="570" y1="96" x2="548" y2="96" stroke="#0F6E56" stroke-width="1.2"/>
+<line x1="570" y1="109" x2="548" y2="109" stroke="#185FA5" stroke-width="1.2"/>
+
+<!-- DAC çıkışı -->
+<line x1="570" y1="155" x2="570" y2="155"/>
+<text x="578" y="155" font-size="8" font-weight="bold" fill="#BA7517">DAC Çıkışı (0–3.3V)</text>
+<text x="578" y="167">PA4 / DAC1_OUT — 0-10V öncesi</text>
+<line x1="830" y1="163" x2="858" y2="163" stroke="#BA7517" stroke-width="1.2"/>
+
+<!-- I2C (OLED) -->
+<text x="578" y="185" font-size="8" font-weight="bold" fill="#3C3489">I2C1 — OLED Ekran</text>
+<text x="578" y="197">PB6 / I2C1_SCL → SSD1306</text>
+<text x="578" y="209">PB7 / I2C1_SDA → SSD1306</text>
+<line x1="830" y1="193" x2="858" y2="193" stroke="#3C3489" stroke-width="1.2"/>
+<line x1="830" y1="205" x2="858" y2="205" stroke="#3C3489" stroke-width="1.2"/>
+
+<!-- UART -->
+<text x="578" y="225" font-size="8" font-weight="bold" fill="#185FA5">UART1 — STM32 Entegrasyonu</text>
+<text x="578" y="237">PA9  / USART1_TX → J1:3</text>
+<text x="578" y="249">PA10 / USART1_RX ← J1:4</text>
+<line x1="830" y1="233" x2="858" y2="233" stroke="#185FA5" stroke-width="1.2"/>
+<line x1="830" y1="245" x2="858" y2="245" stroke="#185FA5" stroke-width="1.2"/>
+
+<!-- GPIO -->
+<text x="578" y="265" font-size="8" font-weight="bold" fill="#A32D2D">Dijital I/O</text>
+<text x="578" y="277">PB0 → ALARM_N → J1:5</text>
+<text x="578" y="289">PB1 ← MOD_EN ← J1:6</text>
+<text x="578" y="301">PB2 → STATUS_LED (kırmızı)</text>
+<text x="578" y="313">PB3 → CAL_LED (yeşil)</text>
+<line x1="830" y1="273" x2="858" y2="273" stroke="#A32D2D" stroke-width="1.2"/>
+
+<!-- Butonlar -->
+<text x="578" y="329" font-size="8" font-weight="bold" fill="#555">Kalibrasyon Butonları</text>
+<text x="578" y="341">PC0 ← SW1 (ZERO_CAL) pull-up</text>
+<text x="578" y="353">PC1 ← SW2 (SPAN_CAL) pull-up</text>
+<text x="578" y="365">PC2 ← SW3 (PARAM) pull-up</text>
+<line x1="570" y1="337" x2="548" y2="337" stroke="#555" stroke-width="1"/>
+<line x1="570" y1="349" x2="548" y2="349" stroke="#555" stroke-width="1"/>
+<line x1="570" y1="361" x2="548" y2="361" stroke="#555" stroke-width="1"/>
+
+<!-- SWD -->
+<text x="578" y="381" font-size="8" font-weight="bold" fill="#3C3489">SWD Debug (J2)</text>
+<text x="578" y="393">PA13/SWDIO, PA14/SWCLK, NRST</text>
+
+<!-- Güç -->
+<text x="578" y="410" font-size="8" font-weight="bold" fill="#006600">Güç Pinleri</text>
+<text x="578" y="422">VDD×4 ← +3.3V_D | VSS×4 → GND</text>
+<text x="578" y="434">VDDA ← +3.3V_A | 4×100nF bypass</text>
+<text x="578" y="447" font-size="7.5" fill="#3C3489">X1: 8MHz kristal (PF0/PF1) + 22pF×2</text>
+<text x="578" y="456" font-size="7" fill="#555">TIM2 TRGO → ADC trig (10Hz, PSC=16999, ARR=999)</text>
+
+<!-- ════════════════════════════════════════════════════
+     BLOK E — 0-10V ANALOG ÇIKIŞ
+════════════════════════════════════════════════════ -->
+<text x="570" y="490" font-size="10" font-weight="bold" fill="#BA7517">BLOK E — 0–10V ANALOG ÇIKIŞ (POP 16 uyumlu)</text>
+<rect x="858" y="150" width="110" height="80" rx="4" fill="#FAEEDA" stroke="#BA7517" stroke-width="1.2"/>
+<text x="913" y="170" text-anchor="middle" font-weight="bold" fill="#BA7517" font-size="8.5">U5 Op-Amp</text>
+<text x="913" y="182" text-anchor="middle" font-size="8" fill="#BA7517">DAC Gerilim</text>
+<text x="913" y="194" text-anchor="middle" font-size="8" fill="#BA7517">Yükselteci</text>
+<text x="913" y="206" text-anchor="middle" font-size="7" fill="#555">×3.03 (0–3.3V→0–10V)</text>
+<text x="913" y="218" text-anchor="middle" font-size="7" fill="#555">TL071 / LM358</text>
+<!-- Bağlantılar -->
+<line x1="858" y1="163" x2="858" y2="190" stroke="#BA7517" stroke-width="1.2"/>
+<line x1="858" y1="190" x2="858" y2="190" stroke="#BA7517" stroke-width="1.2"/>
+<!-- Çıkış J3 -->
+<rect x="980" y="170" width="70" height="42" rx="3" fill="white" stroke="#000" stroke-width="1"/>
+<text x="1015" y="186" text-anchor="middle" font-weight="bold" font-size="8">J3 Analog</text>
+<text x="1015" y="198" text-anchor="middle" font-size="7.5">Pin1: 0V</text>
+<text x="1015" y="208" text-anchor="middle" font-size="7.5" fill="#BA7517">Pin2: 0–10V</text>
+<line x1="968" y1="190" x2="980" y2="190" stroke="#BA7517" stroke-width="1.5"/>
+
+<!-- ════════════════════════════════════════════════════
+     BLOK F — SSD1306 OLED EKRAN
+════════════════════════════════════════════════════ -->
+<text x="858" y="270" font-size="10" font-weight="bold" fill="#3C3489">BLOK F — SSD1306 OLED (128×64, I2C)</text>
+<rect x="858" y="278" width="130" height="80" rx="4" fill="#EEEDF8" stroke="#3C3489" stroke-width="1.2"/>
+<text x="923" y="298" text-anchor="middle" font-weight="bold" fill="#3C3489">OLED Ekran</text>
+<text x="923" y="312" text-anchor="middle" font-size="8" fill="#3C3489">SSD1306 128×64</text>
+<text x="923" y="324" text-anchor="middle" font-size="7.5">I2C adres: 0x3C</text>
+<text x="923" y="336" text-anchor="middle" font-size="7">SCL: PB6 | SDA: PB7</text>
+<text x="923" y="348" text-anchor="middle" font-size="7">4.7kΩ pull-up her hat</text>
+<line x1="858" y1="293" x2="830" y2="293" stroke="#3C3489" stroke-width="1.2"/>
+<line x1="858" y1="305" x2="830" y2="305" stroke="#3C3489" stroke-width="1.2"/>
+<!-- SCL/SDA etiket -->
+<text x="845" y="291" text-anchor="middle" font-size="7" fill="#3C3489">SCL</text>
+<text x="845" y="303" text-anchor="middle" font-size="7" fill="#3C3489">SDA</text>
+
+<!-- ════════════════════════════════════════════════════
+     BLOK G — KALİBRASYON BUTONLARI
+════════════════════════════════════════════════════ -->
+<text x="858" y="385" font-size="10" font-weight="bold" fill="#555">BLOK G — KALİBRASYON BUTONLARI</text>
+<rect x="858" y="393" width="200" height="90" rx="4" fill="#F1EFE8" stroke="#5F5E5A" stroke-width="1"/>
+<text x="868" y="410" font-size="8" font-weight="bold">SW1 — ZERO_CAL</text>
+<text x="868" y="422" font-size="7.5">PC0 — 10kΩ pull-up — N.O. tuş</text>
+<text x="868" y="437" font-size="8" font-weight="bold">SW2 — SPAN_CAL</text>
+<text x="868" y="449" font-size="7.5">PC1 — 10kΩ pull-up — N.O. tuş</text>
+<text x="868" y="464" font-size="8" font-weight="bold">SW3 — PARAM / MENU</text>
+<text x="868" y="476" font-size="7.5">PC2 — 10kΩ pull-up — 2sn basış=menü</text>
+<line x1="858" y1="407" x2="830" y2="407" stroke="#555" stroke-width="1"/>
+<line x1="858" y1="445" x2="830" y2="445" stroke="#555" stroke-width="1"/>
+<line x1="858" y1="470" x2="830" y2="470" stroke="#555" stroke-width="1"/>
+
+<!-- ════════════════════════════════════════════════════
+     BLOK H — ALARM ÇIKIŞI
+════════════════════════════════════════════════════ -->
+<text x="570" y="510" font-size="10" font-weight="bold" fill="#A32D2D">BLOK H — ALARM ÇIKIŞI (Aktif-düşük, açık kollektör)</text>
+<rect x="858" y="490" width="160" height="65" rx="4" fill="#FCEBEB" stroke="#A32D2D" stroke-width="1.2"/>
+<text x="868" y="508" font-weight="bold" fill="#A32D2D" font-size="8.5">Q1 BSS138 N-MOS</text>
+<text x="868" y="520" font-size="7.5" fill="#A32D2D">Gate: PB0 ← STM32</text>
+<text x="868" y="532" font-size="7.5" fill="#A32D2D">Drain: ALARM_N → J1:5</text>
+<text x="868" y="544" font-size="7.5" fill="#A32D2D">R8 Gate: 10kΩ, R9 pull: 10kΩ</text>
+<text x="868" y="550" font-size="7" fill="#A32D2D">Harici çekme direnci +5–24V uyumlu</text>
+<line x1="858" y1="523" x2="830" y2="523" stroke="#A32D2D" stroke-width="1.2"/>
+
+<!-- ════════════════════════════════════════════════════
+     BOM ve LAYOUT KURALLARI
+════════════════════════════════════════════════════ -->
+<text x="20" y="570" font-size="10" font-weight="bold" fill="#1E4E8C">KRİTİK BİLEŞENLER ve PCB LAYOUT KURALLARI</text>
+
+<!-- BOM tablosu -->
+<rect x="20" y="578" width="530" height="16" fill="#1E4E8C"/>
+<text x="25" y="590" font-size="8" fill="white" font-weight="bold">Ref.</text>
+<text x="70" y="590" font-size="8" fill="white" font-weight="bold">Model / Değer</text>
+<text x="240" y="590" font-size="8" fill="white" font-weight="bold">Paket</text>
+<text x="310" y="590" font-size="8" fill="white" font-weight="bold">Adet</text>
+<text x="350" y="590" font-size="8" fill="white" font-weight="bold">Not</text>
+
+<g font-size="7.5">
+<rect x="20" y="594" width="530" height="13" fill="white" stroke="#ccc" stroke-width="0.4"/>
+<text x="25" y="604">U1</text><text x="70" y="604">STM32G431CBU6</text><text x="240" y="604">UFQFPN-48</text><text x="310" y="604">1</text><text x="350" y="604">MCU — Cortex-M4 FPU, DAC dahili</text>
+<rect x="20" y="607" width="530" height="13" fill="#f5f5f5" stroke="#ccc" stroke-width="0.4"/>
+<text x="25" y="617">U2</text><text x="70" y="617">OPA2188AIDR</text><text x="240" y="617">SOIC-8</text><text x="310" y="617">1</text><text x="350" y="617">Dual TIA — A:ref kanalı B:ölçüm kanalı</text>
+<rect x="20" y="620" width="530" height="13" fill="white" stroke="#ccc" stroke-width="0.4"/>
+<text x="25" y="630">U3</text><text x="70" y="630">LT3042ETS8#TRMPBF</text><text x="240" y="630">TSOT-23-8</text><text x="310" y="630">1</text><text x="350" y="630">Analog LDO — 0.8µV gürültü, kritik</text>
+<rect x="20" y="633" width="530" height="13" fill="#f5f5f5" stroke="#ccc" stroke-width="0.4"/>
+<text x="25" y="643">U4</text><text x="70" y="643">AP2112K-3.3TRG1</text><text x="240" y="643">SOT-23-5</text><text x="310" y="643">1</text><text x="350" y="643">Dijital LDO — 600mA</text>
+<rect x="20" y="646" width="530" height="13" fill="white" stroke="#ccc" stroke-width="0.4"/>
+<text x="25" y="656">U5</text><text x="70" y="656">TL071AIDR / LM358</text><text x="240" y="656">SOIC-8</text><text x="310" y="656">1</text><text x="350" y="656">DAC yükselteci 0–10V çıkış</text>
+<rect x="20" y="659" width="530" height="13" fill="#f5f5f5" stroke="#ccc" stroke-width="0.4"/>
+<text x="25" y="669">D1/D2</text><text x="70" y="669">Hamamatsu S12742-254</text><text x="240" y="669">TO-5</text><text x="310" y="669">2</text><text x="350" y="669">254 nm UV fotodetektör — PCB soketi</text>
+<rect x="20" y="672" width="530" height="13" fill="white" stroke="#ccc" stroke-width="0.4"/>
+<text x="25" y="682">Rf1/Rf2</text><text x="70" y="682">Metal film SMD</text><text x="240" y="682">1206</text><text x="310" y="682">2</text><text x="350" y="682">10MΩ ±0.1% — bench testinde kesinleşir</text>
+<rect x="20" y="685" width="530" height="13" fill="#f5f5f5" stroke="#ccc" stroke-width="0.4"/>
+<text x="25" y="695">Cf1/Cf2</text><text x="70" y="695">C0G/NP0 SMD</text><text x="240" y="695">0402</text><text x="310" y="695">2</text><text x="350" y="695">10pF — bench testinde kesinleşir</text>
+<rect x="20" y="698" width="530" height="13" fill="white" stroke="#ccc" stroke-width="0.4"/>
+<text x="25" y="708">OLED</text><text x="70" y="708">SSD1306 128×64</text><text x="240" y="708">0.96" modül</text><text x="310" y="708">1</text><text x="350" y="708">I2C 0x3C — POP 16 seviyesi ekran</text>
+<rect x="20" y="711" width="530" height="13" fill="#f5f5f5" stroke="#ccc" stroke-width="0.4"/>
+<text x="25" y="721">Q1</text><text x="70" y="721">BSS138</text><text x="240" y="721">SOT-23</text><text x="310" y="721">1</text><text x="350" y="721">N-MOS alarm çıkışı — açık kollektör</text>
+<rect x="20" y="724" width="530" height="13" fill="white" stroke="#ccc" stroke-width="0.4"/>
+<text x="25" y="734">J1</text><text x="70" y="734">Molex Micro-Fit 3.0, 8-pin</text><text x="240" y="734">PTH/SMD</text><text x="310" y="734">1</text><text x="350" y="734">Ana kart bağlantı konektörü</text>
+<rect x="20" y="737" width="530" height="13" fill="#f5f5f5" stroke="#ccc" stroke-width="0.4"/>
+<text x="25" y="747">J2</text><text x="70" y="747">IDC 2×5, 1.27mm</text><text x="240" y="747">PTH</text><text x="310" y="747">1</text><text x="350" y="747">SWD debug/programlama</text>
+<rect x="20" y="750" width="530" height="13" fill="white" stroke="#ccc" stroke-width="0.4"/>
+<text x="25" y="760">SW1/2/3</text><text x="70" y="760">Taktil N.O. buton</text><text x="240" y="760">6×6mm SMD</text><text x="310" y="760">3</text><text x="350" y="760">Zero, Span, Param kalibrasyon tuşları</text>
+</g>
+
+<!-- Layout kuralları -->
+<rect x="560" y="578" width="610" height="16" fill="#1E4E8C"/>
+<text x="565" y="590" font-size="8" fill="white" font-weight="bold">PCB LAYOUT KRİTİK KURALLARI</text>
+<g font-size="7.5">
+<rect x="560" y="594" width="610" height="13" fill="#FCEBEB" stroke="#ccc" stroke-width="0.4"/>
+<text x="565" y="604" fill="#A32D2D">⚠ Guard ring: OPA2188 U2A ve U2B − giriş pinleri etrafına, aynı potansiyelde koruyucu yüzük (+ pinine bağlı)</text>
+<rect x="560" y="607" width="610" height="13" fill="#FCEBEB" stroke="#ccc" stroke-width="0.4"/>
+<text x="565" y="617" fill="#A32D2D">⚠ PD→TIA−giriş bağlantısı 5mm'yi geçmemeli — uzun hat = anten = gürültü = ölçüm hatası</text>
+<rect x="560" y="620" width="610" height="13" fill="#F1EFE8" stroke="#ccc" stroke-width="0.4"/>
+<text x="565" y="630">Analog GND adası: TIA, LDO-A ve dedektör bölgesi ayrı toprak bölgesi → tek noktadan DGND'ye</text>
+<rect x="560" y="633" width="610" height="13" fill="white" stroke="#ccc" stroke-width="0.4"/>
+<text x="565" y="643">Bypass kap.: her VDD pinine ≤1mm 100nF, VDDA'ya ek 1µF + 10µF bulk</text>
+<rect x="560" y="646" width="610" height="13" fill="#F1EFE8" stroke="#ccc" stroke-width="0.4"/>
+<text x="565" y="656">Rf yerleşimi: Rf1/Rf2 opamp IC gövdesine mümkün en yakın — parazit kapasitans minimize</text>
+<rect x="560" y="659" width="610" height="13" fill="white" stroke="#ccc" stroke-width="0.4"/>
+<text x="565" y="669">4 katlı PCB önerilir: Sinyal–GND–PWR–Sinyal | 2 katlı: analog GND adası + düzlemsel ayırma</text>
+<rect x="560" y="672" width="610" height="13" fill="#F1EFE8" stroke="#ccc" stroke-width="0.4"/>
+<text x="565" y="682">Conformal coating: Rf≥10MΩ bölgesi — IPA temizlik + %100 silikon sprey (nem izolasyon)</text>
+<rect x="560" y="685" width="610" height="13" fill="white" stroke="#ccc" stroke-width="0.4"/>
+<text x="565" y="695">HV bölgesi (ozon sürücü, trafo): analog bölgeden ≥30mm fiziksel mesafe</text>
+<rect x="560" y="698" width="610" height="13" fill="#F1EFE8" stroke="#ccc" stroke-width="0.4"/>
+<text x="565" y="708">Test noktaları: TP1=3.3VA, TP2=3.3VD, TP3=TIA_A, TP4=TIA_B, TP5=AGND, TP6=DAC_OUT</text>
+<rect x="560" y="711" width="610" height="13" fill="white" stroke="#ccc" stroke-width="0.4"/>
+<text x="565" y="721">UART hattı J1'e 100Ω seri direnç (ESD koruması) — ekranlı kablo kullan</text>
+<rect x="560" y="724" width="610" height="13" fill="#F1EFE8" stroke="#ccc" stroke-width="0.4"/>
+<text x="565" y="734">PCB boyutu öneri: 80×60mm (4 katlı) — ozon jeneratörü bölmesine uyacak şekilde ayarla</text>
+<rect x="560" y="737" width="610" height="13" fill="white" stroke="#ccc" stroke-width="0.4"/>
+<text x="565" y="747">OLED bağlantısı: FFC/FPC header veya pin header — ön panel açıklığına göre kablo uzunluğu</text>
+<rect x="560" y="750" width="610" height="13" fill="#FCEBEB" stroke="#ccc" stroke-width="0.4"/>
+<text x="565" y="760" fill="#A32D2D">⚠ TO-5 dedektör soketi: PCB üstü yüksekliği optik eksenle hizalanmalı — mekanik tasarımla koordine et</text>
+</g>
+
+<!-- Çerçeve -->
+<rect x="1" y="1" width="1198" height="878" fill="none" stroke="#000" stroke-width="2"/>
+<rect x="4" y="4" width="1192" height="872" fill="none" stroke="#000" stroke-width="0.5"/>
+</svg>

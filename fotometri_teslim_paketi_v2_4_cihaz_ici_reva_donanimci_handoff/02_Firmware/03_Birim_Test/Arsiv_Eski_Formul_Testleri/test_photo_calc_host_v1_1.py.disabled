@@ -1,0 +1,27 @@
+#!/usr/bin/env python3
+"""Host tarafında Beer-Lambert hesap doğrulama testi.
+STM32 kodunun beklenen sayısal sonuçlarını hızlı kontrol etmek için kullanılır.
+"""
+import math
+
+EPSILON_O3 = 130.0
+PATH_LEN_CM = 10.0
+ADC_FULLSCALE = 4095.0
+VREF_MV = 3300.0
+MW_O3 = 48.0
+
+def calc(adc_ref, adc_meas, k_lamp=1.0, span_factor=1.0, temp_c=20.0):
+    v0 = adc_ref / ADC_FULLSCALE * VREF_MV * k_lamp
+    v = adc_meas / ADC_FULLSCALE * VREF_MV
+    if v >= v0 or v <= 0:
+        return None
+    A = math.log10(v0 / v)
+    Vm = 22.414 * ((temp_c + 273.15) / 273.15)
+    c_mol = A / (EPSILON_O3 * PATH_LEN_CM)
+    ppm = c_mol * Vm * 1e6 * span_factor
+    mg_m3 = c_mol * MW_O3 * 1e6 * span_factor
+    return round(A, 4), round(ppm, 3), round(mg_m3, 3)
+
+# V0=3300 mV, V=2640 mV örneğinin ADC karşılıkları
+assert calc(4095, int(4095 * 2640 / 3300)) == (0.0969, 1.793, 3.578)
+print('OK: photo_calc reference case passed')

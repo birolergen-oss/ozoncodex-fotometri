@@ -1,0 +1,9 @@
+No,Alan,Baslik,Donanima baslamadan once durum,Donanima basladiktan sonra gereken fiziksel dogrulama,Karar
+1,PCB,Layout routing,"Hazirlik tamam: routing plan, net siniflari, kritik yerlesim kurallari, DRC/ERC kabul kriterleri ve KiCad export komutlari eklendi. Mevcut dosyada routing yok.","KiCad uzerinde gercek routing, copper zone, via ve DRC/ERC temiz raporu.",BLOKE: EDA routing gerekli
+2,PCB,Gerber/drill/pick-place,"Hazirlik tamam: export scriptleri, fab/assembly notlari, teslim klasoru ve kontrol listesi var. Mevcut Gerberler routing olmadigi icin fab release degil.","Routing sonrasinda KiCad ile yeniden Gerber, drill, PnP, fab/assembly drawing export.",BLOKE: routing sonrasi export
+3,BOM,Satinalma dondurma,"Tam MPN kontrol matrisi, alternatif parca ve risk listesi eklendi.",Tedarikci stok/fiyat/lead time teyidi ve muhendis onayi.,HAZIRLIK TAMAM
+4,Firmware,Build/release hazirligi,"Release checklist, artifact kontrol, version header ve bring-up test plani eklendi. ELF/HEX/BIN mevcut.",Gercek kart uzerinde ADC/UART/flash/watchdog/alarm testleri.,HAZIRLIK TAMAM
+5,Mekanik/Optik,Uretim dosyalari,"STEP/STL/DXF var; teknik resim kontrol listesi, tolerans ve sızdırmazlık kriterleri eklendi.","Atolye olcu kontrolu, quartz/O-ring/fitting numune uyumu, leak test.",HAZIRLIK TAMAM
+6,Kalibrasyon,Zero/span hazirligi,"Gaz duzeni, referans cihaz, debi, veri kaydi ve kabul kriterleri netlendi.",Gercek N2/temiz hava ve span gaz ile cihaz bazli kalibrasyon.,HAZIRLIK TAMAM
+7,Entegrasyon,Ozon jeneratore baglanti,"ICD template, kablo harness, HV mesafe ve gaz bypass matrisi netlendi.",Gercek jeneratorde mekanik ve elektrik baglanti teyidi.,HAZIRLIK TAMAM
+8,Güvenlik/EMC,Pre-review,"UV-C, ozon, HV, ESD ve analog noise risk kontrol listesi eklendi.",Gercek sahada HV/UV/ozon risk testleri.,HAZIRLIK TAMAM

@@ -1,0 +1,11 @@
+TP,Net,Lokasyon,Ölçüm,Kabul
+TP1,+12V_IN,J1 yakınında,DC giriş,10.8-13.2 V
+TP2,+3V3_A,LT3042 çıkışı,Analog LDO,"3.25-3.35 V, düşük ripple"
+TP3,+3V3_D,AP2112 çıkışı,Dijital LDO,3.25-3.35 V
+TP4,TIA_REF_OUT,U2A çıkışı,REF analog çıkış,Raya yapışma yok
+TP5,TIA_MEAS_OUT,U2B çıkışı,MEAS analog çıkış,Raya yapışma yok
+TP6,ADC_REF,R3/C5 sonrası,ADC REF node,"Temiz, düşük gürültü"
+TP7,ADC_MEAS,R4/C6 sonrası,ADC MEAS node,"Temiz, düşük gürültü"
+TP8,UART_TX,J1 yakınında,Haberleşme,115200 8N1
+TP9,ALARM_N,Q1/J1 yakınında,Alarm çıkışı,"Normal high-Z, alarm low"
+TP10,AGND_STAR,Analog yıldız nokta,Osiloskop referans,GND bounce düşük

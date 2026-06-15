@@ -1,0 +1,26 @@
+Tool availability:
+kicad-cli: /usr/bin/kicad-cli (7.0.11) — INSTALLED
+openscad:  /usr/bin/openscad (2021.01) — INSTALLED
+arm-none-eabi-gcc: /usr/bin/arm-none-eabi-gcc (13.2.1) — INSTALLED
+gcc: /usr/bin/gcc
+
+Host build:
+exit=0
+STDOUT: ln=0.223143 ppm=77.502 mg_m3=165.973 status=0
+
+ARM Cortex-M4 build:
+fotometri.o:       OK (3.3KB)
+freertos_tasks.o:  OK (1.2KB)
+fotometri.elf:     OK (130KB, text=9340B data=112B bss=864B)
+fotometri.hex:     OK (27KB Intel HEX)
+fotometri.bin:     OK (14KB)
+
+NOTE: Stub HAL/FreeRTOS headers kullanıldı (gerçek STM32 HAL değil).
+      Gerçek hedef donanım için STM32CubeIDE ile CubeMX HAL üret ve derle.
+      ELF/HEX/BIN dosyaları yapısal doğrulama içindir — flashing için
+      STM32CubeIDE tam proje derlemesi gereklidir.
+
+Gerber export: kicad-cli pcb export gerbers (50 footprint, 8 katman)
+Drill export:  kicad-cli pcb export drill (Excellon)
+STL export:    openscad -o optik_hucre.stl optik_hucre_254nm.scad
+STEP:          ISO-10303-21 AP214 format (geometri referans)

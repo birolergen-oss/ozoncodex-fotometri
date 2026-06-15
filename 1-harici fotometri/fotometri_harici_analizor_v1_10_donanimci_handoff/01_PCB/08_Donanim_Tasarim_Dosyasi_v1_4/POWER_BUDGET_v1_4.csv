@@ -1,0 +1,7 @@
+Blok,Ray,Min_mA,Typ_mA,Max_mA,Not
+STM32G431,+3V3_D,20,45,80,Saat/periferik ayarına bağlı
+OLED opsiyonel,+3V3_D,0,15,30,Takılmayabilir
+TIA OPA,+3V3_A,0.5,1.5,3,Opamp seçimine bağlı
+Fotodiyotlar,Analog,0,0,0.1,Pasif akım seviyesi
+Pull-up/IO,+3V3_D,1,5,15,Buton/UART/alarm
+Toplam kart,+12V_IN,30,80,150,EVT hedef bütçe

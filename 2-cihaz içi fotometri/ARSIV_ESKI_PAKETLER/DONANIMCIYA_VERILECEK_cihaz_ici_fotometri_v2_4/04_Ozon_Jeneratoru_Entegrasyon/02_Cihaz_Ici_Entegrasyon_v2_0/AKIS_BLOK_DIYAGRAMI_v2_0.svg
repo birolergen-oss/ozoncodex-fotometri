@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="620" viewBox="0 0 1100 620">
+<style>text{font-family:Arial, sans-serif;font-size:20px}.box{fill:#f7f7f7;stroke:#111;stroke-width:2}.valve{fill:#e6f2ff;stroke:#0066aa;stroke-width:2}.line{stroke:#111;stroke-width:4;fill:none;marker-end:url(#arrow)}.zero{stroke:#008844}.sample{stroke:#cc5500}.vent{stroke:#666}</style>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#111"/></marker></defs>
+<text x="30" y="40" font-size="28" font-weight="bold">Ozon Terapi Cihazi Ici Fotometri - v2.0 Akis Blok Diyagrami</text>
+<rect class="box" x="40" y="100" width="210" height="80" rx="10"/><text x="70" y="145">O2 Girisi</text>
+<rect class="box" x="330" y="85" width="250" height="110" rx="10"/><text x="365" y="135">Ozon Uretici</text><text x="365" y="165">HV / Korona</text>
+<rect class="box" x="700" y="90" width="260" height="100" rx="10"/><text x="735" y="145">Terapi Cikisi</text>
+<path class="line" d="M250 140 L330 140"/><path class="line" d="M580 140 L700 140"/>
+<path class="line sample" d="M610 165 C650 230 650 270 610 310"/>
+<rect class="valve" x="485" y="270" width="135" height="70" rx="8"/><text x="510" y="312">V1 Sample</text>
+<rect class="box" x="690" y="255" width="280" height="100" rx="10"/><text x="720" y="300">Fotometri Hucre</text><text x="720" y="330">254 nm UV + TIA</text>
+<path class="line sample" d="M620 305 L690 305"/>
+<rect class="box" x="70" y="430" width="240" height="90" rx="10"/><text x="95" y="470">Zero Air /</text><text x="95" y="500">Ozon Destroyer</text>
+<rect class="valve" x="390" y="430" width="120" height="70" rx="8"/><text x="415" y="472">V2 Zero</text>
+<path class="line zero" d="M310 475 L390 465"/><path class="line zero" d="M510 465 C610 430 710 370 760 355"/>
+<rect class="valve" x="700" y="445" width="145" height="70" rx="8"/><text x="722" y="487">V3 Purge</text>
+<rect class="box" x="905" y="430" width="150" height="90" rx="10"/><text x="930" y="470">Egzoz</text><text x="925" y="500">Destroyer</text>
+<path class="line vent" d="M830 355 C830 405 790 425 780 445"/><path class="line vent" d="M845 480 L905 475"/>
+<rect class="box" x="690" y="30" width="300" height="45" rx="8" fill="#fff7e6"/><text x="710" y="60">Ana Kart: READY / FAULT / ppm</text>
+</svg>

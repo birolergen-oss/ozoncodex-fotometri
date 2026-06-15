@@ -1,0 +1,10 @@
+Gate,Gerekli cikti,Durum,Bloker mi,Not
+PCB,DRC/ERC clean report,TODO,Evet,
+PCB,Gerber/drill/pick-place,TODO,Evet,
+PCB,BOM/MPN approved,TODO,Evet,
+Mekanik,STEP/DXF/PDF technical drawing,TODO,Evet,
+Firmware,Clean build + binary release,TODO,Evet,
+Test,Golden sample smoke test,TODO,Evet,
+Kalibrasyon,Zero/span fixture result,TODO,Evet,
+Sistem,Ozon jeneratörü entegrasyon testi,TODO,Evet,
+QA,Final sign-off,TODO,Evet,

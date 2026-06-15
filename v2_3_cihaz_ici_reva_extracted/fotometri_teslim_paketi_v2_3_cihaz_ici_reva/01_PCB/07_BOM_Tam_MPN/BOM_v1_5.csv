@@ -1,0 +1,71 @@
+Ref,Miktar,Değer,Footprint,MPN,Üretici,Tedarikçi,Tedarikçi_PN,Birim_USD,Toplam_USD,Montaj,Not
+U1,1,STM32G431CBU6,Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm,STM32G431CBU6,STMicroelectronics,Mouser,511-STM32G431CBU6,4.50,4.50,Monte,MCU Cortex-M4 FPU 170MHz
+U2,1,OPA2188AIDR,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,OPA2188AIDR,Texas Instruments,Mouser,595-OPA2188AIDR,3.85,3.85,Monte,"Dual TIA opamp SOIC-8 — U2 icin dogru MPN OPA2188AIDR; SOIC-8 footprint ile eslesir"
+U3,1,LT3042ETS8#TRMPBF,Package_TO_SOT_SMD:TSOT-23-8,LT3042ETS8#TRMPBF,Analog Devices,Mouser,584-LT3042ETS8TRMPBF,4.20,4.20,Monte,Analog LDO 3.3V 0.8µVrms gurultu
+U4,1,AP2112K-3.3TRG1,Package_TO_SOT_SMD:SOT-23-5,AP2112K-3.3TRG1,Diodes Inc.,Mouser,621-AP2112K-3.3TRG1,0.42,0.42,Monte,Dijital LDO 3.3V 600mA
+U5,1,TL071AIDR,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,TL071AIDR,Texas Instruments,Mouser,595-TL071AIDR,0.65,0.65,Monte,DAC 0-10V yukselteci
+U6,1,PRTR5V0U2X,Package_TO_SOT_SMD:SOT-363_SC-70-6,PRTR5V0U2X,Nexperia,Mouser,771-PRTR5V0U2X,0.38,0.38,Monte,YENİ v1.5: UART TX/RX ESD koruma dual rail-to-rail
+U7,1,PRTR5V0U2X,Package_TO_SOT_SMD:SOT-363_SC-70-6,PRTR5V0U2X,Nexperia,Mouser,771-PRTR5V0U2X,0.38,0.38,Monte,YENİ v1.5: MOD_EN + CAL_IN ESD koruma
+D1,1,SM6T12A,Diode_SMD:D_SMB,SM6T12A,STMicroelectronics,Mouser,511-SM6T12A,0.45,0.45,Monte,TVS 12V giris koruması
+D2,1,S12742-254,Package_TO_SOT_THT:TO-5-2_Window,S12742-254,Hamamatsu,Hamamatsu,S12742-254,28.00,28.00,Monte,UV fotodetektör 254nm REF kanali — TO-5 soket kullan
+D3,1,S12742-254,Package_TO_SOT_THT:TO-5-2_Window,S12742-254,Hamamatsu,Hamamatsu,S12742-254,28.00,28.00,Monte,UV fotodetektör 254nm MEAS kanali — TO-5 soket kullan
+DSP1,1,SSD1306_I2C,Display_OLED:OLED_SSD1306_128x64_I2C_4pin,SSD1306,Various,Amazon,OLED-096-I2C,3.50,3.50,Monte,0.96 OLED I2C 0x3C
+F1,1,MF-R050,Fuse:Fuse_1812_4532Metric,MF-R050,Bourns,Mouser,652-MF-R050,0.38,0.38,Monte,Polyfuse 500mA resetlenebilir
+J1,1,Molex_MicroFit3_8pin,Connector_Molex:Molex_MicroFit3.0_2x04_P3.00mm_Horizontal,43045-0800,Molex,Mouser,538-43045-0800,0.95,0.95,Monte,Ana baglanti 8-pin — karsi taraf: 43025-0800
+J2,1,SWD_2x5_1.27mm,Connector_IDC:IDC-Header_2x05_P1.27mm_Horizontal,FTSH-105-01-L-DV,Samtec,Mouser,200-FTSH10501LDVLF,2.10,2.10,Monte,SWD debug 10-pin 1.27mm
+J3,1,PinHeader_1x02_2.54mm,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,PEC02SAAN,Sullins,Mouser,710-PEC02SAAN,0.15,0.15,Monte,Analog 0-10V cikis 2-pin
+JP1,1,Jumper_2_Open,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,PEC02SAAN,Sullins,Mouser,710-PEC02SAAN,0.15,0.15,Monte,YENİ v1.5: TIA Kanal A bias seçimi — Pin1=GNDA Pin2=VBIAS_A
+JP2,1,Jumper_2_Open,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,PEC02SAAN,Sullins,Mouser,710-PEC02SAAN,0.15,0.15,Monte,YENİ v1.5: TIA Kanal B bias seçimi — Pin1=GNDA Pin2=VBIAS_A
+L1,1,BLM21PG600SN1D,Inductor_SMD:L_0805_2012Metric,BLM21PG600SN1D,Murata,Mouser,81-BLM21PG600SN1D,0.18,0.18,Monte,Ferrite bead 600Ω@100MHz
+Q1,1,BSS138,Package_TO_SOT_SMD:SOT-23,BSS138LT1G,onsemi,Mouser,863-BSS138LT1G,0.22,0.22,Monte,N-MOS alarm cikisi
+SW1-3,3,SW_SPST_PTS645,Button_Switch_SMD:SW_SPST_PTS645,PTS645SK43SMTR92,C&K,Mouser,611-PTS645SK43SMT,0.35,1.05,Monte,Kalibrasyon butonlari
+X1,1,8MHz_HC-49S,Crystal:Crystal_HC-49S_Vertical,ABL-8.000MHZ-B2,Abracon,Mouser,815-ABL8.000MHZ-B2,0.55,0.55,Monte,8MHz kristal
+Rf1_10M,1,10M_0.1pct_1206,Resistor_SMD:R_1206_3216Metric,CRCW120610M0FKEA,Vishay,Mouser,71-CRCW120610M0FKEA,1.85,1.85,Monte,YENİ: EVT baslangiç — Rf1 10MΩ
+Rf1_1M,1,1M_0.1pct_1206,Resistor_SMD:R_1206_3216Metric,CRCW12061M00FKEA,Vishay,Mouser,71-CRCW12061M00FKEA,1.20,1.20,DNP,YENİ: Rf1 opsiyon 1MΩ — yuksek isik
+Rf1_100M,1,100M_0.1pct_1206,Resistor_SMD:R_1206_3216Metric,CRCW1206100MFKEA,Vishay,Mouser,71-CRCW1206100MFKEA,2.50,2.50,DNP,YENİ: Rf1 opsiyon 100MΩ — dusuk isik
+Rf2_10M,1,10M_0.1pct_1206,Resistor_SMD:R_1206_3216Metric,CRCW120610M0FKEA,Vishay,Mouser,71-CRCW120610M0FKEA,1.85,1.85,Monte,YENİ: EVT baslangiç — Rf2 10MΩ ayni lot Rf1 ile
+Rf2_1M,1,1M_0.1pct_1206,Resistor_SMD:R_1206_3216Metric,CRCW12061M00FKEA,Vishay,Mouser,71-CRCW12061M00FKEA,1.20,1.20,DNP,YENİ: Rf2 opsiyon 1MΩ
+Rf2_100M,1,100M_0.1pct_1206,Resistor_SMD:R_1206_3216Metric,CRCW1206100MFKEA,Vishay,Mouser,71-CRCW1206100MFKEA,2.50,2.50,DNP,YENİ: Rf2 opsiyon 100MΩ
+Cf1_10p,1,10pF_C0G_0402,Capacitor_SMD:C_0402_1005Metric,GRM1555C1H100JA01D,Murata,Mouser,81-GRM1555C1H100JA01D,0.10,0.10,Monte,YENİ: Cf1 EVT baslangic 10pF
+Cf1_22p,1,22pF_C0G_0402,Capacitor_SMD:C_0402_1005Metric,GRM1555C1H220JA01D,Murata,Mouser,81-GRM1555C1H220JA01D,0.08,0.08,DNP,YENİ: Cf1 opsiyon 22pF
+Cf1_47p,1,47pF_C0G_0402,Capacitor_SMD:C_0402_1005Metric,GRM1555C1H470JA01D,Murata,Mouser,81-GRM1555C1H470JA01D,0.08,0.08,DNP,YENİ: Cf1 opsiyon 47pF gurultulu ortam
+Cf2_10p,1,10pF_C0G_0402,Capacitor_SMD:C_0402_1005Metric,GRM1555C1H100JA01D,Murata,Mouser,81-GRM1555C1H100JA01D,0.10,0.10,Monte,YENİ: Cf2 EVT baslangic 10pF ayni lot Cf1
+Cf2_22p,1,22pF_C0G_0402,Capacitor_SMD:C_0402_1005Metric,GRM1555C1H220JA01D,Murata,Mouser,81-GRM1555C1H220JA01D,0.08,0.08,DNP,YENİ: Cf2 opsiyon 22pF
+Cf2_47p,1,47pF_C0G_0402,Capacitor_SMD:C_0402_1005Metric,GRM1555C1H470JA01D,Murata,Mouser,81-GRM1555C1H470JA01D,0.08,0.08,DNP,YENİ: Cf2 opsiyon 47pF
+R_TX,1,33_0402,Resistor_SMD:R_0402_1005Metric,RC0402FR-0733RL,Yageo,Mouser,603-RC0402FR-0733RL,0.03,0.03,Monte,YENİ v1.5: UART TX seri ESD direnci
+R_RX,1,33_0402,Resistor_SMD:R_0402_1005Metric,RC0402FR-0733RL,Yageo,Mouser,603-RC0402FR-0733RL,0.03,0.03,Monte,YENİ v1.5: UART RX seri ESD direnci
+R_MOD,1,33_0402,Resistor_SMD:R_0402_1005Metric,RC0402FR-0733RL,Yageo,Mouser,603-RC0402FR-0733RL,0.03,0.03,Monte,YENİ v1.5: MOD_EN seri ESD direnci
+R_CAL,1,33_0402,Resistor_SMD:R_0402_1005Metric,RC0402FR-0733RL,Yageo,Mouser,603-RC0402FR-0733RL,0.03,0.03,Monte,YENİ v1.5: CAL_IN seri ESD direnci
+R_CAL_PD,1,100k_0402,Resistor_SMD:R_0402_1005Metric,RC0402FR-07100KL,Yageo,Mouser,603-RC0402FR-07100KL,0.03,0.03,DNP,YENİ v1.5: CAL_IN pull-down — default durum EVT'de belirlenir
+R_BIAS_HI,1,22k_0402,Resistor_SMD:R_0402_1005Metric,RC0402FR-0722KL,Yageo,Mouser,603-RC0402FR-0722KL,0.03,0.03,Monte,YENİ v1.5: VBIAS_A üst direnç — 3.3V*1k/(22k+1k)=143mV
+R_BIAS_LO,1,1k_0402,Resistor_SMD:R_0402_1005Metric,RC0402FR-071KL,Yageo,Mouser,603-RC0402FR-071KL,0.03,0.03,Monte,YENİ v1.5: VBIAS_A alt direnç — GNDA'ya
+C_BIAS,1,100nF_C0G_0402,Capacitor_SMD:C_0402_1005Metric,GRM1555C1H104JA01D,Murata,Mouser,81-GRM1555C1H104JA01D,0.08,0.08,Monte,YENİ v1.5: VBIAS_A filtre kapasitoru C0G
+C_CHASSIS,1,1nF_X7R_0402,Capacitor_SMD:C_0402_1005Metric,GRM155R71C102KA01D,Murata,Mouser,81-GRM155R71C102KA01D,0.05,0.05,Monte,YENİ v1.5: CHASSIS-GND kapasitif koprum — EMC testinde dogrulanacak
+R_CHASSIS,1,1M_0402,Resistor_SMD:R_0402_1005Metric,RC0402FR-071ML,Yageo,Mouser,603-RC0402FR-071ML,0.03,0.03,DNP,YENİ v1.5: CHASSIS-GND direc baglanti — EMC testinde secenekli
+R1,1,10k_0402,Resistor_SMD:R_0402_1005Metric,RC0402FR-0710KL,Yageo,Mouser,603-RC0402FR-0710KL,0.03,0.03,Monte,U2A + giris — JP1'e gore GNDA veya VBIAS_A
+R2,1,10k_0402,Resistor_SMD:R_0402_1005Metric,RC0402FR-0710KL,Yageo,Mouser,603-RC0402FR-0710KL,0.03,0.03,Monte,U2B + giris — JP2'ye gore GNDA veya VBIAS_A
+R3,1,1k_0402,Resistor_SMD:R_0402_1005Metric,RC0402FR-071KL,Yageo,Mouser,603-RC0402FR-071KL,0.03,0.03,Monte,ADC filtre R kanal A
+R4,1,1k_0402,Resistor_SMD:R_0402_1005Metric,RC0402FR-071KL,Yageo,Mouser,603-RC0402FR-071KL,0.03,0.03,Monte,ADC filtre R kanal B
+R5,1,4k7_0402,Resistor_SMD:R_0402_1005Metric,RC0402FR-074K7L,Yageo,Mouser,603-RC0402FR-074K7L,0.03,0.03,Monte,I2C SCL pull-up
+R6,1,4k7_0402,Resistor_SMD:R_0402_1005Metric,RC0402FR-074K7L,Yageo,Mouser,603-RC0402FR-074K7L,0.03,0.03,Monte,I2C SDA pull-up
+R7,1,20k_1pct_0402,Resistor_SMD:R_0402_1005Metric,RC0402FR-0720KL,Yageo,Mouser,603-RC0402FR-0720KL,0.05,0.05,Monte,DAC amp Rf kazanc
+R8,1,10k_1pct_0402,Resistor_SMD:R_0402_1005Metric,RC0402FR-0710KL,Yageo,Mouser,603-RC0402FR-0710KL,0.05,0.05,Monte,DAC amp Rg eslestirilmis
+R9-11,3,10k_0402,Resistor_SMD:R_0402_1005Metric,RC0402FR-0710KL,Yageo,Mouser,603-RC0402FR-0710KL,0.03,0.09,Monte,Buton pull-up x3
+R12,1,10k_0402,Resistor_SMD:R_0402_1005Metric,RC0402FR-0710KL,Yageo,Mouser,603-RC0402FR-0710KL,0.03,0.03,Monte,Q1 gate
+R13,1,10k_0402,Resistor_SMD:R_0402_1005Metric,RC0402FR-0710KL,Yageo,Mouser,603-RC0402FR-0710KL,0.03,0.03,DNP,ALARM_N pull-up — ana kartta varsa DNP
+C1,1,10uF_X5R_1206,Capacitor_SMD:C_1206_3216Metric,GRM31CR61A106KA01L,Murata,Mouser,81-GRM31CR61A106KA01L,0.28,0.28,Monte,LT3042 giris bulk
+C2,1,100nF_X7R_0402,Capacitor_SMD:C_0402_1005Metric,GRM155R71C104KA88D,Murata,Mouser,81-GRM155R71C104KA88D,0.05,0.05,Monte,LT3042 cikis bypass
+C3,1,10uF_X5R_1206,Capacitor_SMD:C_1206_3216Metric,GRM31CR61A106KA01L,Murata,Mouser,81-GRM31CR61A106KA01L,0.28,0.28,Monte,AP2112K giris bulk
+C4,1,100nF_X7R_0402,Capacitor_SMD:C_0402_1005Metric,GRM155R71C104KA88D,Murata,Mouser,81-GRM155R71C104KA88D,0.05,0.05,Monte,AP2112K cikis bypass
+C5,1,100nF_X7R_0402,Capacitor_SMD:C_0402_1005Metric,GRM155R71C104KA88D,Murata,Mouser,81-GRM155R71C104KA88D,0.05,0.05,Monte,ADC filtre kanal A
+C6,1,100nF_X7R_0402,Capacitor_SMD:C_0402_1005Metric,GRM155R71C104KA88D,Murata,Mouser,81-GRM155R71C104KA88D,0.05,0.05,Monte,ADC filtre kanal B
+C7-10,4,100nF_X7R_0402,Capacitor_SMD:C_0402_1005Metric,GRM155R71C104KA88D,Murata,Mouser,81-GRM155R71C104KA88D,0.05,0.20,Monte,VDD bypass x4
+C11,1,1uF_X5R_0402,Capacitor_SMD:C_0402_1005Metric,GRM155R60J105KE19D,Murata,Mouser,81-GRM155R60J105KE19D,0.08,0.08,Monte,VDDA bypass 1uF
+C12,1,10uF_X5R_0805,Capacitor_SMD:C_0805_2012Metric,GRM21BR60J106KE19L,Murata,Mouser,81-GRM21BR60J106KE19L,0.18,0.18,Monte,VDDA bulk 10uF
+C13-14,2,22pF_C0G_0402,Capacitor_SMD:C_0402_1005Metric,GRM1555C1H220JA01D,Murata,Mouser,81-GRM1555C1H220JA01D,0.08,0.16,Monte,Kristal yuk C x2
+,,,,,,,,TOPLAM_EVT (Monte edilenler),~131.50,
+,,,,,,,,TOPLAM_DNP (Opsiyon stok),~12.30,
+,,,,,,,,GENEL TOPLAM,~143.80,
+,,,,,,,,NOT: DNP = Do Not Populate; EVT'de monte edilmez ancak stokta bulundurulur,,
+,,,,,,,,NOT: U2 OPA2188AIDR SOIC-8 dual olarak sabitlendi; footprint Package_SO:SOIC-8 ile uyumlu secildi,,
+,,,,,,,,NOT: D2/D3 Hamamatsu yetkili satici: Hamamatsu Photonics K.K. veya Thorlabs,,

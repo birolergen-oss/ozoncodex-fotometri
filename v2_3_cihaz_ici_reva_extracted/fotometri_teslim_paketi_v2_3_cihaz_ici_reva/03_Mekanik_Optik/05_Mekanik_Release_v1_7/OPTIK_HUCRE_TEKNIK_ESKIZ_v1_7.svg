@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650">
+<style>text{font-family:Arial;font-size:16px} .dim{stroke:#333;stroke-width:2;fill:none;marker-start:url(#a);marker-end:url(#a)} .part{fill:#eee;stroke:#000;stroke-width:3} .cut{fill:#fff;stroke:#000;stroke-width:2} .center{stroke:#006;stroke-width:1;stroke-dasharray:6 4}</style>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333"/></marker></defs>
+<text x="40" y="35" font-size="24" font-weight="bold">Optik Hucre 254 nm - Teknik Eskiz v1.7 (mm)</text>
+<rect x="120" y="100" width="700" height="180" class="part"/>
+<line x1="120" y1="190" x2="820" y2="190" class="center"/>
+<rect x="120" y="166" width="700" height="48" class="cut"/>
+<circle cx="170" cy="190" r="52" class="cut"/><circle cx="770" cy="190" r="52" class="cut"/>
+<rect x="290" y="70" width="70" height="50" class="cut"/><rect x="590" y="70" width="70" height="50" class="cut"/>
+<text x="300" y="62">Gaz giris</text><text x="595" y="62">Gaz cikis</text>
+<line x1="120" y1="310" x2="820" y2="310" class="dim"/><text x="430" y="335">150 mm govde boyu</text>
+<line x1="120" y1="85" x2="120" y2="280" class="dim"/><text x="40" y="195">40 mm</text>
+<text x="390" y="185">Optik/gaz kanali Ø8 mm</text>
+<text x="90" y="90">Quartz pencere yuvasi</text><text x="735" y="90">Quartz pencere yuvasi</text>
+<text x="120" y="375" font-size="18" font-weight="bold">Notlar</text>
+<text x="120" y="405">1. Pencere yuvasi, secilen fused silica/quartz tedarikci olcusune gore final toleranslandirilacak.</text>
+<text x="120" y="430">2. O-ring kanallari secilen PTFE/Kalrez O-ring standardina gore dogrulanacak.</text>
+<text x="120" y="455">3. Fitting port standardi NPT/BSPP/Swagelok olarak netlestirilmeden CNC siparisi verilmez.</text>
+<text x="120" y="480">4. Ic optik yuzey stray light azaltimi icin mat/siyah veya uygun islem gorecek.</text>
+</svg>

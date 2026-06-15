@@ -1,0 +1,19 @@
+﻿Kalem,Adet,Birim,Aciklama,Durum
+UV-C kaynak,1,adet,254 nm UV kaynak/lamba/LED secimi donanimci tarafindan netlestirilecek,SECILECEK
+Olcum fotodiyot,1,adet,254 nm uyumlu UV fotodiyot,SECILECEK
+Referans fotodiyot,1,adet,Kaynak stabilizasyonu icin referans kanal,SECILECEK
+TIA opamp,1-2,adet,Dusuk bias akimli transimpedans opamp,SECILECEK
+ADC,1,adet,Yuksek cozunurluk analog olcum ADC,SECILECEK
+MCU veya arayuz,1,adet,i-mode ana karta uygun kontrol/haberlesme,SECILECEK
+Sicaklik sensoru,1,adet,Hucre/ortam kompanzasyonu icin,SECILECEK
+Basinc sensoru,1,adet,Olcum kompanzasyonu icin onerilir,SECILECEK
+Debi sensoru veya FLOW_OK,1,adet,Numune akis kontrolu,SECILECEK
+Ekranli kablo,1,set,Fotodiyot/preamp ile ana PCB arasi,SECILECEK
+Konnektor seti,1,set,Hucre-preamp-ana PCB baglantilari,SECILECEK
+Quartz pencere,2,adet,UV-C uyumlu optik pencere,SECILECEK
+Ozon uyumlu conta,1,set,FFKM/PTFE vb. malzeme donanimci onayi ile,SECILECEK
+Siyah anodize hucre govdesi,1,adet,250-350 mm fiziksel govde,MEKANIK TASARIM
+0.6 mm shim/spacer,1,set,Gate A3 aktif optik yol icin hassas aralik,ANA HEDEF
+0.4 mm shim/spacer,1,set,Dogrulama varyanti,TEST
+0.8 mm shim/spacer,1,set,Dogrulama varyanti,TEST
+1.0 mm shim/spacer,1,set,Sadece doyum siniri kontrolu,TEST

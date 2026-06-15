@@ -1,0 +1,18 @@
+name,direction,type,unit,update_rate,description
+STATE,module_to_main,uint8,enum,1 Hz,PhotoStateV2_t current state
+FAULT,module_to_main,uint8,enum,on_change,PhotoFaultV2_t current fault
+READY,module_to_main,bool,,on_change,Module ready for measurement
+O3_ENABLE_SAFE,module_to_main,bool,,on_change,Ozone generation permission
+PPM,module_to_main,float,ppm,1 Hz,Calculated ozone concentration
+UG_ML,module_to_main,float,ug/mL,1 Hz,Therapy display conversion placeholder
+ABSORBANCE,module_to_main,float,AU,1 Hz,ln/I0 I derived absorbance
+REF_MV,module_to_main,float,mV,1 Hz,Reference photodiode voltage
+MEAS_MV,module_to_main,float,mV,1 Hz,Measurement photodiode voltage
+FLOW_LPM,module_to_main,float,L/min,1 Hz,Bypass flow
+TEMP_C,module_to_main,float,C,1 Hz,Optical cell or gas temperature
+TREATMENT_ACTIVE,main_to_module,bool,,on_change,Treatment cycle active
+ZERO_REQ,main_to_module,bool,,pulse,Request auto-zero
+SERVICE_SPAN_REQ,main_to_module,bool,,level,Enter service span mode
+O3_SETPOINT,main_to_module,float,ppm,optional,Optional target for consistency check only
+CMD_CLEAR_FAULT,main_to_module,bool,,pulse,Clear latched fault after condition removed
+

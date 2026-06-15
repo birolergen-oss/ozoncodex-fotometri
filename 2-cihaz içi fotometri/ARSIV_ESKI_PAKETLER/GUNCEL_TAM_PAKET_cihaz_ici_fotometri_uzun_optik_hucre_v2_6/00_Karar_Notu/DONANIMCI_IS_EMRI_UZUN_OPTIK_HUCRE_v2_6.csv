@@ -1,0 +1,11 @@
+﻿id,oncelik,sorumlu,is,kabul_kriteri,durum
+REV-B-001,P0,Donanimci,Ana mimariyi uzun optik hucre olarak onayla,2 mm mini hucre ana yol degil,OPEN
+REV-B-002,P0,Mekanik tasarimci,250-350 mm fiziksel hucre CAD taslagi hazirla,STEP/DXF ve montaj delikleri hazir,OPEN
+REV-B-003,P0,Optik tasarimci,0.6 mm Gate A3 aktif optik yol/cuvette gap icin optik eksen tasarla,UV kaynak ve dedektor hizasi tanimli,OPEN
+REV-B-004,P0,Donanimci,TIA ana PCB mi preamp kart mi kararini ver,Rev-B elektrik mimarisi kilitli,OPEN
+REV-B-005,P0,PCB tasarimci,Uzun hucre arayuzune gore PCB'yi yeniden yerlesimle tasarla,Hucre konnektorleri ve ekranli sinyal arayuzu eklendi,OPEN
+REV-B-006,P0,Firmware,Sicaklik basinc debi kompanzasyonunu zorunlu hale getir,Normalize olcum formulu ve telemetri hazir,OPEN
+REV-B-007,P0,Test,0.4/0.6/0.8 mm aktif yol dogrulama test planini uygula; 1 mm doyum riski olarak kontrol edilir,Aktif yol secimi bench veriyle yapildi,OPEN
+REV-B-008,P0,Uretim,Destructor/tahliye ve kacak testini uretim testine ekle,PASS/FAIL kriterleri tanimli,OPEN
+
+

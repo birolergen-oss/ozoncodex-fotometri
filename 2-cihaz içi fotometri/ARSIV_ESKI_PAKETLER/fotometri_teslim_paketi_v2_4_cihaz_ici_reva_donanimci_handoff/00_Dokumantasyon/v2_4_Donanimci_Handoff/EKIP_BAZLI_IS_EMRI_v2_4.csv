@@ -1,0 +1,11 @@
+ekip,is,ana_dosya,kapanis_kriteri,oncelik
+PCB tasarimci,17 unassigned pad sorununu kapat,01_PCB/18_Routing_Draft_v2_2/UNASSIGNED_PADS_v2_2.csv,Unassigned pad listesi sifir,P0
+PCB tasarimci,Gercek routing yap,01_PCB/18_Routing_Draft_v2_2/fotometri_254nm_v2_2_net_assigned_routing_draft.kicad_pcb,Tum netler route edildi,P0
+PCB tasarimci,DRC/ERC temizle,01_PCB/19_Routing_DRC_ERC_Closure_v2_3/PCB_ROUTING_DRC_ERC_CLOSURE_PLAN_v2_3.md,Temiz DRC ve ERC raporu,P0
+PCB tasarimci,Uretim ciktilarini al,01_PCB/16_EVT_Fab_Baslangic_v2_1/EVT_PCB_FAB_HANDOFF_v2_1.md,Gerber drill BOM PnP assembly drawing,P0
+Mekanik modelci,Rev-A blok CAD hazirla,03_Mekanik_Optik/10_Cihaz_Ici_RevA/CIHAZ_ICI_OLCU_REFERANSI_REVA.md,Fotometri bracket hortum destroyer fan bloklari CAD'de,P0
+Mekanik modelci,Bracket/hortum/egzoz yerlesimini ciz,03_Mekanik_Optik/10_Cihaz_Ici_RevA/BRACKET_HORTUM_EGZOZ_YERLESIM_REVA.md,R25-R35 hortum radiusu ve servis bosluklari gosterildi,P0
+Donanimci,i-mode arayuzunu dogrula,02_Firmware/11_iMode_Integration_v2_1/IMODE_FOTOMETRI_INTERFACE_CONTRACT_v2_1.md,Guc UART fault ready O3 enable pinleri onaylandi,P0
+Donanimci,Valf/flow/UV kaynak gereksinimini dogrula,01_PCB/15_Cihaz_Ici_Modul_v2_0/PCB_DEGISIM_SPEKI_v2_0.md,V1 V2 V3 flow temp UV monitor gereksinimleri kapandi,P0
+Test QA,EVT test planini hazirla,05_Test_Kalibrasyon/09_EVT_Uretim_Baslangic_v2_1/EVT_ACCEPTANCE_TEST_MATRIX_v2_1.csv,EVT log sablonlari ve kabul kriterleri hazir,P1
+

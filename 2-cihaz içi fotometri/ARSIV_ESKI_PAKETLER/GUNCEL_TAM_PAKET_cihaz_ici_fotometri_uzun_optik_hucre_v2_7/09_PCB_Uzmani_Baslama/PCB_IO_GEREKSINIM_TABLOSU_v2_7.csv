@@ -1,0 +1,24 @@
+﻿Grup,Sinyal,Gereksinim,Tip,Not
+Besleme,+12V_IN,Cihaz icinden gelen besleme,Power,Valf ve UV surucu akimi dikkate alinacak
+Besleme,+5V veya +3V3,Logic/analog besleme,Power,Analog ve dijital filtreleme ayrilacak
+Besleme,GND,Ortak referans,Power,Analog/dijital bolgelendirme sart
+UV,UV_EN,UV kaynak aktif/pasif kontrol,Dijital cikis,LED veya lamba surucu enable
+UV,UV_PWM veya UV_SET,UV gucu ayari,Dijital/PWM/Analog,Secilen UV kaynaga gore
+UV,UV_FAULT,UV surucu hata bildirimi,Dijital giris,Opsiyonel
+Fotodiyot,PD_TIA_OUT,Fotodiyot preamp cikisi,Analog,ADC'ye yakin veya dusuk empedansli tasinacak
+Fotodiyot,PD_REF veya REF_CH,Referans kanal,Analog/Opsiyonel,Dual-beam veya referans LED/detektor mimarisine gore
+Valf,V_SAMPLE,Numune hatti valfi,Driver cikisi,Solenoid akimina gore MOSFET/flyback
+Valf,V_ZERO,O2 flush zero valfi,Driver cikisi,Auto-zero icin kritik
+Valf,V_PURGE,Bypass/tahliye valfi,Driver cikisi,Purge/vent icin
+Sensor,PRESSURE_IN,BasinÃ§ sensoru,Analog/I2C/SPI,Aralik mekanik/pnomatik ekiple netlesecek
+Sensor,TEMP_IN,Sicaklik sensoru,Analog/I2C,Optik hucre/gaz sicakligi
+Sensor,FLOW_OK,Debi var/yok bilgisi,Dijital giris,Debi sensoru yoksa flow switch opsiyon
+Sensor,FLOW_ANALOG,Debi sensoru analog cikis,Analog giris,Opsiyonel
+Guvenlik,DESTRUCTOR_OK,Destructor/tahliye hazir,Dijital giris,Hata durumunda ozon uretimi kilitlenir
+Haberlesme,UART_TX_RX,Servis veya ana kart haberlesme,Dijital,Opsiyonel temel arayuz
+Haberlesme,RS485_A_B,Endustriyel haberlesme,Diferansiyel,Opsiyonel footprint
+Haberlesme,CAN_H_L,CAN haberlesme,Diferansiyel,Opsiyonel footprint
+Programlama,SWDIO_SWCLK,MCU programlama/debug,Dijital,Servis pad/konnektor
+Olcum,ACTIVE_PATH,0.6 mm Gate A3 aktif optik yol,Tasarim hedefi,Fiziksel govde boyu ile karistirilmayacak
+Olcum,MEAS_RANGE,1-120 ug/mL O3 olcum araligi,Tasarim hedefi,TIA/ADC doyuma girmeyecek sekilde secilecek
+Olcum,SHIM_SET,0.4/0.6/0.8 mm dogrulama shimleri,Mekanik/Test,1.0 mm sadece doyum siniri kontrolu

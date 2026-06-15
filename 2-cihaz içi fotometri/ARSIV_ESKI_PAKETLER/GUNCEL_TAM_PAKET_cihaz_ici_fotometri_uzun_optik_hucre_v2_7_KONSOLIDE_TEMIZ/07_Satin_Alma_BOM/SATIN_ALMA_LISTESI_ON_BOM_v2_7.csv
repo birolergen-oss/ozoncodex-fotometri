@@ -1,0 +1,21 @@
+﻿Kalem,Adet,Birim,Aciklama,Durum
+UV-C kaynak,1,adet,"254 nm UV kaynak - aday: Vishay VLMU35CM (quartz pencere, SMD, Digikey mevcut)",ADAY BELIRLENDI - VLMU35CM
+Olcum fotodiyot,1,adet,"254 nm uyumlu UV fotodiyot - v2.4: Hamamatsu S12742-254 korunuyor, stok teyit edilecek",SECILDI - S12742-254 (stok teyidi)
+Referans fotodiyot,1,adet,Kaynak stabilizasyonu icin referans kanal - v2.4: Hamamatsu S12742-254 korunuyor,SECILDI - S12742-254 (stok teyidi)
+TIA opamp,1-2,adet,Dusuk bias akimli transimpedans opamp - v2.4: OPA2188AIDR (TI) korunuyor,SECILDI - OPA2188AIDR
+ADC,1,adet,"Yuksek cozunurluk analog olcum ADC - once STM32G431 dahili 12-bit ile bench test, yetersizse ADS1115 eklenir",DAHILI ADC ILE BASLA
+MCU veya arayuz,1,adet,"i-mode ana karta uygun kontrol/haberlesme - v2.4: STM32G431CBU6 korunuyor, UART/RS485/CAN destekler",SECILDI - STM32G431CBU6
+Sicaklik sensoru,1,adet,"Hucre/ortam kompanzasyonu icin - BMP390 dahili sicaklik olcumu yeterli olabilir, ayri sensore once gerek yok",BMP390 ILE BIRLESTIRILEBILIR
+Basinc sensoru,1,adet,Olcum kompanzasyonu icin ZORUNLU (Gate B1). Aday: Bosch BMP390 (BMP388 obsolete oldu),ADAY BELIRLENDI - BMP390
+Debi sensoru veya FLOW_OK,1,adet,Numune akis kontrolu - FLOW_OK (flow switch) veya FLOW_ANALOG (Sensirion SFM3000 sinifi) - mekanik ekiple netlesecek,SECENEKLER BELIRLENDI
+Ekranli kablo,1,set,Fotodiyot/preamp ile ana PCB arasi,SECILECEK
+Konnektor seti,1,set,Hucre-preamp-ana PCB baglantilari,SECILECEK
+Quartz pencere,2,adet,UV-C uyumlu optik pencere,SECILECEK
+Ozon uyumlu conta,1,set,FFKM/PTFE vb. malzeme donanimci onayi ile,SECILECEK
+Siyah anodize hucre govdesi,1,adet,250-350 mm fiziksel govde,MEKANIK TASARIM
+0.6 mm shim/spacer,1,set,Gate A3 aktif optik yol icin hassas aralik,ANA HEDEF
+0.4 mm shim/spacer,1,set,Dogrulama varyanti,TEST
+0.8 mm shim/spacer,1,set,Dogrulama varyanti,TEST
+1.0 mm shim/spacer,1,set,Sadece doyum siniri kontrolu,TEST
+
+

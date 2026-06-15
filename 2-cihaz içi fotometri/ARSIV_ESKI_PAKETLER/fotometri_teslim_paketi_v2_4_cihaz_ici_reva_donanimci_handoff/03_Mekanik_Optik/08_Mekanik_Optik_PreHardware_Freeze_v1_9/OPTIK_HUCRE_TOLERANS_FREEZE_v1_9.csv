@@ -1,0 +1,7 @@
+Feature,Nominal,Pre-hardware tolerance target,Verification method,Status
+Optical path length,100 mm,+/-0.2 mm,Caliper/CMM,PENDING
+Quartz window diameter,12 mm,+0.0/-0.1 mm,Incoming inspection,PENDING
+Quartz window thickness,2 mm,+/-0.1 mm,Incoming inspection,PENDING
+O-ring groove width,TBD by selected O-ring,Manufacturer table,Drawing review,PENDING
+Gas port,1/8 or 1/4 SS fitting,As fitting datasheet,Thread gauge,PENDING
+Detector alignment,centered to beam,+/-0.5 mm,Optical jig,PENDING

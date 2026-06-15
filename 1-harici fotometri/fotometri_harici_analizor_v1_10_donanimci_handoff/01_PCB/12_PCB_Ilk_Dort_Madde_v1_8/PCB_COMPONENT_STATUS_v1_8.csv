@@ -1,0 +1,7 @@
+metric,count,note
+schematic_refs_unique,50,Regex extraction; excludes power symbols
+pcb_footprints_total,28,All footprint blocks in .kicad_pcb
+pcb_refs_unique,23,Footprints with Reference property
+missing_schematic_refs_on_pcb,27,Resolve before production
+extra_pcb_refs_not_in_schematic,0,Check stale/mechanical artifacts
+bom_rows,70,BOM_v1_5 rows

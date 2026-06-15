@@ -1,0 +1,9 @@
+gate,area,item,status,blocking_for_designer_handoff,evidence
+1,System,External analyzer scope defined,PASS,YES,00_Dokumantasyon/v1_10_Harici_Analizor_Handoff/HARICI_ANALIZOR_DONANIMCI_HANDOFF_v1_10.md
+2,PCB,Net-assigned routing draft exists,PASS,YES,01_PCB/15_Harici_Analizor_Routing_Draft_v1_10/fotometri_harici_analizor_v1_10_net_assigned_routing_draft.kicad_pcb
+3,PCB,Unassigned pad list exists,PASS,YES,01_PCB/15_Harici_Analizor_Routing_Draft_v1_10/UNASSIGNED_PADS_v1_10.csv
+4,PCB,DRC report exists,PASS,YES,01_PCB/15_Harici_Analizor_Routing_Draft_v1_10/DRC_harici_analizor_routing_draft_v1_10.rpt
+5,Interface,External analyzer interface note exists,PASS,YES,04_Entegrasyon_Ozon_Jeneratoru/04_Harici_Analizor_Arayuz_v1_10/HARICI_ANALIZOR_ARAYUZ_NOTU_v1_10.md
+6,PCB,Real routing completed,BLOCKED,NO,Designer task after handoff
+7,PCB,Gerber fab release ready,BLOCKED,NO,Designer task after routing
+

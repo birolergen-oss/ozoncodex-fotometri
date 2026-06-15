@@ -1,0 +1,2 @@
+serial_number,pcb_revision,fw_version,date_time,operator,vin_v,iin_ma,v3v3_a,v3v3_d,dark_adc_ref,dark_adc_meas,uv_adc_ref,uv_adc_meas,noise_lsb,uart_pass,alarm_pass,cal_status,result,notes
+,,,,,,,,,,,,,,,,,,,

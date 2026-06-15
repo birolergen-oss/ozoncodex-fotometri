@@ -1,0 +1,13 @@
+gate,area,item,status,blocking_for_evt_start,evidence
+1,System,i-mode embedded module architecture defined,PASS,YES,00_Dokumantasyon/v2_0_Cihaz_Ici_Otomatik_Kalibrasyon/V2_0_CIHAZ_ICI_FOTOMETRI_RAPORU.md
+2,System,Auto-zero not continuous span decision recorded,PASS,YES,00_Dokumantasyon/v2_1_Uretime_Baslama/V2_1_URETIME_BASLAMA_RAPORU.md
+3,Interface,i-mode connector and signal contract defined,PASS,YES,02_Firmware/11_iMode_Integration_v2_1/IMODE_FOTOMETRI_INTERFACE_CONTRACT_v2_1.md
+4,Firmware,AutoCal state-machine source exists,PASS,YES,02_Firmware/10_Cihaz_Ici_AutoCal_StateMachine_v2_0/therapy_photometry_v2.c
+5,PCB,EVT fab handoff rules defined,PASS,YES,01_PCB/16_EVT_Fab_Baslangic_v2_1/EVT_PCB_FAB_HANDOFF_v2_1.md
+6,PCB,Real KiCad routing completed,BLOCKED,YES,01_PCB/17_KiCad_CLI_Kontrol_v2_1/KICAD_CLI_KONTROL_RAPORU_v2_1.md
+7,PCB,DRC ERC clean report attached,BLOCKED,YES,01_PCB/17_KiCad_CLI_Kontrol_v2_1/DRC_fotometri_254nm_v1_8_complete_v2_1.rpt
+8,BOM,EVT purchase freeze list exists,PASS,YES,01_PCB/16_EVT_Fab_Baslangic_v2_1/EVT_BOM_PURCHASE_FREEZE_v2_1.csv
+9,Mechanical,i-mode mechanical pneumatic handoff exists,PASS,YES,03_Mekanik_Optik/09_iMode_Montaj_v2_1/IMODE_MEKANIK_PNOMATIK_HANDOFF_v2_1.md
+10,Mechanical,Actual i-mode internal dimensions attached,BLOCKED,YES,Physical measurement required
+11,Test,EVT acceptance matrix exists,PASS,YES,05_Test_Kalibrasyon/09_EVT_Uretim_Baslangic_v2_1/EVT_ACCEPTANCE_TEST_MATRIX_v2_1.csv
+12,QA,EVT decision form exists,PASS,YES,00_Dokumantasyon/v2_1_Uretime_Baslama/URETIME_BASLAMA_KARAR_FORMU_v2_1.md

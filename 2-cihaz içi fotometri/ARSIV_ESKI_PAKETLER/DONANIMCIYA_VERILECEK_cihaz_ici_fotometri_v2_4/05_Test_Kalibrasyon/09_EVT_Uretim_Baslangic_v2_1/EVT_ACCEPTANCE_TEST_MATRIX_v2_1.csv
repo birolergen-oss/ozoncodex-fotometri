@@ -1,0 +1,17 @@
+id,phase,test,method,acceptance,status
+EVT-001,Bringup,Power rails,Measure 12V 3V3 analog rail ripple,Within design limits and no overheating,PLANNED
+EVT-002,Bringup,UART telemetry,Read 1 Hz telemetry from i-mode mainboard or PC adapter,No dropped frames for 30 min,PLANNED
+EVT-003,Optical,UV source monitor,Enable UV and log ref_mv,Stable after warmup within configured window,PLANNED
+EVT-004,Optical,Photodiode saturation,Expose zero and sample paths,No ref/meas saturation in normal range,PLANNED
+EVT-005,Pneumatic,Valve matrix,Toggle V1 V2 V3 and verify flow path,Each mode matches valve matrix,PLANNED
+EVT-006,Pneumatic,Flow range,Measure bypass flow,0.1-0.5 L/min or approved revised range,PLANNED
+EVT-007,Calibration,Auto-zero,Run startup zero purge and I0 capture,absorbance abs <= zero_abs_max,PLANNED
+EVT-008,Calibration,Purge recovery,Measure ozone then purge,Absorbance returns to zero limit,PLANNED
+EVT-009,Safety,Flow fault,Block flow during measure,O3_ENABLE_SAFE clears and FAULT_N active,PLANNED
+EVT-010,Safety,ADC fault simulation,Disconnect or force invalid ADC,FAULT_SAFE_SHUTDOWN reached,PLANNED
+EVT-011,Safety,UV weak simulation,Reduce/disable UV source,UV_WEAK fault or equivalent,PLANNED
+EVT-012,Metrology,Service span,Use reference analyzer or known gas,Error within project tolerance,PLANNED
+EVT-013,EMI,HV on noise,Run ozone PSU/HV active and log ADC noise,Noise within accepted limit or mitigation opened,PLANNED
+EVT-014,Drift,8 hour zero drift,Log zero/reference over 8 h,Drift below configured limit,PLANNED
+EVT-015,System,Treatment cycle integration,Run complete treatment sequence,No unsafe ozone enable and valid telemetry,PLANNED
+

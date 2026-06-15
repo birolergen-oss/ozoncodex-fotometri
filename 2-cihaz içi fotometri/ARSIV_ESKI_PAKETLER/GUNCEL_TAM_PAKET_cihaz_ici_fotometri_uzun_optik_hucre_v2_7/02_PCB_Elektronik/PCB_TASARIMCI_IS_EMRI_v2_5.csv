@@ -1,0 +1,16 @@
+﻿id,oncelik,is,detay,kabul_kriteri,durum
+PCB-001,P0,KiCad proje acilisi,01_KiCad_Kaynak/fotometri_v2_1.kicad_pro ve fixed PCB dosyasi kontrol edilecek,Proje KiCad 10 ile hatasiz acilir,OPEN
+PCB-002,P0,Footprint kalici duzeltme,U1 QFN D2/D3 TO-5 ve R3/R4 duzeltmeleri footprint seviyesinde dogrulanacak,DRC kisa devre uretmez,OPEN
+PCB-003,P0,ERC kapanisi,Schematic ERC calistirilacak,Kritik ERC hata sayisi 0,OPEN
+PCB-004,P0,Net routing,Tum zorunlu netler manuel route edilecek,Unconnected item 0 veya bilincli NC,OPEN
+PCB-005,P0,Analog bolge,TIA fotodiyot ADC hatlari kisa guard/shield ile route edilecek,Donanimci analog inceleme onayi,OPEN
+PCB-006,P0,Guc ve valf hatlari,+12V 3V3 UV valf surucu hatlari akim/genislik kuralina gore route edilecek,Track width ve clearance kurallari PASS,OPEN
+PCB-007,P0,Copper zone,GND/GNDA zone ve tek nokta baglanti karari uygulanacak,DRC temiz ve donanimci onayli,OPEN
+PCB-008,P0,DRC kapanisi,KiCad DRC calistirilacak,Kritik DRC hata sayisi 0,OPEN
+PCB-009,P0,Gerber export,Final KiCad dosyasindan Gerber/drill alinacak,Gerber viewer ile dogrulanmis,OPEN
+PCB-010,P0,BOM/PnP export,BOM ve pick-place final dosyadan alinacak,Montajci tarafindan okunabilir CSV,OPEN
+PCB-011,P0,Assembly drawing,Komponent yerlesim PDF veya resim ciktilari alinacak,Montaj yonu ve referanslar net,OPEN
+PCB-012,P0,Release zip,03_Uretici_Cikti_Sablonu yapisi doldurulacak,PCB ureticisine gonderilebilir final zip,OPEN
+
+
+

@@ -1,0 +1,7 @@
+Kontrol,Beklenen,Olculen/Durum,Onay
+Host math tests,PASS,,
+STM32 clean build,0 error,,
+ADC zero noise,< target,,
+UART protocol smoke,PASS,,
+Calibration write/read CRC,PASS,,
+Watchdog reset behavior,PASS,,

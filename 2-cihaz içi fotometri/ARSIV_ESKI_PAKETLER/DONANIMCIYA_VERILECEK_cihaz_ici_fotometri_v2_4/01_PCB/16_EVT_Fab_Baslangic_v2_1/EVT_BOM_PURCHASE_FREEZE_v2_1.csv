@@ -1,0 +1,15 @@
+category,ref_or_block,qty,description,preferred_mpn,status,ev_requirements,notes
+Optical,D1,1,254 nm photodiode,Hamamatsu S12742-254,FREEZE_PENDING,UV254 sensitivity and package confirmed,Confirm supplier lead time
+Analog,U2,1,Dual zero drift opamp,OPA2188AIDR,FREEZE_PENDING,Low offset low bias current SOIC-8,Footprint must match
+Analog,Rf options,6,TIA feedback resistor options 1M/10M/100M,TBD precision low leakage,EVT_OPTIONS,0.1 percent preferred,Keep DNP options
+Analog,Cf options,6,TIA compensation capacitor options 10/22/47pF,TBD C0G/NP0,EVT_OPTIONS,Low leakage C0G required,
+Protection,ESD/TVS,as needed,UART IO and solenoid transient protection,TBD,FREEZE_PENDING,Must survive valve and HV environment,
+Valves,V1,1,Sample bypass solenoid,TBD,FREEZE_PENDING,Ozone compatible wetted material,Normally closed preferred
+Valves,V2,1,Zero air solenoid,TBD,FREEZE_PENDING,Ozone compatible wetted material,Normally closed preferred
+Valves,V3,1,Purge vent solenoid,TBD,EVT_OPTION,Ozone compatible wetted material,Recommended for EVT
+Pneumatic,FLOW1,1,Flow switch or analog flow sensor,TBD,FREEZE_PENDING,0.1-0.5 L/min range,Analog preferred if cost allows
+Pneumatic,Destroyer,1,Ozone catalytic destroyer,TBD,FREEZE_PENDING,No direct room exhaust,Size for bypass and purge flow
+Connector,J1,1,Mainboard interface connector,TBD locking,FREEZE_PENDING,12 pins minimum locking harness,Pinout in v2.1 contract
+Mechanical,Quartz windows,2,UV grade fused silica,TBD,FREEZE_PENDING,254 nm transmission verified,Match optical cell drawing
+Mechanical,Seals,as needed,Ozone compatible O-ring/PTFE/Kalrez,TBD,FREEZE_PENDING,Ozone and cleaning compatible,Compression validated in EVT
+

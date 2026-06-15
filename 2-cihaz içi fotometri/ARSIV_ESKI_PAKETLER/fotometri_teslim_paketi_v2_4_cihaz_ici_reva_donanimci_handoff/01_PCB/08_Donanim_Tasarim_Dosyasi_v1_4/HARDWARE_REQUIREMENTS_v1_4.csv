@@ -1,0 +1,9 @@
+ID,Kategori,Gereksinim,Hedef/Kabul,Durum
+HW-REQ-001,Guc,J1 üzerinden 12 VDC giriş,10.8-13.2 VDC,Tasarımda
+HW-REQ-002,Guc,Analog ve dijital 3.3 V ayrımı,Ayrı LDO; tek nokta GND,Tasarımda
+HW-REQ-003,Analog,İki kanallı TIA,REF ve MEAS simetrik,Tasarımda
+HW-REQ-004,Analog,TIA çıkışı ADC aralığında kalmalı,"0.05-3.0 V hedef, raya yapışma yok",EVT doğrulama
+HW-REQ-005,Optik,Fotodiyot 254 nm dar bant,S12742-254 veya onaylı muadil,Tedarik kontrol
+HW-REQ-006,PCB,4 katman önerisi,Kesintisiz GND plane,Layout gerekli
+HW-REQ-007,EMC,HV kablolardan ayrım,"Analog bölge min. 30 mm, ekranlama opsiyonlu",EVT/DVT
+HW-REQ-008,Uretim,Gerber/drill/pnp çıktısı,PCB siparişi öncesi zorunlu,Eksik

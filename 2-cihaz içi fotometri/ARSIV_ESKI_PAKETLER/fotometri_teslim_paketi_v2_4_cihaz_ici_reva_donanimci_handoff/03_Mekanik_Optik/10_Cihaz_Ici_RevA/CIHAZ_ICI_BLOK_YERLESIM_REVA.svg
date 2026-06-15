@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect x="0" y="0" width="1200" height="800" fill="#ffffff"/>
+  <text x="600" y="45" font-family="Arial" font-size="28" text-anchor="middle" fill="#111">Cihaz Ici Fotometri Modulu Rev-A Blok Yerlesim Referansi</text>
+  <text x="600" y="78" font-family="Arial" font-size="16" text-anchor="middle" fill="#444">Referans ic hacim: 360 x 220 x 245 mm | Fotometri modul: 180 x 75 x 75 mm</text>
+
+  <!-- main internal volume -->
+  <rect x="110" y="120" width="980" height="520" rx="18" fill="#f8fafc" stroke="#111827" stroke-width="4"/>
+  <text x="600" y="150" font-family="Arial" font-size="18" text-anchor="middle" fill="#111827">IC KULLANILABILIR HACIM - USTTEN BLOK YERLESIM</text>
+  <text x="135" y="620" font-family="Arial" font-size="16" fill="#111827">ON PANEL TARAFI</text>
+  <text x="930" y="620" font-family="Arial" font-size="16" fill="#111827">ARKA PANEL TARAFI</text>
+
+  <!-- photometry module -->
+  <rect x="180" y="260" width="360" height="150" rx="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+  <text x="360" y="292" font-family="Arial" font-size="20" text-anchor="middle" fill="#1e3a8a">Fotometri Modul + Bracket</text>
+  <text x="360" y="322" font-family="Arial" font-size="16" text-anchor="middle" fill="#1e3a8a">180 x 75 x 75 mm</text>
+  <rect x="270" y="345" width="180" height="50" rx="6" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="360" y="376" font-family="Arial" font-size="15" text-anchor="middle" fill="#1e3a8a">Optik hucre 90 x 35 x 35</text>
+
+  <!-- valve fitting -->
+  <rect x="610" y="275" width="230" height="130" rx="10" fill="#dcfce7" stroke="#15803d" stroke-width="3"/>
+  <text x="725" y="312" font-family="Arial" font-size="20" text-anchor="middle" fill="#14532d">Valf / Fitting</text>
+  <text x="725" y="342" font-family="Arial" font-size="16" text-anchor="middle" fill="#14532d">Gaz dagitim hatti</text>
+  <text x="725" y="372" font-family="Arial" font-size="15" text-anchor="middle" fill="#14532d">Ø6 mm hortum</text>
+
+  <!-- destroyer fan -->
+  <rect x="865" y="255" width="170" height="170" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="3"/>
+  <text x="950" y="298" font-family="Arial" font-size="20" text-anchor="middle" fill="#7f1d1d">Destroyer</text>
+  <text x="950" y="326" font-family="Arial" font-size="18" text-anchor="middle" fill="#7f1d1d">+ Fan</text>
+  <circle cx="950" cy="370" r="34" fill="#fecaca" stroke="#b91c1c" stroke-width="2"/>
+  <text x="950" y="376" font-family="Arial" font-size="13" text-anchor="middle" fill="#7f1d1d">EGZOZ</text>
+
+  <!-- PCB -->
+  <rect x="350" y="165" width="430" height="70" rx="8" fill="#fef9c3" stroke="#a16207" stroke-width="3"/>
+  <text x="565" y="194" font-family="Arial" font-size="18" text-anchor="middle" fill="#713f12">Ana PCB / ADC / Guc baglanti rezervi</text>
+  <text x="565" y="219" font-family="Arial" font-size="14" text-anchor="middle" fill="#713f12">Analog bolge fotometriye yakin, HV/gucten uzak</text>
+
+  <!-- arrows flow -->
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#111827" />
+    </marker>
+  </defs>
+  <line x1="130" y1="335" x2="180" y2="335" stroke="#111827" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="148" y="322" font-family="Arial" font-size="13" text-anchor="middle" fill="#111827">O3 giris</text>
+  <line x1="540" y1="335" x2="610" y2="335" stroke="#111827" stroke-width="4" marker-end="url(#arrow)"/>
+  <line x1="840" y1="335" x2="865" y2="335" stroke="#111827" stroke-width="4" marker-end="url(#arrow)"/>
+  <line x1="1035" y1="335" x2="1085" y2="335" stroke="#111827" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="1060" y="322" font-family="Arial" font-size="13" text-anchor="middle" fill="#111827">Egzoz</text>
+
+  <!-- service space notes -->
+  <rect x="175" y="435" width="370" height="90" rx="8" fill="#ffffff" stroke="#64748b" stroke-dasharray="8 5" stroke-width="2"/>
+  <text x="360" y="465" font-family="Arial" font-size="16" text-anchor="middle" fill="#334155">Servis boslugu: min. 20 mm</text>
+  <text x="360" y="493" font-family="Arial" font-size="16" text-anchor="middle" fill="#334155">Modul sokme yonu: min. 50 mm</text>
+
+  <rect x="700" y="455" width="300" height="70" rx="8" fill="#ffffff" stroke="#64748b" stroke-dasharray="8 5" stroke-width="2"/>
+  <text x="850" y="485" font-family="Arial" font-size="16" text-anchor="middle" fill="#334155">Hortum radius: R25-R35</text>
+  <text x="850" y="510" font-family="Arial" font-size="16" text-anchor="middle" fill="#334155">Fitting boslugu: 35-40 mm</text>
+</svg>

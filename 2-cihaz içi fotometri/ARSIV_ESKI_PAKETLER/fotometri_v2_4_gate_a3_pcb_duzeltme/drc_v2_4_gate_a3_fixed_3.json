@@ -1,0 +1,4651 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-06-13T23:29:07",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.3",
+    "schematic_parity": [],
+    "source": "fotometri_v2_4_gate_a3_fixed.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [+12V_CLEAN] L1 ayak F.Cu",
+                    "pos": {
+                        "x": 11.0,
+                        "y": 13.0
+                    },
+                    "uuid": "fd3dca7a-ee1a-4599-b06e-498163e0784f"
+                },
+                {
+                    "description": "IN için [+12V_CLEAN] U4 ayak F.Cu",
+                    "pos": {
+                        "x": 17.05,
+                        "y": 13.3
+                    },
+                    "uuid": "3e504cbb-4e06-4e9c-ba87-4cf1944d167f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "IN için [+12V_CLEAN] U3 ayak F.Cu",
+                    "pos": {
+                        "x": 17.05,
+                        "y": 7.3
+                    },
+                    "uuid": "316dd372-461f-4564-a66c-eef3b92b4b7d"
+                },
+                {
+                    "description": "IN için [+12V_CLEAN] U4 ayak F.Cu",
+                    "pos": {
+                        "x": 17.05,
+                        "y": 13.3
+                    },
+                    "uuid": "3e504cbb-4e06-4e9c-ba87-4cf1944d167f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "IN için [+12V_CLEAN] U4 ayak F.Cu",
+                    "pos": {
+                        "x": 17.05,
+                        "y": 13.3
+                    },
+                    "uuid": "3e504cbb-4e06-4e9c-ba87-4cf1944d167f"
+                },
+                {
+                    "description": "1 için [+12V_CLEAN] C3 ayak F.Cu",
+                    "pos": {
+                        "x": 21.5,
+                        "y": 12.0
+                    },
+                    "uuid": "6c9d72b4-8a9d-4239-b536-99520204a60c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 için [+12V_CLEAN] C1 ayak F.Cu",
+                    "pos": {
+                        "x": 21.5,
+                        "y": 6.0
+                    },
+                    "uuid": "294ae1b4-999e-419e-95c3-22ee5791dbe6"
+                },
+                {
+                    "description": "IN için [+12V_CLEAN] U3 ayak F.Cu",
+                    "pos": {
+                        "x": 17.05,
+                        "y": 7.3
+                    },
+                    "uuid": "316dd372-461f-4564-a66c-eef3b92b4b7d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "7 için [+12V_CLEAN] U5 ayak F.Cu",
+                    "pos": {
+                        "x": 26.54,
+                        "y": 49.365
+                    },
+                    "uuid": "ed927fd0-bb11-49c3-b2bf-f3795ab092c4"
+                },
+                {
+                    "description": "IN için [+12V_CLEAN] U4 ayak F.Cu",
+                    "pos": {
+                        "x": 17.05,
+                        "y": 13.3
+                    },
+                    "uuid": "3e504cbb-4e06-4e9c-ba87-4cf1944d167f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 için [+12V_FUSED] L1 ayak F.Cu",
+                    "pos": {
+                        "x": 9.0,
+                        "y": 13.0
+                    },
+                    "uuid": "22a2024b-aecb-423b-8fe3-1f6209a39e42"
+                },
+                {
+                    "description": "2 için [+12V_FUSED] F1 ayak F.Cu",
+                    "pos": {
+                        "x": 10.5,
+                        "y": 9.0
+                    },
+                    "uuid": "85c51f08-aa2a-41f3-9da4-47c04efc600a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 için [+12V_IN] J1 ayak F.Cu",
+                    "pos": {
+                        "x": -1.5,
+                        "y": 30.0
+                    },
+                    "uuid": "6331021f-f0d9-40d0-8311-8e28c6360e59"
+                },
+                {
+                    "description": "1 için [+12V_IN] F1 ayak F.Cu",
+                    "pos": {
+                        "x": 9.5,
+                        "y": 9.0
+                    },
+                    "uuid": "01c77791-0dda-43c8-b153-dc4c0d7e4cf6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 için [+12V_IN] F1 ayak F.Cu",
+                    "pos": {
+                        "x": 9.5,
+                        "y": 9.0
+                    },
+                    "uuid": "01c77791-0dda-43c8-b153-dc4c0d7e4cf6"
+                },
+                {
+                    "description": "2 için [+12V_IN] D1 ayak F.Cu",
+                    "pos": {
+                        "x": 10.5,
+                        "y": 5.0
+                    },
+                    "uuid": "0d42923b-dea0-4cfe-a661-3170ed46f3d1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "OUT için [+3V3_A] U3 ayak F.Cu",
+                    "pos": {
+                        "x": 18.0,
+                        "y": 4.7
+                    },
+                    "uuid": "8fcbf3ee-6ac6-4c2e-beda-bc73419a641c"
+                },
+                {
+                    "description": "EN için [+3V3_A] U3 ayak F.Cu",
+                    "pos": {
+                        "x": 18.0,
+                        "y": 7.3
+                    },
+                    "uuid": "5340a525-2e50-4fad-8e9b-9381d71f6ae3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "8 için [+3V3_A] U2 ayak F.Cu",
+                    "pos": {
+                        "x": 18.54,
+                        "y": 26.095
+                    },
+                    "uuid": "92b6eee2-384e-49d4-9c15-70fb2c1cb66e"
+                },
+                {
+                    "description": "1 için [+3V3_A] C2 ayak F.Cu",
+                    "pos": {
+                        "x": 22.5,
+                        "y": 9.0
+                    },
+                    "uuid": "34636e52-97b5-4b46-86c7-abd79d1cd678"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "8 için [+3V3_A] U2 ayak F.Cu",
+                    "pos": {
+                        "x": 18.54,
+                        "y": 26.095
+                    },
+                    "uuid": "92b6eee2-384e-49d4-9c15-70fb2c1cb66e"
+                },
+                {
+                    "description": "1 için [+3V3_A] C11 ayak F.Cu",
+                    "pos": {
+                        "x": 36.5,
+                        "y": 36.0
+                    },
+                    "uuid": "d60d19ac-c11b-4e4b-8c9c-18666a701452"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "SET için [+3V3_A] U3 ayak F.Cu",
+                    "pos": {
+                        "x": 18.95,
+                        "y": 7.3
+                    },
+                    "uuid": "18ab11ad-2911-4a0a-a4a3-af0fc448bad5"
+                },
+                {
+                    "description": "EN için [+3V3_A] U3 ayak F.Cu",
+                    "pos": {
+                        "x": 18.0,
+                        "y": 7.3
+                    },
+                    "uuid": "5340a525-2e50-4fad-8e9b-9381d71f6ae3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 için [+3V3_A] C2 ayak F.Cu",
+                    "pos": {
+                        "x": 22.5,
+                        "y": 9.0
+                    },
+                    "uuid": "34636e52-97b5-4b46-86c7-abd79d1cd678"
+                },
+                {
+                    "description": "SET için [+3V3_A] U3 ayak F.Cu",
+                    "pos": {
+                        "x": 18.95,
+                        "y": 7.3
+                    },
+                    "uuid": "18ab11ad-2911-4a0a-a4a3-af0fc448bad5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 için [+3V3_A] C11 ayak F.Cu",
+                    "pos": {
+                        "x": 36.5,
+                        "y": 36.0
+                    },
+                    "uuid": "d60d19ac-c11b-4e4b-8c9c-18666a701452"
+                },
+                {
+                    "description": "1 için [+3V3_A] C12 ayak F.Cu",
+                    "pos": {
+                        "x": 39.0,
+                        "y": 36.0
+                    },
+                    "uuid": "60460142-6b5b-4666-8a53-6d3aa5299e7e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "OUT için [+3V3_D] U4 ayak F.Cu",
+                    "pos": {
+                        "x": 17.05,
+                        "y": 10.7
+                    },
+                    "uuid": "8fc1282f-8ebf-4730-ac0f-d74a11402b59"
+                },
+                {
+                    "description": "EN için [+3V3_D] U4 ayak F.Cu",
+                    "pos": {
+                        "x": 18.95,
+                        "y": 13.3
+                    },
+                    "uuid": "3fb4ed0e-3edd-436e-ad27-ab69f65cfaf4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "EN için [+3V3_D] U4 ayak F.Cu",
+                    "pos": {
+                        "x": 18.95,
+                        "y": 13.3
+                    },
+                    "uuid": "3fb4ed0e-3edd-436e-ad27-ab69f65cfaf4"
+                },
+                {
+                    "description": "1 için [+3V3_D] C4 ayak F.Cu",
+                    "pos": {
+                        "x": 22.5,
+                        "y": 15.0
+                    },
+                    "uuid": "3b07c731-70b2-4151-8e86-c6f2332e0c83"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 için [+3V3_D] C4 ayak F.Cu",
+                    "pos": {
+                        "x": 22.5,
+                        "y": 15.0
+                    },
+                    "uuid": "3b07c731-70b2-4151-8e86-c6f2332e0c83"
+                },
+                {
+                    "description": "1 için [+3V3_D] C7 ayak F.Cu",
+                    "pos": {
+                        "x": 36.5,
+                        "y": 20.0
+                    },
+                    "uuid": "4e7af2cc-da73-41b1-bedb-4b448ddc57e9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 için [+3V3_D] C8 ayak F.Cu",
+                    "pos": {
+                        "x": 39.5,
+                        "y": 20.0
+                    },
+                    "uuid": "c7d623b4-6a79-4e3e-8738-43121ba0235e"
+                },
+                {
+                    "description": "1 için [+3V3_D] C7 ayak F.Cu",
+                    "pos": {
+                        "x": 36.5,
+                        "y": 20.0
+                    },
+                    "uuid": "4e7af2cc-da73-41b1-bedb-4b448ddc57e9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "VDD için [+3V3_D] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 41.25,
+                        "y": 24.5
+                    },
+                    "uuid": "4ee9a9cd-73e3-40ff-886d-f7afb5301499"
+                },
+                {
+                    "description": "1 için [+3V3_D] C9 ayak F.Cu",
+                    "pos": {
+                        "x": 42.5,
+                        "y": 20.0
+                    },
+                    "uuid": "550bdef5-5d1e-4fd6-96e0-ac7d6ba53d85"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 için [+3V3_D] C9 ayak F.Cu",
+                    "pos": {
+                        "x": 42.5,
+                        "y": 20.0
+                    },
+                    "uuid": "550bdef5-5d1e-4fd6-96e0-ac7d6ba53d85"
+                },
+                {
+                    "description": "1 için [+3V3_D] C8 ayak F.Cu",
+                    "pos": {
+                        "x": 39.5,
+                        "y": 20.0
+                    },
+                    "uuid": "c7d623b4-6a79-4e3e-8738-43121ba0235e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 için [+3V3_D] C9 ayak F.Cu",
+                    "pos": {
+                        "x": 42.5,
+                        "y": 20.0
+                    },
+                    "uuid": "550bdef5-5d1e-4fd6-96e0-ac7d6ba53d85"
+                },
+                {
+                    "description": "1 için [+3V3_D] C10 ayak F.Cu",
+                    "pos": {
+                        "x": 45.5,
+                        "y": 20.0
+                    },
+                    "uuid": "8cda9462-efdb-43f0-a85d-dd87e1f5e792"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 için [+3V3_D] C10 ayak F.Cu",
+                    "pos": {
+                        "x": 45.5,
+                        "y": 20.0
+                    },
+                    "uuid": "8cda9462-efdb-43f0-a85d-dd87e1f5e792"
+                },
+                {
+                    "description": "1 için [+3V3_D] R13 ayak F.Cu",
+                    "pos": {
+                        "x": 59.5,
+                        "y": 36.0
+                    },
+                    "uuid": "243d1c7a-3d0c-4e50-960e-1b107ab6a480"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 için [+3V3_D] R10 ayak F.Cu",
+                    "pos": {
+                        "x": 55.5,
+                        "y": 42.0
+                    },
+                    "uuid": "461d0367-6cf1-4bfa-9278-92c9b3f40b90"
+                },
+                {
+                    "description": "1 için [+3V3_D] R11 ayak F.Cu",
+                    "pos": {
+                        "x": 59.5,
+                        "y": 42.0
+                    },
+                    "uuid": "802ee20d-8da0-46a3-ad2e-117f19a97ad2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 için [+3V3_D] R13 ayak F.Cu",
+                    "pos": {
+                        "x": 59.5,
+                        "y": 36.0
+                    },
+                    "uuid": "243d1c7a-3d0c-4e50-960e-1b107ab6a480"
+                },
+                {
+                    "description": "1 için [+3V3_D] R11 ayak F.Cu",
+                    "pos": {
+                        "x": 59.5,
+                        "y": 42.0
+                    },
+                    "uuid": "802ee20d-8da0-46a3-ad2e-117f19a97ad2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "VCC için [+3V3_D] DSP1 ayak F.Cu",
+                    "pos": {
+                        "x": 64.73,
+                        "y": 30.0
+                    },
+                    "uuid": "799f99e3-b2a2-49b8-b184-2f9c4ae912c7"
+                },
+                {
+                    "description": "1 için [+3V3_D] R13 ayak F.Cu",
+                    "pos": {
+                        "x": 59.5,
+                        "y": 36.0
+                    },
+                    "uuid": "243d1c7a-3d0c-4e50-960e-1b107ab6a480"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "VCC için [+3V3_D] DSP1 ayak F.Cu",
+                    "pos": {
+                        "x": 64.73,
+                        "y": 30.0
+                    },
+                    "uuid": "799f99e3-b2a2-49b8-b184-2f9c4ae912c7"
+                },
+                {
+                    "description": "1 için [+3V3_D] J2 ayak F.Cu",
+                    "pos": {
+                        "x": 64.92,
+                        "y": 10.0
+                    },
+                    "uuid": "708dabde-213a-42ce-89be-7e50b41bb002"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [ADC_MEAS_PA1] R4 ayak F.Cu",
+                    "pos": {
+                        "x": 5.5,
+                        "y": 5.0
+                    },
+                    "uuid": "abfe689b-cde2-48b3-9bdd-0e194f68d227"
+                },
+                {
+                    "description": "1 için [ADC_MEAS_PA1] C6 ayak F.Cu",
+                    "pos": {
+                        "x": 27.5,
+                        "y": 34.0
+                    },
+                    "uuid": "4af982e0-9d0f-4094-9c15-e6fcf8778f1a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 için [ADC_MEAS_PA1] C6 ayak F.Cu",
+                    "pos": {
+                        "x": 27.5,
+                        "y": 34.0
+                    },
+                    "uuid": "4af982e0-9d0f-4094-9c15-e6fcf8778f1a"
+                },
+                {
+                    "description": "PA1 için [ADC_MEAS_PA1] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 44.75,
+                        "y": 24.5
+                    },
+                    "uuid": "6cc2c3a0-eb08-4686-b2b6-8a88b5ba0831"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [ADC_REF_PA0] R3 ayak F.Cu",
+                    "pos": {
+                        "x": 5.5,
+                        "y": 8.0
+                    },
+                    "uuid": "01b47130-74f5-4e26-9e32-a408f9dcbf36"
+                },
+                {
+                    "description": "1 için [ADC_REF_PA0] C5 ayak F.Cu",
+                    "pos": {
+                        "x": 27.5,
+                        "y": 22.0
+                    },
+                    "uuid": "c4011047-3a7e-4ad4-90b4-d3c7e0bb64e2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 için [ADC_REF_PA0] C5 ayak F.Cu",
+                    "pos": {
+                        "x": 27.5,
+                        "y": 22.0
+                    },
+                    "uuid": "c4011047-3a7e-4ad4-90b4-d3c7e0bb64e2"
+                },
+                {
+                    "description": "PA0 için [ADC_REF_PA0] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 44.25,
+                        "y": 24.5
+                    },
+                    "uuid": "922b6e99-9784-4513-b653-569c277afc18"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 için [ALARM_N] R12 ayak F.Cu",
+                    "pos": {
+                        "x": 51.5,
+                        "y": 36.0
+                    },
+                    "uuid": "6fd46cac-244a-468f-8562-13ed40b5bbcb"
+                },
+                {
+                    "description": "2 için [ALARM_N] R10 ayak F.Cu",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 42.0
+                    },
+                    "uuid": "f5d193ee-3b24-4a4d-b7da-2cfb8fdfdbb1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "5 için [ALARM_N_OUT] J1 ayak F.Cu",
+                    "pos": {
+                        "x": -1.5,
+                        "y": 33.0
+                    },
+                    "uuid": "790f7a1c-d1bb-4efa-8d6f-abea3936adf3"
+                },
+                {
+                    "description": "D için [ALARM_N_OUT] Q1 ayak F.Cu",
+                    "pos": {
+                        "x": 56.0,
+                        "y": 34.7
+                    },
+                    "uuid": "fdf12591-ad8f-45f3-9c79-78ecb5e9a028"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "6 için [ANALOG_OUT_0_10V] U5 ayak F.Cu",
+                    "pos": {
+                        "x": 26.54,
+                        "y": 50.635
+                    },
+                    "uuid": "b954519a-ae56-4b1f-9d1d-5796b9fa7df8"
+                },
+                {
+                    "description": "2 için [ANALOG_OUT_0_10V] J3 ayak F.Cu",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 51.27
+                    },
+                    "uuid": "9e1ab1b0-6404-46cd-8852-a99005a8b869"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "3 için [DAC_OUT_PA4] U5 ayak F.Cu",
+                    "pos": {
+                        "x": 21.46,
+                        "y": 50.635
+                    },
+                    "uuid": "adfadf09-75f8-4876-b65e-b53962bba30e"
+                },
+                {
+                    "description": "PA4 için [DAC_OUT_PA4] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 46.25,
+                        "y": 24.5
+                    },
+                    "uuid": "a680468b-1671-4bc0-ac4f-9404b943de09"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "7 için [GND] J1 ayak F.Cu",
+                    "pos": {
+                        "x": 4.5,
+                        "y": 33.0
+                    },
+                    "uuid": "592a4a0b-70a3-4f9a-b080-9d19d3d17275"
+                },
+                {
+                    "description": "2 için [GND] J1 ayak F.Cu",
+                    "pos": {
+                        "x": 1.5,
+                        "y": 30.0
+                    },
+                    "uuid": "43187e4d-960d-49d9-b0ba-3d1d640fd075"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "7 için [GND] J1 ayak F.Cu",
+                    "pos": {
+                        "x": 4.5,
+                        "y": 33.0
+                    },
+                    "uuid": "592a4a0b-70a3-4f9a-b080-9d19d3d17275"
+                },
+                {
+                    "description": "2 için [GND] R9 ayak F.Cu",
+                    "pos": {
+                        "x": 18.5,
+                        "y": 50.0
+                    },
+                    "uuid": "05e9cbd0-a536-45fa-882f-fb93bac82cea"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 için [GND] D1 ayak F.Cu",
+                    "pos": {
+                        "x": 9.5,
+                        "y": 5.0
+                    },
+                    "uuid": "a250486f-7598-41a4-bcd0-1881ec1ca1d3"
+                },
+                {
+                    "description": "GND için [GND] U4 ayak F.Cu",
+                    "pos": {
+                        "x": 18.0,
+                        "y": 13.3
+                    },
+                    "uuid": "fba3f03d-9e66-43e2-86e4-42c14549ea08"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "GND için [GND] U4 ayak F.Cu",
+                    "pos": {
+                        "x": 18.0,
+                        "y": 13.3
+                    },
+                    "uuid": "fba3f03d-9e66-43e2-86e4-42c14549ea08"
+                },
+                {
+                    "description": "2 için [GND] C4 ayak F.Cu",
+                    "pos": {
+                        "x": 23.5,
+                        "y": 15.0
+                    },
+                    "uuid": "43902ac9-b153-467e-8e2d-de1884f3908f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [GND] R9 ayak F.Cu",
+                    "pos": {
+                        "x": 18.5,
+                        "y": 50.0
+                    },
+                    "uuid": "05e9cbd0-a536-45fa-882f-fb93bac82cea"
+                },
+                {
+                    "description": "4 için [GND] U5 ayak F.Cu",
+                    "pos": {
+                        "x": 21.46,
+                        "y": 51.905
+                    },
+                    "uuid": "bd83bb6c-0b94-442f-93f9-8b8424b385c2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "4 için [GND] U5 ayak F.Cu",
+                    "pos": {
+                        "x": 21.46,
+                        "y": 51.905
+                    },
+                    "uuid": "bd83bb6c-0b94-442f-93f9-8b8424b385c2"
+                },
+                {
+                    "description": "2 için [GND] SW1 ayak F.Cu",
+                    "pos": {
+                        "x": 39.6,
+                        "y": 52.4
+                    },
+                    "uuid": "c4a5ae3c-190a-4405-912f-6ac0378235d9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [GND] C3 ayak F.Cu",
+                    "pos": {
+                        "x": 24.5,
+                        "y": 12.0
+                    },
+                    "uuid": "03c2ba97-0e82-44c5-860b-7bfd9075fd62"
+                },
+                {
+                    "description": "2 için [GND] C4 ayak F.Cu",
+                    "pos": {
+                        "x": 23.5,
+                        "y": 15.0
+                    },
+                    "uuid": "43902ac9-b153-467e-8e2d-de1884f3908f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [GND] C7 ayak F.Cu",
+                    "pos": {
+                        "x": 37.5,
+                        "y": 20.0
+                    },
+                    "uuid": "ced13cdd-d124-461b-a138-5372ab118240"
+                },
+                {
+                    "description": "2 için [GND] C8 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 20.0
+                    },
+                    "uuid": "4a289d07-9606-48ef-bcf2-d660962ce18c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [GND] C13 ayak F.Cu",
+                    "pos": {
+                        "x": 38.5,
+                        "y": 8.0
+                    },
+                    "uuid": "b1f827c5-3ffe-4f5b-b920-25fdd0e4a84f"
+                },
+                {
+                    "description": "2 için [GND] C7 ayak F.Cu",
+                    "pos": {
+                        "x": 37.5,
+                        "y": 20.0
+                    },
+                    "uuid": "ced13cdd-d124-461b-a138-5372ab118240"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [GND] C13 ayak F.Cu",
+                    "pos": {
+                        "x": 38.5,
+                        "y": 8.0
+                    },
+                    "uuid": "b1f827c5-3ffe-4f5b-b920-25fdd0e4a84f"
+                },
+                {
+                    "description": "2 için [GND] C3 ayak F.Cu",
+                    "pos": {
+                        "x": 24.5,
+                        "y": 12.0
+                    },
+                    "uuid": "03c2ba97-0e82-44c5-860b-7bfd9075fd62"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [GND] SW1 ayak F.Cu",
+                    "pos": {
+                        "x": 39.6,
+                        "y": 52.4
+                    },
+                    "uuid": "c4a5ae3c-190a-4405-912f-6ac0378235d9"
+                },
+                {
+                    "description": "2 için [GND] SW2 ayak F.Cu",
+                    "pos": {
+                        "x": 45.6,
+                        "y": 52.4
+                    },
+                    "uuid": "5c0caca3-632c-4bc2-9146-b5e6c301a388"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [GND] C8 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 20.0
+                    },
+                    "uuid": "4a289d07-9606-48ef-bcf2-d660962ce18c"
+                },
+                {
+                    "description": "2 için [GND] C9 ayak F.Cu",
+                    "pos": {
+                        "x": 43.5,
+                        "y": 20.0
+                    },
+                    "uuid": "e9cb7cce-b087-4806-8cae-0c7fb9d5722d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "11 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 25.75
+                    },
+                    "uuid": "a3e761fa-d48b-41b3-b4a6-2d01cff89af6"
+                },
+                {
+                    "description": "12 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 25.25
+                    },
+                    "uuid": "0482b15e-ee5c-4749-a383-9180a41ee415"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "11 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 25.75
+                    },
+                    "uuid": "a3e761fa-d48b-41b3-b4a6-2d01cff89af6"
+                },
+                {
+                    "description": "10 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 26.25
+                    },
+                    "uuid": "4ee2915b-f63b-4cd9-a9ad-c3d57a11f484"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "10 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 26.25
+                    },
+                    "uuid": "4ee2915b-f63b-4cd9-a9ad-c3d57a11f484"
+                },
+                {
+                    "description": "9 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 26.75
+                    },
+                    "uuid": "f568fb0a-9ee9-4025-8057-8ea70fdc08c4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "9 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 26.75
+                    },
+                    "uuid": "f568fb0a-9ee9-4025-8057-8ea70fdc08c4"
+                },
+                {
+                    "description": "8 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 27.25
+                    },
+                    "uuid": "46ccfe3f-cb41-4fb2-8847-a89a0950f2f3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "8 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 27.25
+                    },
+                    "uuid": "46ccfe3f-cb41-4fb2-8847-a89a0950f2f3"
+                },
+                {
+                    "description": "7 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 27.75
+                    },
+                    "uuid": "56506678-0655-4fd6-a948-0922c26f635e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "7 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 27.75
+                    },
+                    "uuid": "56506678-0655-4fd6-a948-0922c26f635e"
+                },
+                {
+                    "description": "6 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 28.25
+                    },
+                    "uuid": "f80df1e6-be11-45a3-9e34-c03307249c4b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 30.25
+                    },
+                    "uuid": "22970395-775d-49d1-a8b9-7a55b0187995"
+                },
+                {
+                    "description": "1 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 30.75
+                    },
+                    "uuid": "4ca229cd-daa2-4e54-967f-5077384602d2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 30.25
+                    },
+                    "uuid": "22970395-775d-49d1-a8b9-7a55b0187995"
+                },
+                {
+                    "description": "6 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 28.25
+                    },
+                    "uuid": "f80df1e6-be11-45a3-9e34-c03307249c4b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 30.75
+                    },
+                    "uuid": "4ca229cd-daa2-4e54-967f-5077384602d2"
+                },
+                {
+                    "description": "15 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 42.25,
+                        "y": 31.5
+                    },
+                    "uuid": "a0b58312-b0e4-4d00-8de1-b4006691b83a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "15 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 42.25,
+                        "y": 31.5
+                    },
+                    "uuid": "a0b58312-b0e4-4d00-8de1-b4006691b83a"
+                },
+                {
+                    "description": "16 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 42.75,
+                        "y": 31.5
+                    },
+                    "uuid": "0cb2ed20-395d-4a94-9143-0c13c44a71fd"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "16 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 42.75,
+                        "y": 31.5
+                    },
+                    "uuid": "0cb2ed20-395d-4a94-9143-0c13c44a71fd"
+                },
+                {
+                    "description": "19 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 44.25,
+                        "y": 31.5
+                    },
+                    "uuid": "799e2582-4ac3-4c4b-b3cd-0828117d5ad0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [GND] C9 ayak F.Cu",
+                    "pos": {
+                        "x": 43.5,
+                        "y": 20.0
+                    },
+                    "uuid": "e9cb7cce-b087-4806-8cae-0c7fb9d5722d"
+                },
+                {
+                    "description": "2 için [GND] C10 ayak F.Cu",
+                    "pos": {
+                        "x": 46.5,
+                        "y": 20.0
+                    },
+                    "uuid": "55585551-6d7f-4d39-af40-996dd51035ba"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "VSS için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 44.0,
+                        "y": 28.0
+                    },
+                    "uuid": "90b7af74-7980-403c-b69c-ecc96398bbb7"
+                },
+                {
+                    "description": "7 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 27.75
+                    },
+                    "uuid": "56506678-0655-4fd6-a948-0922c26f635e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "19 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 44.25,
+                        "y": 31.5
+                    },
+                    "uuid": "799e2582-4ac3-4c4b-b3cd-0828117d5ad0"
+                },
+                {
+                    "description": "20 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 44.75,
+                        "y": 31.5
+                    },
+                    "uuid": "daa51f93-d493-4b35-8640-57aabf01e8af"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "20 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 44.75,
+                        "y": 31.5
+                    },
+                    "uuid": "daa51f93-d493-4b35-8640-57aabf01e8af"
+                },
+                {
+                    "description": "21 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 45.25,
+                        "y": 31.5
+                    },
+                    "uuid": "e5519125-0972-484a-a3c0-59201073cb9e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "21 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 45.25,
+                        "y": 31.5
+                    },
+                    "uuid": "e5519125-0972-484a-a3c0-59201073cb9e"
+                },
+                {
+                    "description": "22 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 45.75,
+                        "y": 31.5
+                    },
+                    "uuid": "f503f4c3-00f5-4152-986c-24f3ed067850"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [GND] SW2 ayak F.Cu",
+                    "pos": {
+                        "x": 45.6,
+                        "y": 52.4
+                    },
+                    "uuid": "5c0caca3-632c-4bc2-9146-b5e6c301a388"
+                },
+                {
+                    "description": "2 için [GND] SW3 ayak F.Cu",
+                    "pos": {
+                        "x": 51.6,
+                        "y": 52.4
+                    },
+                    "uuid": "f8b75f05-918c-4702-9e3a-36dc7142c50a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "22 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 45.75,
+                        "y": 31.5
+                    },
+                    "uuid": "f503f4c3-00f5-4152-986c-24f3ed067850"
+                },
+                {
+                    "description": "23 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 46.25,
+                        "y": 31.5
+                    },
+                    "uuid": "d267864d-bfea-4045-99dd-922f6dd3f04d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "23 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 46.25,
+                        "y": 31.5
+                    },
+                    "uuid": "d267864d-bfea-4045-99dd-922f6dd3f04d"
+                },
+                {
+                    "description": "24 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 46.75,
+                        "y": 31.5
+                    },
+                    "uuid": "5d32b5c8-7313-47aa-9dd5-ad70d66ab0e6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "37 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 46.75,
+                        "y": 24.5
+                    },
+                    "uuid": "d895fc15-a80d-4f9d-96ad-0750043625da"
+                },
+                {
+                    "description": "25 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 25.25
+                    },
+                    "uuid": "1a1adc66-d43b-4e4b-90ce-a1884997c38c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "37 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 46.75,
+                        "y": 24.5
+                    },
+                    "uuid": "d895fc15-a80d-4f9d-96ad-0750043625da"
+                },
+                {
+                    "description": "2 için [GND] C10 ayak F.Cu",
+                    "pos": {
+                        "x": 46.5,
+                        "y": 20.0
+                    },
+                    "uuid": "55585551-6d7f-4d39-af40-996dd51035ba"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "24 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 46.75,
+                        "y": 31.5
+                    },
+                    "uuid": "5d32b5c8-7313-47aa-9dd5-ad70d66ab0e6"
+                },
+                {
+                    "description": "36 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 30.75
+                    },
+                    "uuid": "7f793a58-e2d6-43f9-a486-34b8399a8365"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "26 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 25.75
+                    },
+                    "uuid": "86df71a9-ad61-48bd-91e4-21a23c05b743"
+                },
+                {
+                    "description": "25 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 25.25
+                    },
+                    "uuid": "1a1adc66-d43b-4e4b-90ce-a1884997c38c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "26 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 25.75
+                    },
+                    "uuid": "86df71a9-ad61-48bd-91e4-21a23c05b743"
+                },
+                {
+                    "description": "27 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 26.25
+                    },
+                    "uuid": "b05f7a71-96b8-432f-80be-69d7e1e013e5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "27 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 26.25
+                    },
+                    "uuid": "b05f7a71-96b8-432f-80be-69d7e1e013e5"
+                },
+                {
+                    "description": "28 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 26.75
+                    },
+                    "uuid": "c68efc25-5f32-4eba-85f2-3a18aba69eb9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "29 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 27.25
+                    },
+                    "uuid": "95a95d85-82b2-4d99-a0c5-67eb696d7ed6"
+                },
+                {
+                    "description": "30 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 27.75
+                    },
+                    "uuid": "586445b9-9579-41be-81eb-117e124a5cdd"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "29 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 27.25
+                    },
+                    "uuid": "95a95d85-82b2-4d99-a0c5-67eb696d7ed6"
+                },
+                {
+                    "description": "28 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 26.75
+                    },
+                    "uuid": "c68efc25-5f32-4eba-85f2-3a18aba69eb9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "30 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 27.75
+                    },
+                    "uuid": "586445b9-9579-41be-81eb-117e124a5cdd"
+                },
+                {
+                    "description": "34 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 29.75
+                    },
+                    "uuid": "7f85ddfc-b41c-438a-9244-6085ac1c5b8d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "34 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 29.75
+                    },
+                    "uuid": "7f85ddfc-b41c-438a-9244-6085ac1c5b8d"
+                },
+                {
+                    "description": "35 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 30.25
+                    },
+                    "uuid": "b6b90591-9b54-4871-8f82-ca9f9e7cee28"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "35 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 30.25
+                    },
+                    "uuid": "b6b90591-9b54-4871-8f82-ca9f9e7cee28"
+                },
+                {
+                    "description": "36 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 30.75
+                    },
+                    "uuid": "7f793a58-e2d6-43f9-a486-34b8399a8365"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "36 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 30.75
+                    },
+                    "uuid": "7f793a58-e2d6-43f9-a486-34b8399a8365"
+                },
+                {
+                    "description": "2 için [GND] R12 ayak F.Cu",
+                    "pos": {
+                        "x": 52.5,
+                        "y": 36.0
+                    },
+                    "uuid": "73f4e790-9e71-41a0-b28e-b69de11c08ee"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [GND] C14 ayak F.Cu",
+                    "pos": {
+                        "x": 50.5,
+                        "y": 8.0
+                    },
+                    "uuid": "58960e40-2d9e-48a9-bfeb-484622673651"
+                },
+                {
+                    "description": "2 için [GND] C13 ayak F.Cu",
+                    "pos": {
+                        "x": 38.5,
+                        "y": 8.0
+                    },
+                    "uuid": "b1f827c5-3ffe-4f5b-b920-25fdd0e4a84f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [GND] R12 ayak F.Cu",
+                    "pos": {
+                        "x": 52.5,
+                        "y": 36.0
+                    },
+                    "uuid": "73f4e790-9e71-41a0-b28e-b69de11c08ee"
+                },
+                {
+                    "description": "S için [GND] Q1 ayak F.Cu",
+                    "pos": {
+                        "x": 56.95,
+                        "y": 37.3
+                    },
+                    "uuid": "abbaeb84-a57d-406d-ae5e-14a5fdb3a2a3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [GND] R5 ayak F.Cu",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 22.0
+                    },
+                    "uuid": "dbf05cb8-a5be-42af-8497-891a1a19b30e"
+                },
+                {
+                    "description": "2 için [GND] R7 ayak F.Cu",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 26.0
+                    },
+                    "uuid": "543c3202-9015-4afa-9329-7febf14949f9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [GND] R7 ayak F.Cu",
+                    "pos": {
+                        "x": 56.5,
+                        "y": 26.0
+                    },
+                    "uuid": "543c3202-9015-4afa-9329-7febf14949f9"
+                },
+                {
+                    "description": "2 için [GND] R8 ayak F.Cu",
+                    "pos": {
+                        "x": 60.5,
+                        "y": 26.0
+                    },
+                    "uuid": "971b70cd-833d-43ba-b0c2-8a89c122d728"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "S için [GND] Q1 ayak F.Cu",
+                    "pos": {
+                        "x": 56.95,
+                        "y": 37.3
+                    },
+                    "uuid": "abbaeb84-a57d-406d-ae5e-14a5fdb3a2a3"
+                },
+                {
+                    "description": "2 için [GND] SW3 ayak F.Cu",
+                    "pos": {
+                        "x": 51.6,
+                        "y": 52.4
+                    },
+                    "uuid": "f8b75f05-918c-4702-9e3a-36dc7142c50a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [GND] R6 ayak F.Cu",
+                    "pos": {
+                        "x": 60.5,
+                        "y": 22.0
+                    },
+                    "uuid": "59046380-b080-428e-ad23-d7c7e01bb2c0"
+                },
+                {
+                    "description": "7 için [GND] J2 ayak F.Cu",
+                    "pos": {
+                        "x": 66.19,
+                        "y": 11.27
+                    },
+                    "uuid": "093e711c-47e6-424d-bca2-fd0f59b23d25"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [GND] R8 ayak F.Cu",
+                    "pos": {
+                        "x": 60.5,
+                        "y": 26.0
+                    },
+                    "uuid": "971b70cd-833d-43ba-b0c2-8a89c122d728"
+                },
+                {
+                    "description": "2 için [GND] R6 ayak F.Cu",
+                    "pos": {
+                        "x": 60.5,
+                        "y": 22.0
+                    },
+                    "uuid": "59046380-b080-428e-ad23-d7c7e01bb2c0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [GND] R8 ayak F.Cu",
+                    "pos": {
+                        "x": 60.5,
+                        "y": 26.0
+                    },
+                    "uuid": "971b70cd-833d-43ba-b0c2-8a89c122d728"
+                },
+                {
+                    "description": "GND için [GND] DSP1 ayak F.Cu",
+                    "pos": {
+                        "x": 62.19,
+                        "y": 30.0
+                    },
+                    "uuid": "715c7066-30e7-49e5-a2ed-e22e45e3b15f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [GND] R13 ayak F.Cu",
+                    "pos": {
+                        "x": 60.5,
+                        "y": 36.0
+                    },
+                    "uuid": "fb9921d5-c4c7-4b24-b9c5-c8ab1c196a67"
+                },
+                {
+                    "description": "S için [GND] Q1 ayak F.Cu",
+                    "pos": {
+                        "x": 56.95,
+                        "y": 37.3
+                    },
+                    "uuid": "abbaeb84-a57d-406d-ae5e-14a5fdb3a2a3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [GND] R13 ayak F.Cu",
+                    "pos": {
+                        "x": 60.5,
+                        "y": 36.0
+                    },
+                    "uuid": "fb9921d5-c4c7-4b24-b9c5-c8ab1c196a67"
+                },
+                {
+                    "description": "GND için [GND] DSP1 ayak F.Cu",
+                    "pos": {
+                        "x": 62.19,
+                        "y": 30.0
+                    },
+                    "uuid": "715c7066-30e7-49e5-a2ed-e22e45e3b15f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [GND] R13 ayak F.Cu",
+                    "pos": {
+                        "x": 60.5,
+                        "y": 36.0
+                    },
+                    "uuid": "fb9921d5-c4c7-4b24-b9c5-c8ab1c196a67"
+                },
+                {
+                    "description": "1 için [GND] J3 ayak F.Cu",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 48.73
+                    },
+                    "uuid": "d47a44c7-d392-4021-9b89-63f268effecd"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "3 için [GND] J2 ayak F.Cu",
+                    "pos": {
+                        "x": 67.46,
+                        "y": 10.0
+                    },
+                    "uuid": "8b4eb7ba-8b2f-42e4-98cf-72b34ee18fef"
+                },
+                {
+                    "description": "8 için [GND] J2 ayak F.Cu",
+                    "pos": {
+                        "x": 67.46,
+                        "y": 11.27
+                    },
+                    "uuid": "94826edf-0c51-4312-bcbf-744932934279"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "8 için [GND] J2 ayak F.Cu",
+                    "pos": {
+                        "x": 67.46,
+                        "y": 11.27
+                    },
+                    "uuid": "94826edf-0c51-4312-bcbf-744932934279"
+                },
+                {
+                    "description": "9 için [GND] J2 ayak F.Cu",
+                    "pos": {
+                        "x": 68.73,
+                        "y": 11.27
+                    },
+                    "uuid": "6f84c8a5-a661-4749-a7d2-979c44d4f8e5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "8 için [GND] J2 ayak F.Cu",
+                    "pos": {
+                        "x": 67.46,
+                        "y": 11.27
+                    },
+                    "uuid": "94826edf-0c51-4312-bcbf-744932934279"
+                },
+                {
+                    "description": "7 için [GND] J2 ayak F.Cu",
+                    "pos": {
+                        "x": 66.19,
+                        "y": 11.27
+                    },
+                    "uuid": "093e711c-47e6-424d-bca2-fd0f59b23d25"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "5 için [GND] J2 ayak F.Cu",
+                    "pos": {
+                        "x": 70.0,
+                        "y": 10.0
+                    },
+                    "uuid": "d0fde811-1cd7-4d0f-aecb-7ccb7abcae69"
+                },
+                {
+                    "description": "9 için [GND] J2 ayak F.Cu",
+                    "pos": {
+                        "x": 68.73,
+                        "y": 11.27
+                    },
+                    "uuid": "6f84c8a5-a661-4749-a7d2-979c44d4f8e5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1'in Delik İçi Kaplamalı Geçit pedi [GNDA] D2",
+                    "pos": {
+                        "x": 6.73,
+                        "y": 44.0
+                    },
+                    "uuid": "363431e6-7f27-4727-ac2b-c0fbff702191"
+                },
+                {
+                    "description": "1'in Delik İçi Kaplamalı Geçit pedi [GNDA] D3",
+                    "pos": {
+                        "x": 6.73,
+                        "y": 52.0
+                    },
+                    "uuid": "a094daba-196e-4584-b078-db10b41aa63b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "3 için [GNDA] U2 ayak F.Cu",
+                    "pos": {
+                        "x": 13.46,
+                        "y": 28.635
+                    },
+                    "uuid": "c0056acc-da8f-44f9-899e-dda4e536158d"
+                },
+                {
+                    "description": "4 için [GNDA] U2 ayak F.Cu",
+                    "pos": {
+                        "x": 13.46,
+                        "y": 29.905
+                    },
+                    "uuid": "c01a4ef2-df8a-4a64-93ba-8c2f6e2ff974"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "4 için [GNDA] U2 ayak F.Cu",
+                    "pos": {
+                        "x": 13.46,
+                        "y": 29.905
+                    },
+                    "uuid": "c01a4ef2-df8a-4a64-93ba-8c2f6e2ff974"
+                },
+                {
+                    "description": "1'in Delik İçi Kaplamalı Geçit pedi [GNDA] D2",
+                    "pos": {
+                        "x": 6.73,
+                        "y": 44.0
+                    },
+                    "uuid": "363431e6-7f27-4727-ac2b-c0fbff702191"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "5 için [GNDA] U2 ayak F.Cu",
+                    "pos": {
+                        "x": 18.54,
+                        "y": 29.905
+                    },
+                    "uuid": "1b4f7d0c-5aae-4d30-aa14-ed4087c59d15"
+                },
+                {
+                    "description": "4 için [GNDA] U2 ayak F.Cu",
+                    "pos": {
+                        "x": 13.46,
+                        "y": 29.905
+                    },
+                    "uuid": "c01a4ef2-df8a-4a64-93ba-8c2f6e2ff974"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "5 için [GNDA] U2 ayak F.Cu",
+                    "pos": {
+                        "x": 18.54,
+                        "y": 29.905
+                    },
+                    "uuid": "1b4f7d0c-5aae-4d30-aa14-ed4087c59d15"
+                },
+                {
+                    "description": "1 için [GNDA] R1 ayak F.Cu",
+                    "pos": {
+                        "x": 21.5,
+                        "y": 22.0
+                    },
+                    "uuid": "0f038b13-3bd8-40bc-b49b-4f8d863aacf1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "GND için [GNDA] U3 ayak F.Cu",
+                    "pos": {
+                        "x": 18.95,
+                        "y": 4.7
+                    },
+                    "uuid": "aca78947-2484-4189-93ca-327b0bd971d2"
+                },
+                {
+                    "description": "BYP için [GNDA] U3 ayak F.Cu",
+                    "pos": {
+                        "x": 17.05,
+                        "y": 4.7
+                    },
+                    "uuid": "05e92f7c-a2e9-477b-921f-a1dd2d69f2ed"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 için [GNDA] R2 ayak F.Cu",
+                    "pos": {
+                        "x": 21.5,
+                        "y": 34.0
+                    },
+                    "uuid": "0f611197-43dd-4787-a85a-8a1948300815"
+                },
+                {
+                    "description": "5 için [GNDA] U2 ayak F.Cu",
+                    "pos": {
+                        "x": 18.54,
+                        "y": 29.905
+                    },
+                    "uuid": "1b4f7d0c-5aae-4d30-aa14-ed4087c59d15"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 için [GNDA] R2 ayak F.Cu",
+                    "pos": {
+                        "x": 21.5,
+                        "y": 34.0
+                    },
+                    "uuid": "0f611197-43dd-4787-a85a-8a1948300815"
+                },
+                {
+                    "description": "2 için [GNDA] C6 ayak F.Cu",
+                    "pos": {
+                        "x": 28.5,
+                        "y": 34.0
+                    },
+                    "uuid": "594f6c41-9bfe-403f-95a8-e11b266f746d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [GNDA] C2 ayak F.Cu",
+                    "pos": {
+                        "x": 23.5,
+                        "y": 9.0
+                    },
+                    "uuid": "922f7129-0692-4a78-a6ee-43e4b0965b0f"
+                },
+                {
+                    "description": "2 için [GNDA] C1 ayak F.Cu",
+                    "pos": {
+                        "x": 24.5,
+                        "y": 6.0
+                    },
+                    "uuid": "a9821bd2-483d-4d6e-afd6-1d5c957cc161"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [GNDA] C2 ayak F.Cu",
+                    "pos": {
+                        "x": 23.5,
+                        "y": 9.0
+                    },
+                    "uuid": "922f7129-0692-4a78-a6ee-43e4b0965b0f"
+                },
+                {
+                    "description": "1 için [GNDA] R1 ayak F.Cu",
+                    "pos": {
+                        "x": 21.5,
+                        "y": 22.0
+                    },
+                    "uuid": "0f038b13-3bd8-40bc-b49b-4f8d863aacf1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [GNDA] C1 ayak F.Cu",
+                    "pos": {
+                        "x": 24.5,
+                        "y": 6.0
+                    },
+                    "uuid": "a9821bd2-483d-4d6e-afd6-1d5c957cc161"
+                },
+                {
+                    "description": "GND için [GNDA] U3 ayak F.Cu",
+                    "pos": {
+                        "x": 18.95,
+                        "y": 4.7
+                    },
+                    "uuid": "aca78947-2484-4189-93ca-327b0bd971d2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [GNDA] C5 ayak F.Cu",
+                    "pos": {
+                        "x": 28.5,
+                        "y": 22.0
+                    },
+                    "uuid": "62af95a4-db5a-41c8-97de-3eaa405ce870"
+                },
+                {
+                    "description": "1 için [GNDA] R1 ayak F.Cu",
+                    "pos": {
+                        "x": 21.5,
+                        "y": 22.0
+                    },
+                    "uuid": "0f038b13-3bd8-40bc-b49b-4f8d863aacf1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [GNDA] C6 ayak F.Cu",
+                    "pos": {
+                        "x": 28.5,
+                        "y": 34.0
+                    },
+                    "uuid": "594f6c41-9bfe-403f-95a8-e11b266f746d"
+                },
+                {
+                    "description": "2 için [GNDA] C11 ayak F.Cu",
+                    "pos": {
+                        "x": 37.5,
+                        "y": 36.0
+                    },
+                    "uuid": "da33d709-65aa-453a-b4d0-2e2d3a1c16f7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [GNDA] C11 ayak F.Cu",
+                    "pos": {
+                        "x": 37.5,
+                        "y": 36.0
+                    },
+                    "uuid": "da33d709-65aa-453a-b4d0-2e2d3a1c16f7"
+                },
+                {
+                    "description": "2 için [GNDA] C12 ayak F.Cu",
+                    "pos": {
+                        "x": 41.0,
+                        "y": 36.0
+                    },
+                    "uuid": "4ce6b35a-5b6c-42c1-9ce7-2c5c3437b7a4"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "5 için [I2C_SCL_PB6] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 28.75
+                    },
+                    "uuid": "4f4f00a7-d75e-412a-8d75-3c1574573a51"
+                },
+                {
+                    "description": "PB6 için [I2C_SCL_PB6] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 29.25
+                    },
+                    "uuid": "0498ca7b-ca70-4d71-b915-05028b50ccfb"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PB6 için [I2C_SCL_PB6] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 29.25
+                    },
+                    "uuid": "0498ca7b-ca70-4d71-b915-05028b50ccfb"
+                },
+                {
+                    "description": "SCL için [I2C_SCL_PB6] DSP1 ayak F.Cu",
+                    "pos": {
+                        "x": 67.27,
+                        "y": 30.0
+                    },
+                    "uuid": "e76f850a-f2fc-4a4a-ab51-3f44ba08461f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PB7 için [I2C_SDA_PB7] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 29.75
+                    },
+                    "uuid": "91a9123f-b923-4dfe-9b72-b995154de258"
+                },
+                {
+                    "description": "SDA için [I2C_SDA_PB7] DSP1 ayak F.Cu",
+                    "pos": {
+                        "x": 69.81,
+                        "y": 30.0
+                    },
+                    "uuid": "7948c213-b119-41cd-baf7-ed62c752a839"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "NRST için [NRST] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 43.75,
+                        "y": 24.5
+                    },
+                    "uuid": "1510da80-2844-4b2d-ac3e-ced351601002"
+                },
+                {
+                    "description": "10 için [NRST] J2 ayak F.Cu",
+                    "pos": {
+                        "x": 70.0,
+                        "y": 11.27
+                    },
+                    "uuid": "132b7b08-ffa1-4885-9125-027e616ece44"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1'in Delik İçi Kaplamalı Geçit pedi [OSC_IN] X1",
+                    "pos": {
+                        "x": 41.46,
+                        "y": 8.0
+                    },
+                    "uuid": "ade26f2c-4149-4fc1-9ba5-169a2c0a1c91"
+                },
+                {
+                    "description": "1 için [OSC_IN] C13 ayak F.Cu",
+                    "pos": {
+                        "x": 37.5,
+                        "y": 8.0
+                    },
+                    "uuid": "3ab7cbc8-1540-401a-9d2e-be372a97378f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PF0 için [OSC_IN] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 43.25,
+                        "y": 24.5
+                    },
+                    "uuid": "6e181471-13cd-444b-b720-687ce26e0ccc"
+                },
+                {
+                    "description": "1'in Delik İçi Kaplamalı Geçit pedi [OSC_IN] X1",
+                    "pos": {
+                        "x": 41.46,
+                        "y": 8.0
+                    },
+                    "uuid": "ade26f2c-4149-4fc1-9ba5-169a2c0a1c91"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2'in Delik İçi Kaplamalı Geçit pedi [OSC_OUT] X1",
+                    "pos": {
+                        "x": 46.54,
+                        "y": 8.0
+                    },
+                    "uuid": "6cb0d0e6-ac29-4c00-9928-96976f01f49e"
+                },
+                {
+                    "description": "1 için [OSC_OUT] C14 ayak F.Cu",
+                    "pos": {
+                        "x": 49.5,
+                        "y": 8.0
+                    },
+                    "uuid": "fd1f129a-520e-4da5-bbe2-f1475b0b41e5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PA14 için [SWCLK] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 41.25,
+                        "y": 31.5
+                    },
+                    "uuid": "65504483-6b73-49c2-8f66-d7d2337a042a"
+                },
+                {
+                    "description": "1 için [SWCLK] R8 ayak F.Cu",
+                    "pos": {
+                        "x": 59.5,
+                        "y": 26.0
+                    },
+                    "uuid": "c09eac55-5569-4716-8f8e-7f7049d6bcc7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 için [SWCLK] R8 ayak F.Cu",
+                    "pos": {
+                        "x": 59.5,
+                        "y": 26.0
+                    },
+                    "uuid": "c09eac55-5569-4716-8f8e-7f7049d6bcc7"
+                },
+                {
+                    "description": "4 için [SWCLK] J2 ayak F.Cu",
+                    "pos": {
+                        "x": 68.73,
+                        "y": 10.0
+                    },
+                    "uuid": "8ab192a4-6ebd-46cf-a685-8323f84cdfc1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PA13 için [SWDIO] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 41.75,
+                        "y": 31.5
+                    },
+                    "uuid": "b81310dd-9072-4e4c-9ccb-4a61243d57cc"
+                },
+                {
+                    "description": "1 için [SWDIO] R7 ayak F.Cu",
+                    "pos": {
+                        "x": 55.5,
+                        "y": 26.0
+                    },
+                    "uuid": "7d6441a9-5eda-4ac8-8e94-a06b3a994995"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 için [SWDIO] R7 ayak F.Cu",
+                    "pos": {
+                        "x": 55.5,
+                        "y": 26.0
+                    },
+                    "uuid": "7d6441a9-5eda-4ac8-8e94-a06b3a994995"
+                },
+                {
+                    "description": "2 için [SWDIO] J2 ayak F.Cu",
+                    "pos": {
+                        "x": 66.19,
+                        "y": 10.0
+                    },
+                    "uuid": "0908b9f7-5771-4643-a68e-c8217e6942e2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PC2 için [SW_PARAM_PC2] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 42.75,
+                        "y": 24.5
+                    },
+                    "uuid": "17bf85b4-521f-485e-9208-4c5bb7d2ec30"
+                },
+                {
+                    "description": "1 için [SW_PARAM_PC2] SW3 ayak F.Cu",
+                    "pos": {
+                        "x": 48.4,
+                        "y": 52.4
+                    },
+                    "uuid": "42beba78-057c-472b-891b-a685293df63a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 için [SW_PARAM_PC2] SW3 ayak F.Cu",
+                    "pos": {
+                        "x": 48.4,
+                        "y": 52.4
+                    },
+                    "uuid": "42beba78-057c-472b-891b-a685293df63a"
+                },
+                {
+                    "description": "3 için [SW_PARAM_PC2] SW3 ayak F.Cu",
+                    "pos": {
+                        "x": 48.4,
+                        "y": 55.6
+                    },
+                    "uuid": "227a7b3e-45ce-41d9-a348-1cfc6a1548c1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "3 için [SW_PARAM_PC2] SW3 ayak F.Cu",
+                    "pos": {
+                        "x": 48.4,
+                        "y": 55.6
+                    },
+                    "uuid": "227a7b3e-45ce-41d9-a348-1cfc6a1548c1"
+                },
+                {
+                    "description": "4 için [SW_PARAM_PC2] SW3 ayak F.Cu",
+                    "pos": {
+                        "x": 51.6,
+                        "y": 55.6
+                    },
+                    "uuid": "22ec7c19-72e3-4bec-94f4-a2a9e4379225"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PC1 için [SW_SPAN_PC1] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 42.25,
+                        "y": 24.5
+                    },
+                    "uuid": "2675a93d-9b5d-488b-8d6f-6bf6986f8af3"
+                },
+                {
+                    "description": "1 için [SW_SPAN_PC1] SW2 ayak F.Cu",
+                    "pos": {
+                        "x": 42.4,
+                        "y": 52.4
+                    },
+                    "uuid": "103ad0a1-81e5-4576-abdb-d45425236d36"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 için [SW_SPAN_PC1] SW2 ayak F.Cu",
+                    "pos": {
+                        "x": 42.4,
+                        "y": 52.4
+                    },
+                    "uuid": "103ad0a1-81e5-4576-abdb-d45425236d36"
+                },
+                {
+                    "description": "3 için [SW_SPAN_PC1] SW2 ayak F.Cu",
+                    "pos": {
+                        "x": 42.4,
+                        "y": 55.6
+                    },
+                    "uuid": "665696fb-4f6f-437e-b99f-f9a068873b71"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "3 için [SW_SPAN_PC1] SW2 ayak F.Cu",
+                    "pos": {
+                        "x": 42.4,
+                        "y": 55.6
+                    },
+                    "uuid": "665696fb-4f6f-437e-b99f-f9a068873b71"
+                },
+                {
+                    "description": "4 için [SW_SPAN_PC1] SW2 ayak F.Cu",
+                    "pos": {
+                        "x": 45.6,
+                        "y": 55.6
+                    },
+                    "uuid": "40ddc6f5-202f-4003-bf10-7f40e40e40bc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 için [SW_ZERO_PC0] SW1 ayak F.Cu",
+                    "pos": {
+                        "x": 36.4,
+                        "y": 52.4
+                    },
+                    "uuid": "79cb92d1-c7ea-415b-80e1-771bb67753e9"
+                },
+                {
+                    "description": "3 için [SW_ZERO_PC0] SW1 ayak F.Cu",
+                    "pos": {
+                        "x": 36.4,
+                        "y": 55.6
+                    },
+                    "uuid": "a41ad254-9efe-41a7-a325-39b28f8a2c8b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "3 için [SW_ZERO_PC0] SW1 ayak F.Cu",
+                    "pos": {
+                        "x": 36.4,
+                        "y": 55.6
+                    },
+                    "uuid": "a41ad254-9efe-41a7-a325-39b28f8a2c8b"
+                },
+                {
+                    "description": "4 için [SW_ZERO_PC0] SW1 ayak F.Cu",
+                    "pos": {
+                        "x": 39.6,
+                        "y": 55.6
+                    },
+                    "uuid": "0e1333a5-7ad0-4ddd-b74f-dc20666e95e7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PC0 için [SW_ZERO_PC0] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 41.75,
+                        "y": 24.5
+                    },
+                    "uuid": "3b363619-a886-4afd-888f-27634ea442d4"
+                },
+                {
+                    "description": "1 için [SW_ZERO_PC0] SW1 ayak F.Cu",
+                    "pos": {
+                        "x": 36.4,
+                        "y": 52.4
+                    },
+                    "uuid": "79cb92d1-c7ea-415b-80e1-771bb67753e9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [TIA_A_OUT] Cf1 ayak F.Cu",
+                    "pos": {
+                        "x": 10.5,
+                        "y": 26.0
+                    },
+                    "uuid": "d8af2b98-7cd4-4af6-afd3-29bfe3b8c0a1"
+                },
+                {
+                    "description": "1 için [TIA_A_OUT] U2 ayak F.Cu",
+                    "pos": {
+                        "x": 13.46,
+                        "y": 26.095
+                    },
+                    "uuid": "00bf9a4c-7c5c-418c-aada-e1d53f331edc"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [TIA_A_OUT] Rf1 ayak F.Cu",
+                    "pos": {
+                        "x": 11.5,
+                        "y": 22.0
+                    },
+                    "uuid": "626e932f-602a-4288-865e-4e16e9276e14"
+                },
+                {
+                    "description": "2 için [TIA_A_OUT] Cf1 ayak F.Cu",
+                    "pos": {
+                        "x": 10.5,
+                        "y": 26.0
+                    },
+                    "uuid": "d8af2b98-7cd4-4af6-afd3-29bfe3b8c0a1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [TIA_A_OUT] Rf1 ayak F.Cu",
+                    "pos": {
+                        "x": 11.5,
+                        "y": 22.0
+                    },
+                    "uuid": "626e932f-602a-4288-865e-4e16e9276e14"
+                },
+                {
+                    "description": "1 için [TIA_A_OUT] R3 ayak F.Cu",
+                    "pos": {
+                        "x": 4.5,
+                        "y": 8.0
+                    },
+                    "uuid": "4a805c13-37ef-4bd2-8100-37864dbe8a51"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2 için [TIA_B_OUT] Rf2 ayak F.Cu",
+                    "pos": {
+                        "x": 11.5,
+                        "y": 34.0
+                    },
+                    "uuid": "d5de23fb-d4ad-4726-8844-5e34beefa7f0"
+                },
+                {
+                    "description": "2 için [TIA_B_OUT] Cf2 ayak F.Cu",
+                    "pos": {
+                        "x": 10.5,
+                        "y": 38.0
+                    },
+                    "uuid": "7813ffa3-e621-4700-9186-f948a4941677"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "7 için [TIA_B_OUT] U2 ayak F.Cu",
+                    "pos": {
+                        "x": 18.54,
+                        "y": 27.365
+                    },
+                    "uuid": "6fa06839-a093-490e-b159-156fe1dd67cc"
+                },
+                {
+                    "description": "2 için [TIA_B_OUT] Rf2 ayak F.Cu",
+                    "pos": {
+                        "x": 11.5,
+                        "y": 34.0
+                    },
+                    "uuid": "d5de23fb-d4ad-4726-8844-5e34beefa7f0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "7 için [TIA_B_OUT] U2 ayak F.Cu",
+                    "pos": {
+                        "x": 18.54,
+                        "y": 27.365
+                    },
+                    "uuid": "6fa06839-a093-490e-b159-156fe1dd67cc"
+                },
+                {
+                    "description": "1 için [TIA_B_OUT] R4 ayak F.Cu",
+                    "pos": {
+                        "x": 4.5,
+                        "y": 5.0
+                    },
+                    "uuid": "2d8977ce-a085-4e58-afb7-1154a3b7fc1f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 için [TIA_MEAS_IN] Rf2 ayak F.Cu",
+                    "pos": {
+                        "x": 8.5,
+                        "y": 34.0
+                    },
+                    "uuid": "cb301fe5-da8d-4260-afef-daa2ecf4fdb1"
+                },
+                {
+                    "description": "1 için [TIA_MEAS_IN] Cf2 ayak F.Cu",
+                    "pos": {
+                        "x": 9.5,
+                        "y": 38.0
+                    },
+                    "uuid": "9c9545d7-7eba-46e0-8b5e-aab0216b2c05"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2'in Delik İçi Kaplamalı Geçit pedi [TIA_MEAS_IN] D3",
+                    "pos": {
+                        "x": 9.27,
+                        "y": 52.0
+                    },
+                    "uuid": "e292cbe0-6523-4e15-b5df-c136ad03de6b"
+                },
+                {
+                    "description": "1 için [TIA_MEAS_IN] Cf2 ayak F.Cu",
+                    "pos": {
+                        "x": 9.5,
+                        "y": 38.0
+                    },
+                    "uuid": "9c9545d7-7eba-46e0-8b5e-aab0216b2c05"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "6 için [TIA_MEAS_IN] U2 ayak F.Cu",
+                    "pos": {
+                        "x": 18.54,
+                        "y": 28.635
+                    },
+                    "uuid": "15b997d8-a713-45da-a2d9-7ab4191db987"
+                },
+                {
+                    "description": "1 için [TIA_MEAS_IN] Rf2 ayak F.Cu",
+                    "pos": {
+                        "x": 8.5,
+                        "y": 34.0
+                    },
+                    "uuid": "cb301fe5-da8d-4260-afef-daa2ecf4fdb1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 için [TIA_REF_IN] Rf1 ayak F.Cu",
+                    "pos": {
+                        "x": 8.5,
+                        "y": 22.0
+                    },
+                    "uuid": "50f29d71-549f-4ca2-a4fa-1db33a214c7d"
+                },
+                {
+                    "description": "1 için [TIA_REF_IN] Cf1 ayak F.Cu",
+                    "pos": {
+                        "x": 9.5,
+                        "y": 26.0
+                    },
+                    "uuid": "e2b583f1-cbd9-44a6-8e5f-fb6477c6b087"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "2'in Delik İçi Kaplamalı Geçit pedi [TIA_REF_IN] D2",
+                    "pos": {
+                        "x": 9.27,
+                        "y": 44.0
+                    },
+                    "uuid": "2208fb37-e8f5-4886-8a6f-4f4f4c3da2de"
+                },
+                {
+                    "description": "2 için [TIA_REF_IN] U2 ayak F.Cu",
+                    "pos": {
+                        "x": 13.46,
+                        "y": 27.365
+                    },
+                    "uuid": "a1f3b8b8-09c9-4752-9ee0-9df2ba91c63b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "1 için [TIA_REF_IN] Cf1 ayak F.Cu",
+                    "pos": {
+                        "x": 9.5,
+                        "y": 26.0
+                    },
+                    "uuid": "e2b583f1-cbd9-44a6-8e5f-fb6477c6b087"
+                },
+                {
+                    "description": "2 için [TIA_REF_IN] U2 ayak F.Cu",
+                    "pos": {
+                        "x": 13.46,
+                        "y": 27.365
+                    },
+                    "uuid": "a1f3b8b8-09c9-4752-9ee0-9df2ba91c63b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "4 için [UART1_RX_PA10] J1 ayak F.Cu",
+                    "pos": {
+                        "x": 7.5,
+                        "y": 30.0
+                    },
+                    "uuid": "57b3f87a-5c8a-472c-b587-700f1dc627b1"
+                },
+                {
+                    "description": "PA10 için [UART1_RX_PA10] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 43.25,
+                        "y": 31.5
+                    },
+                    "uuid": "1709a13d-37e2-4686-81a4-c963d5b968ed"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "3 için [UART1_TX_PA9] J1 ayak F.Cu",
+                    "pos": {
+                        "x": 4.5,
+                        "y": 30.0
+                    },
+                    "uuid": "dd5c0181-3c82-46fa-af91-e7c963861a0f"
+                },
+                {
+                    "description": "PA9 için [UART1_TX_PA9] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 43.75,
+                        "y": 31.5
+                    },
+                    "uuid": "c1e71a78-b6bf-4bac-96a1-702af8e09304"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Ön lehim maskesi açıklığı, farklı ağlara sahip ögeleri köprüler",
+            "items": [
+                {
+                    "description": "PA9 için [UART1_TX_PA9] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 43.75,
+                        "y": 31.5
+                    },
+                    "uuid": "c1e71a78-b6bf-4bac-96a1-702af8e09304"
+                },
+                {
+                    "description": "PA10 için [UART1_RX_PA10] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 43.25,
+                        "y": 31.5
+                    },
+                    "uuid": "1709a13d-37e2-4686-81a4-c963d5b968ed"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Ön lehim maskesi açıklığı, farklı ağlara sahip ögeleri köprüler",
+            "items": [
+                {
+                    "description": "PA2 için [ADC_TEMP_PA2] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 45.25,
+                        "y": 24.5
+                    },
+                    "uuid": "96ccbed0-30f3-47e4-8c3d-439438b6aa25"
+                },
+                {
+                    "description": "PA1 için [ADC_MEAS_PA1] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 44.75,
+                        "y": 24.5
+                    },
+                    "uuid": "6cc2c3a0-eb08-4686-b2b6-8a88b5ba0831"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Ön lehim maskesi açıklığı, farklı ağlara sahip ögeleri köprüler",
+            "items": [
+                {
+                    "description": "PA9 için [UART1_TX_PA9] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 43.75,
+                        "y": 31.5
+                    },
+                    "uuid": "c1e71a78-b6bf-4bac-96a1-702af8e09304"
+                },
+                {
+                    "description": "19 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 44.25,
+                        "y": 31.5
+                    },
+                    "uuid": "799e2582-4ac3-4c4b-b3cd-0828117d5ad0"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Ön lehim maskesi açıklığı, farklı ağlara sahip ögeleri köprüler",
+            "items": [
+                {
+                    "description": "PB7 için [I2C_SDA_PB7] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 29.75
+                    },
+                    "uuid": "91a9123f-b923-4dfe-9b72-b995154de258"
+                },
+                {
+                    "description": "PB6 için [I2C_SCL_PB6] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 29.25
+                    },
+                    "uuid": "0498ca7b-ca70-4d71-b915-05028b50ccfb"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Ön lehim maskesi açıklığı, farklı ağlara sahip ögeleri köprüler",
+            "items": [
+                {
+                    "description": "PA2 için [ADC_TEMP_PA2] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 45.25,
+                        "y": 24.5
+                    },
+                    "uuid": "96ccbed0-30f3-47e4-8c3d-439438b6aa25"
+                },
+                {
+                    "description": "PA3 için [ADC_SPARE_PA3] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 45.75,
+                        "y": 24.5
+                    },
+                    "uuid": "ec009f5e-31e9-4521-9ee6-4660a0a31e0b"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Ön lehim maskesi açıklığı, farklı ağlara sahip ögeleri köprüler",
+            "items": [
+                {
+                    "description": "6 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 28.25
+                    },
+                    "uuid": "f80df1e6-be11-45a3-9e34-c03307249c4b"
+                },
+                {
+                    "description": "5 için [I2C_SCL_PB6] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 28.75
+                    },
+                    "uuid": "4f4f00a7-d75e-412a-8d75-3c1574573a51"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Ön lehim maskesi açıklığı, farklı ağlara sahip ögeleri köprüler",
+            "items": [
+                {
+                    "description": "PA10 için [UART1_RX_PA10] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 43.25,
+                        "y": 31.5
+                    },
+                    "uuid": "1709a13d-37e2-4686-81a4-c963d5b968ed"
+                },
+                {
+                    "description": "16 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 42.75,
+                        "y": 31.5
+                    },
+                    "uuid": "0cb2ed20-395d-4a94-9143-0c13c44a71fd"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Ön lehim maskesi açıklığı, farklı ağlara sahip ögeleri köprüler",
+            "items": [
+                {
+                    "description": "30 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 27.75
+                    },
+                    "uuid": "586445b9-9579-41be-81eb-117e124a5cdd"
+                },
+                {
+                    "description": "PB2 için [STATUS_LED_PB2] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 28.25
+                    },
+                    "uuid": "53973f96-0f50-4664-a9c2-5f7060895391"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Ön lehim maskesi açıklığı, farklı ağlara sahip ögeleri köprüler",
+            "items": [
+                {
+                    "description": "PB7 için [I2C_SDA_PB7] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 29.75
+                    },
+                    "uuid": "91a9123f-b923-4dfe-9b72-b995154de258"
+                },
+                {
+                    "description": "2 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 40.5,
+                        "y": 30.25
+                    },
+                    "uuid": "22970395-775d-49d1-a8b9-7a55b0187995"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Ön lehim maskesi açıklığı, farklı ağlara sahip ögeleri köprüler",
+            "items": [
+                {
+                    "description": "PA3 için [ADC_SPARE_PA3] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 45.75,
+                        "y": 24.5
+                    },
+                    "uuid": "ec009f5e-31e9-4521-9ee6-4660a0a31e0b"
+                },
+                {
+                    "description": "PA4 için [DAC_OUT_PA4] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 46.25,
+                        "y": 24.5
+                    },
+                    "uuid": "a680468b-1671-4bc0-ac4f-9404b943de09"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Ön lehim maskesi açıklığı, farklı ağlara sahip ögeleri köprüler",
+            "items": [
+                {
+                    "description": "VDD için [+3V3_D] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 41.25,
+                        "y": 24.5
+                    },
+                    "uuid": "4ee9a9cd-73e3-40ff-886d-f7afb5301499"
+                },
+                {
+                    "description": "PC0 için [SW_ZERO_PC0] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 41.75,
+                        "y": 24.5
+                    },
+                    "uuid": "3b363619-a886-4afd-888f-27634ea442d4"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Ön lehim maskesi açıklığı, farklı ağlara sahip ögeleri köprüler",
+            "items": [
+                {
+                    "description": "34 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 29.75
+                    },
+                    "uuid": "7f85ddfc-b41c-438a-9244-6085ac1c5b8d"
+                },
+                {
+                    "description": "PB0 için [ALARM_N_PB0] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 29.25
+                    },
+                    "uuid": "3293ef4d-0922-4691-b42d-2bbeda5b0a5c"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Ön lehim maskesi açıklığı, farklı ağlara sahip ögeleri köprüler",
+            "items": [
+                {
+                    "description": "PC0 için [SW_ZERO_PC0] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 41.75,
+                        "y": 24.5
+                    },
+                    "uuid": "3b363619-a886-4afd-888f-27634ea442d4"
+                },
+                {
+                    "description": "PC1 için [SW_SPAN_PC1] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 42.25,
+                        "y": 24.5
+                    },
+                    "uuid": "2675a93d-9b5d-488b-8d6f-6bf6986f8af3"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Ön lehim maskesi açıklığı, farklı ağlara sahip ögeleri köprüler",
+            "items": [
+                {
+                    "description": "PA0 için [ADC_REF_PA0] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 44.25,
+                        "y": 24.5
+                    },
+                    "uuid": "922b6e99-9784-4513-b653-569c277afc18"
+                },
+                {
+                    "description": "PA1 için [ADC_MEAS_PA1] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 44.75,
+                        "y": 24.5
+                    },
+                    "uuid": "6cc2c3a0-eb08-4686-b2b6-8a88b5ba0831"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Ön lehim maskesi açıklığı, farklı ağlara sahip ögeleri köprüler",
+            "items": [
+                {
+                    "description": "PA4 için [DAC_OUT_PA4] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 46.25,
+                        "y": 24.5
+                    },
+                    "uuid": "a680468b-1671-4bc0-ac4f-9404b943de09"
+                },
+                {
+                    "description": "37 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 46.75,
+                        "y": 24.5
+                    },
+                    "uuid": "d895fc15-a80d-4f9d-96ad-0750043625da"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Ön lehim maskesi açıklığı, farklı ağlara sahip ögeleri köprüler",
+            "items": [
+                {
+                    "description": "PA13 için [SWDIO] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 41.75,
+                        "y": 31.5
+                    },
+                    "uuid": "b81310dd-9072-4e4c-9ccb-4a61243d57cc"
+                },
+                {
+                    "description": "PA14 için [SWCLK] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 41.25,
+                        "y": 31.5
+                    },
+                    "uuid": "65504483-6b73-49c2-8f66-d7d2337a042a"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Ön lehim maskesi açıklığı, farklı ağlara sahip ögeleri köprüler",
+            "items": [
+                {
+                    "description": "PA0 için [ADC_REF_PA0] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 44.25,
+                        "y": 24.5
+                    },
+                    "uuid": "922b6e99-9784-4513-b653-569c277afc18"
+                },
+                {
+                    "description": "NRST için [NRST] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 43.75,
+                        "y": 24.5
+                    },
+                    "uuid": "1510da80-2844-4b2d-ac3e-ced351601002"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Ön lehim maskesi açıklığı, farklı ağlara sahip ögeleri köprüler",
+            "items": [
+                {
+                    "description": "15 için [GND] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 42.25,
+                        "y": 31.5
+                    },
+                    "uuid": "a0b58312-b0e4-4d00-8de1-b4006691b83a"
+                },
+                {
+                    "description": "PA13 için [SWDIO] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 41.75,
+                        "y": 31.5
+                    },
+                    "uuid": "b81310dd-9072-4e4c-9ccb-4a61243d57cc"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Ön lehim maskesi açıklığı, farklı ağlara sahip ögeleri köprüler",
+            "items": [
+                {
+                    "description": "PC1 için [SW_SPAN_PC1] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 42.25,
+                        "y": 24.5
+                    },
+                    "uuid": "2675a93d-9b5d-488b-8d6f-6bf6986f8af3"
+                },
+                {
+                    "description": "PC2 için [SW_PARAM_PC2] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 42.75,
+                        "y": 24.5
+                    },
+                    "uuid": "17bf85b4-521f-485e-9208-4c5bb7d2ec30"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Ön lehim maskesi açıklığı, farklı ağlara sahip ögeleri köprüler",
+            "items": [
+                {
+                    "description": "PC2 için [SW_PARAM_PC2] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 42.75,
+                        "y": 24.5
+                    },
+                    "uuid": "17bf85b4-521f-485e-9208-4c5bb7d2ec30"
+                },
+                {
+                    "description": "PF0 için [OSC_IN] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 43.25,
+                        "y": 24.5
+                    },
+                    "uuid": "6e181471-13cd-444b-b720-687ce26e0ccc"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Ön lehim maskesi açıklığı, farklı ağlara sahip ögeleri köprüler",
+            "items": [
+                {
+                    "description": "PB0 için [ALARM_N_PB0] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 29.25
+                    },
+                    "uuid": "3293ef4d-0922-4691-b42d-2bbeda5b0a5c"
+                },
+                {
+                    "description": "PB1 için [MOD_EN_PB1] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 28.75
+                    },
+                    "uuid": "e0178d56-f251-42bf-87a0-ebcf028b7079"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Ön lehim maskesi açıklığı, farklı ağlara sahip ögeleri köprüler",
+            "items": [
+                {
+                    "description": "PB1 için [MOD_EN_PB1] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 28.75
+                    },
+                    "uuid": "e0178d56-f251-42bf-87a0-ebcf028b7079"
+                },
+                {
+                    "description": "PB2 için [STATUS_LED_PB2] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 47.5,
+                        "y": 28.25
+                    },
+                    "uuid": "53973f96-0f50-4664-a9c2-5f7060895391"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Ön lehim maskesi açıklığı, farklı ağlara sahip ögeleri köprüler",
+            "items": [
+                {
+                    "description": "PF0 için [OSC_IN] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 43.25,
+                        "y": 24.5
+                    },
+                    "uuid": "6e181471-13cd-444b-b720-687ce26e0ccc"
+                },
+                {
+                    "description": "NRST için [NRST] U1 ayak F.Cu",
+                    "pos": {
+                        "x": 43.75,
+                        "y": 24.5
+                    },
+                    "uuid": "1510da80-2844-4b2d-ac3e-ced351601002"
+                }
+            ],
+            "severity": "error",
+            "type": "solder_mask_bridge"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Bölüm Edge.Cuts üzerinde",
+                    "pos": {
+                        "x": 0.0,
+                        "y": 60.0
+                    },
+                    "uuid": "ce1b73be-a31f-47c9-9a94-7719eede0b5f"
+                },
+                {
+                    "description": "ANALOG üzerinde Baskı Devre metni 'F.Silkscreen'",
+                    "pos": {
+                        "x": 2.0,
+                        "y": 1.5
+                    },
+                    "uuid": "edef5ecf-b876-4f1e-a37e-da1d05517fd5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Capacitor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi C1",
+                    "pos": {
+                        "x": 23.0,
+                        "y": 6.0
+                    },
+                    "uuid": "34d03182-dc46-4df7-9eaa-a797cc8f9887"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Capacitor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi C10",
+                    "pos": {
+                        "x": 46.0,
+                        "y": 20.0
+                    },
+                    "uuid": "22e450c8-3809-4742-8d54-b6f9a476b5ba"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Capacitor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi C11",
+                    "pos": {
+                        "x": 37.0,
+                        "y": 36.0
+                    },
+                    "uuid": "b8d83803-42c8-4a1d-b19c-adab780a06e3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Capacitor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi C12",
+                    "pos": {
+                        "x": 40.0,
+                        "y": 36.0
+                    },
+                    "uuid": "0427bfbd-11cb-4e56-a94d-bcd61ac7b55e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Capacitor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi C13",
+                    "pos": {
+                        "x": 38.0,
+                        "y": 8.0
+                    },
+                    "uuid": "c4d474e9-35e5-4b2d-88e4-ad513bb3bd3a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Capacitor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi C14",
+                    "pos": {
+                        "x": 50.0,
+                        "y": 8.0
+                    },
+                    "uuid": "d4c1ff51-b31a-465f-9a3f-6dcf4858a596"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Capacitor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi C2",
+                    "pos": {
+                        "x": 23.0,
+                        "y": 9.0
+                    },
+                    "uuid": "a387c5c2-5b13-43d1-a1a2-57e6be8b25b3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Capacitor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi C3",
+                    "pos": {
+                        "x": 23.0,
+                        "y": 12.0
+                    },
+                    "uuid": "0e7dd314-fd95-4a71-accd-076e9e02f4ac"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Capacitor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi C4",
+                    "pos": {
+                        "x": 23.0,
+                        "y": 15.0
+                    },
+                    "uuid": "79683369-4308-4a9b-9a48-26dfc879c9ae"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Capacitor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi C5",
+                    "pos": {
+                        "x": 28.0,
+                        "y": 22.0
+                    },
+                    "uuid": "95ac21a3-dd3d-4fd6-b72f-da9dd5b0478d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Capacitor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi C6",
+                    "pos": {
+                        "x": 28.0,
+                        "y": 34.0
+                    },
+                    "uuid": "80d42334-5594-44a6-a582-12e4c28633aa"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Capacitor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi C7",
+                    "pos": {
+                        "x": 37.0,
+                        "y": 20.0
+                    },
+                    "uuid": "64780664-01fe-411c-b49f-43896e52abd0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Capacitor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi C8",
+                    "pos": {
+                        "x": 40.0,
+                        "y": 20.0
+                    },
+                    "uuid": "7199c17f-b02c-4de2-8661-851f5b86f891"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Capacitor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi C9",
+                    "pos": {
+                        "x": 43.0,
+                        "y": 20.0
+                    },
+                    "uuid": "493cba25-ad68-4449-a0b5-83a4308d1ddb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Capacitor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi Cf1",
+                    "pos": {
+                        "x": 10.0,
+                        "y": 26.0
+                    },
+                    "uuid": "56b0c7ac-0019-46c6-accb-ae5f44d4b144"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Capacitor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi Cf2",
+                    "pos": {
+                        "x": 10.0,
+                        "y": 38.0
+                    },
+                    "uuid": "e5271a77-cf5d-4dc4-b2d3-e2414b4c615e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Diode_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi D1",
+                    "pos": {
+                        "x": 10.0,
+                        "y": 5.0
+                    },
+                    "uuid": "e31a23e5-c95d-47d9-b7b9-d2a50f5b76d6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Package_TO_SOT_THT' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi D2",
+                    "pos": {
+                        "x": 8.0,
+                        "y": 44.0
+                    },
+                    "uuid": "59784f33-d819-4b78-9363-beb0c791a372"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Package_TO_SOT_THT' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi D3",
+                    "pos": {
+                        "x": 8.0,
+                        "y": 52.0
+                    },
+                    "uuid": "0c33f2ff-139c-43b6-877e-979385878f59"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Display_OLED' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi DSP1",
+                    "pos": {
+                        "x": 66.0,
+                        "y": 30.0
+                    },
+                    "uuid": "0ee88a9c-5230-4cd5-82ac-1dd60a881b47"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Fuse' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi F1",
+                    "pos": {
+                        "x": 10.0,
+                        "y": 9.0
+                    },
+                    "uuid": "2907297c-d751-43d9-a3b9-67d84fa5425a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Connector_Molex' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi J1",
+                    "pos": {
+                        "x": 3.0,
+                        "y": 30.0
+                    },
+                    "uuid": "541547d9-2eba-447c-ae32-7ab631d69fd4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Connector_IDC' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi J2",
+                    "pos": {
+                        "x": 70.0,
+                        "y": 10.0
+                    },
+                    "uuid": "1fc8a2ac-5e37-4579-b552-edd05d54c9fe"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Connector_PinHeader_2.54mm' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi J3",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 50.0
+                    },
+                    "uuid": "3ea52b3f-844e-4c5c-bd3c-719d1f9ec50a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Inductor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi L1",
+                    "pos": {
+                        "x": 10.0,
+                        "y": 13.0
+                    },
+                    "uuid": "7916f5de-5659-4492-9b00-dd5c3cb71fef"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Package_TO_SOT_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi Q1",
+                    "pos": {
+                        "x": 56.0,
+                        "y": 36.0
+                    },
+                    "uuid": "e32500f8-f3ab-428d-93da-33a2bc9fd476"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Resistor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi R1",
+                    "pos": {
+                        "x": 22.0,
+                        "y": 22.0
+                    },
+                    "uuid": "6e119c7c-d9db-4b1f-aee9-cb743aa96b09"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Resistor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi R10",
+                    "pos": {
+                        "x": 56.0,
+                        "y": 42.0
+                    },
+                    "uuid": "ea8753e6-cafa-4dc3-9a56-256cd8c6b69d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Resistor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi R11",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 42.0
+                    },
+                    "uuid": "3368a30d-0c9b-4278-ae25-ea5e106bf6cd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Resistor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi R12",
+                    "pos": {
+                        "x": 52.0,
+                        "y": 36.0
+                    },
+                    "uuid": "78d1ec68-aeca-490b-9515-2d9aa207855e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Resistor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi R13",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 36.0
+                    },
+                    "uuid": "db497d07-ac38-499e-ab77-df024bcb9c6e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Resistor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi R2",
+                    "pos": {
+                        "x": 22.0,
+                        "y": 34.0
+                    },
+                    "uuid": "47047b7a-4a1c-4970-baa3-9e7c1dc11669"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Resistor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi R3",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 8.0
+                    },
+                    "uuid": "4ab2ef1f-acf6-4630-a2d6-534fca6dcca6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Resistor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi R4",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 5.0
+                    },
+                    "uuid": "f9593df4-56de-4def-8ed3-e65d90eefd6d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Resistor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi R5",
+                    "pos": {
+                        "x": 56.0,
+                        "y": 22.0
+                    },
+                    "uuid": "009889a9-3afc-4ad9-b7f1-373a5a51b722"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Resistor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi R6",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 22.0
+                    },
+                    "uuid": "fe26f6fd-f1ea-461b-ae80-03aa7ec9168c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Resistor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi R7",
+                    "pos": {
+                        "x": 56.0,
+                        "y": 26.0
+                    },
+                    "uuid": "27632095-a4fd-46c3-a5c9-6d672c10422d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Resistor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi R8",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 26.0
+                    },
+                    "uuid": "6162b663-b066-44a9-b1fd-8bce9ee91de6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Resistor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi R9",
+                    "pos": {
+                        "x": 18.0,
+                        "y": 50.0
+                    },
+                    "uuid": "72e7c3c0-970a-499a-aa80-e1c2489055c5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Resistor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi Rf1",
+                    "pos": {
+                        "x": 10.0,
+                        "y": 22.0
+                    },
+                    "uuid": "ee3714ae-dc60-4b5f-9036-8bd757e13ef7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Resistor_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi Rf2",
+                    "pos": {
+                        "x": 10.0,
+                        "y": 34.0
+                    },
+                    "uuid": "f6a73d9c-58a0-457f-b64b-4f5fb1f8e39a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Button_Switch_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi SW1",
+                    "pos": {
+                        "x": 38.0,
+                        "y": 54.0
+                    },
+                    "uuid": "b2a06817-587d-4599-99fd-a1e7d0e0cf74"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Button_Switch_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi SW2",
+                    "pos": {
+                        "x": 44.0,
+                        "y": 54.0
+                    },
+                    "uuid": "6e470be3-50ee-43fd-a95f-08c8be5d35a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Button_Switch_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi SW3",
+                    "pos": {
+                        "x": 50.0,
+                        "y": 54.0
+                    },
+                    "uuid": "5af5a5fe-94fc-4934-84a5-673d1bdc81b9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Package_DFN_QFN' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi U1",
+                    "pos": {
+                        "x": 44.0,
+                        "y": 28.0
+                    },
+                    "uuid": "5a197aad-81b7-4843-ba1c-746868a9304b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Package_SO' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi U2",
+                    "pos": {
+                        "x": 16.0,
+                        "y": 28.0
+                    },
+                    "uuid": "413a1a1c-e31d-4969-a61c-4dbfb51afa7a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Package_TO_SOT_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi U3",
+                    "pos": {
+                        "x": 18.0,
+                        "y": 6.0
+                    },
+                    "uuid": "fc6e5d4f-78b7-4f58-92dc-9ad6b9ff0ee7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Package_TO_SOT_SMD' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi U4",
+                    "pos": {
+                        "x": 18.0,
+                        "y": 12.0
+                    },
+                    "uuid": "5001d345-fa97-46df-ab5c-ede72510f930"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Package_SO' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi U5",
+                    "pos": {
+                        "x": 24.0,
+                        "y": 50.0
+                    },
+                    "uuid": "b52a516d-0ec5-43d6-921c-0e2e470ea678"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Mevcut yapılandırma 'Crystal' ayak izi kütüphanesini içermiyor",
+            "items": [
+                {
+                    "description": "Ayak İzi X1",
+                    "pos": {
+                        "x": 44.0,
+                        "y": 8.0
+                    },
+                    "uuid": "5a62d60b-fdf7-4aa3-b33a-302da6002527"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_issues"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "J1 referans alanı",
+                    "pos": {
+                        "x": 1.0,
+                        "y": 30.0
+                    },
+                    "uuid": "f53f915d-c80a-49d4-8948-1f83fa6a6704"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "J2 referans alanı",
+                    "pos": {
+                        "x": 68.0,
+                        "y": 10.0
+                    },
+                    "uuid": "c75d8422-2079-40cc-83e5-2819d7842fd0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "J3 referans alanı",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 48.0
+                    },
+                    "uuid": "44eafb84-36ff-4e29-a606-9bb202985244"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Q1 referans alanı",
+                    "pos": {
+                        "x": 56.0,
+                        "y": 34.0
+                    },
+                    "uuid": "3a9a8d27-4fd5-4b7f-a3c0-a25cf515a168"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "U3 referans alanı",
+                    "pos": {
+                        "x": 18.0,
+                        "y": 4.0
+                    },
+                    "uuid": "03228b58-bf81-4f17-9358-3a769cd5e34a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "U4 referans alanı",
+                    "pos": {
+                        "x": 18.0,
+                        "y": 10.0
+                    },
+                    "uuid": "56c26e62-0884-4b19-bb5d-a009f46bffd6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

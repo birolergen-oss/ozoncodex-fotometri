@@ -1,0 +1,8 @@
+Parametre,Değer,Birim,Not
+Rf başlangıç,10,Mohm,EVT başlangıç; 1M/100M seçenekleri bırakılmalı
+Cf başlangıç,10,pF,C0G; 22/47 pF opsiyon
+ADC seri direnç,1,kohm,TIA çıkışı ile ADC arasında
+ADC filtre kapasitörü,100,nF,AGND’ye; fc yaklaşık 1.6 kHz
+ADC full scale,4095,count,12-bit
+ADC Vref,3.3,V,VDDA stabilitesi kritik
+Fotodiyot terminal kapasitansı,~6,pF,S12742-254 tipik bilgi; datasheet ile doğrulanmalı

@@ -1,0 +1,9 @@
+Ref,Category,Required check,Status,Owner,Note
+U2,Opamp,MPN footprint pinout TI datasheet uyumu,PENDING,HW,OPA2188AIDR SOIC-8 dogrulanacak
+D1/D2,Photodiode,Hamamatsu S12742-254 mekanik ve pinout,PENDING,HW,TO-5 soket/footprint dogrulanacak
+J1,Connector,Pinout cable harness uyumu,PENDING,HW/MECH,Ana kart ile eslesecek
+LDO_A,Power,Analog LDO noise and current margin,PENDING,HW,LT3042 veya muadil
+TVS/ESD,Protection,Reverse/ESD/surge secimi,PENDING,HW,Saha ortamina gore secilecek
+Rf/Cf,TIA,Deger opsiyonlari ve tolerans,PENDING,HW,10M/100M ve 10p/47p opsiyon
+Quartz,Optics,UV 254 nm transmission certificate,PENDING,MECH,UV grade fused silica
+O-ring,Sealing,PTFE/Kalrez ozone compatibility,PENDING,MECH,Viton sadece kisa sureli

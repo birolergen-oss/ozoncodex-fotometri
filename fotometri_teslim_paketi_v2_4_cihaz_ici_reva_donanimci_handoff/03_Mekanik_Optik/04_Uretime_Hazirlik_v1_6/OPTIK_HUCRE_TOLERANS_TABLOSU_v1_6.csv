@@ -1,0 +1,8 @@
+Parametre,Hedef,Tolerans,Not
+Optik yol uzunlugu L,10.00 cm,+/-0.10 cm,Kalibrasyonla final duzeltme mumkun
+Quartz pencere capi,12.0 mm,+0.0/-0.1 mm,Secilen pencereye gore final
+Quartz pencere kalinligi,2.0 mm,+/-0.1 mm,UV grade fused silica
+O-ring kanal genisligi,TBD,TBD,Secilen O-ring standardina gore
+Gaz portu,1/8 inch veya 1/4 inch,TBD,Swagelok/SS fitting ile uyumlu
+Dedektor merkezleme,TBD,+/-0.25 mm,Optik fikstur ile dogrulanmali
+Beamsplitter acisi,TBD,+/-1 derece,Optik tasarima gore final

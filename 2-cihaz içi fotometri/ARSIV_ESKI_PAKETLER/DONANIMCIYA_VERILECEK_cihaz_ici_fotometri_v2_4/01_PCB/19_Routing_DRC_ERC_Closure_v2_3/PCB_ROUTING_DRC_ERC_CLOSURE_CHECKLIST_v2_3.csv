@@ -1,0 +1,9 @@
+ID,Baslik,Sahip,Durum,Kapanis_Kriteri
+PCB-001,Unassigned pad/net sorunlarini kapat,PCB tasarimci,OPEN,Unassigned pad listesi sifir olmalidir
+PCB-002,ERC temizligi,PCB tasarimci,OPEN,Critical ERC error yok
+PCB-003,DRC temizligi,PCB tasarimci,OPEN,Critical DRC error yok
+PCB-004,Gercek routing,PCB tasarimci,OPEN,Track/via/plane tamamlanmis olmalidir
+PCB-005,Analog ground ve guard ring,PCB tasarimci,OPEN,Fotodiyot/ADC bolgesi korunmus olmalidir
+PCB-006,HV/guc bolgesinden ayrim,PCB tasarimci,OPEN,Analog bolge minimum 80 mm tercihli uzaklikta olmalidir
+PCB-007,Gerber/drill cikti,PCB tasarimci,OPEN,Guncel uretim ciktilari uretilmelidir
+PCB-008,BOM/pick-place guncelleme,PCB tasarimci,OPEN,Guncel dosyalar teslim edilmeli

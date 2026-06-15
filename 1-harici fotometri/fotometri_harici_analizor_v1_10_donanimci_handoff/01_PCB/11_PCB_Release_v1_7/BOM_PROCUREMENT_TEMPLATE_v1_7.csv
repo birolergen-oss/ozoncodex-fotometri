@@ -1,0 +1,3 @@
+Item,RefDes,Qty,Value,MPN,Manufacturer,Supplier,Supplier_PN,Footprint,Alt_MPN,Risk,Status
+1,U2,1,Dual zero-drift opamp,OPA2188AIDR,Texas Instruments,,,SOIC-8,,Footprint must match,TODO
+2,D1,1,254 nm photodiode,S12742-254,Hamamatsu,,,TO-5/custom,,Optical handling,TODO

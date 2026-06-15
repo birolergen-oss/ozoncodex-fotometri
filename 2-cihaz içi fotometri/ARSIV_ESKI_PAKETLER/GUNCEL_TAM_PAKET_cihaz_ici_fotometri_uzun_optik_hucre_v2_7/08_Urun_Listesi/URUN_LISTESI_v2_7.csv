@@ -1,0 +1,7 @@
+﻿Urun_Kodu,Urun_Adi,Versiyon,Aciklama,Durum
+CIHAZ_ICI_FOTOMETRI_REV_B,Cihaz ici UV fotometri modulu,v2.7,Ayrik uzun mekanik hucre + ayrik kontrol PCB,ANA URUN
+OPTIK_HUCRE_0P6MM,0.6 mm aktif yollu optik hucre,v2.7,250-350 mm fiziksel govde icinde 0.6 mm cuvette gap,ANA MEKANIK
+PREAMP_TIA_KARTI,Hucre ucu TIA/preamp karti,v2.7,Fotodiyot akimini hucreye yakin noktada dusuk gurultuyle olcer,TERCIH EDILEN MIMARI
+KONTROL_PCB,Kontrol/olcum PCB,v2.7,ADC MCU guc haberlesme sensor ve interlock arayuzleri,TASARLANACAK
+KABLO_SETI,Ekranli hucre-ana PCB kablo seti,v2.7,Fotodiyot/preamp ve sensor baglantilari,TASARLANACAK
+TEST_SHIM_SETI,0.4/0.6/0.8/1.0 mm shim seti,v2.7,Optik yol dogrulama ve doyum siniri testleri,TEST EKIPMANI

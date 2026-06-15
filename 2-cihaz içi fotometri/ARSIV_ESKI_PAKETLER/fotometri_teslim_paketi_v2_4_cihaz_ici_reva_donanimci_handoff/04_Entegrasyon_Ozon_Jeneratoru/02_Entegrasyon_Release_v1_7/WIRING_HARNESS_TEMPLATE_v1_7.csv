@@ -1,0 +1,5 @@
+Kablo,Kaynak,Hedef,Sinyal,Renk,Kesit,Konnektor,Not
+H1,Jenerator PSU +12V,Fotometri J1-1,+12V,Kirmizi,0.5 mm2,,Sigorta sonrasi
+H2,Jenerator GND,Fotometri J1-2,GND,Siyah,0.5 mm2,,Tek nokta GND
+H3,Fotometri UART/RS485,Ana kart haberlesme,TX/RX veya A/B,,0.22 mm2 twisted,,EMI icin burulmali
+H4,Alarm cikisi,Ana kart inhibit/alarm,Digital out,,0.22 mm2,,Fail-safe mantik dogrulanacak

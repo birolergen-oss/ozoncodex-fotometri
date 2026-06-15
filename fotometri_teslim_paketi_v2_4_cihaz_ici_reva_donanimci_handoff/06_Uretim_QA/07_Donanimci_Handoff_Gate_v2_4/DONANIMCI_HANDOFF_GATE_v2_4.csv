@@ -1,0 +1,13 @@
+gate,alan,kontrol,durum,bloklayici,evidence
+1,Sistem,Cihaz ici Rev-A kapsam notu var,PASS,No,00_Dokumantasyon/v2_3_Cihaz_Ici_RevA/V2_3_CIHAZ_ICI_REVA_KARAR_NOTU.md
+2,Teslim,Donanimci teslim notu var,PASS,No,00_Dokumantasyon/v2_4_Donanimci_Handoff/CIHAZ_ICI_REVA_DONANIMCI_TESLIM_NOTU_v2_4.md
+3,Teslim,Ekip bazli is emri var,PASS,No,00_Dokumantasyon/v2_4_Donanimci_Handoff/EKIP_BAZLI_IS_EMRI_v2_4.csv
+4,PCB,Net atanmis routing draft var,PASS,No,01_PCB/18_Routing_Draft_v2_2/fotometri_254nm_v2_2_net_assigned_routing_draft.kicad_pcb
+5,PCB,Unassigned pad listesi var,PASS,No,01_PCB/18_Routing_Draft_v2_2/UNASSIGNED_PADS_v2_2.csv
+6,PCB,Routing DRC ERC kapanis plani var,PASS,No,01_PCB/19_Routing_DRC_ERC_Closure_v2_3/PCB_ROUTING_DRC_ERC_CLOSURE_PLAN_v2_3.md
+7,Mekanik,Cihaz ici olcu referansi var,PASS,No,03_Mekanik_Optik/10_Cihaz_Ici_RevA/CIHAZ_ICI_OLCU_REFERANSI_REVA.md
+8,Mekanik,Bracket hortum egzoz brief var,PASS,No,03_Mekanik_Optik/10_Cihaz_Ici_RevA/BRACKET_HORTUM_EGZOZ_YERLESIM_REVA.md
+9,QA,Acil aksiyon listesi var,PASS,No,08_Eksik_Kalan_Aksiyonlar/v2_3_Cihaz_Ici_RevA/ACIL_AKSIYON_LISTESI_v2_3.csv
+10,PCB uretici,Gercek routing tamamlandi,OPEN,Yes,PCB tasarimci kapanis isi
+11,PCB uretici,Gerber drill BOM PnP guncel,OPEN,Yes,PCB tasarimci kapanis isi
+

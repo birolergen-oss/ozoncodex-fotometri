@@ -1,0 +1,162 @@
+﻿{
+  "+12V_IN": [
+    "J_MAIN.1"
+  ],
+  "+12V_VALF": [
+    "J_MAIN.1"
+  ],
+  "+5V": [
+    "U_LDO5.OUT"
+  ],
+  "+3V3_D": [
+    "U_LDO33D.OUT"
+  ],
+  "+3V3_A": [
+    "U_LDO33A.OUT",
+    "J_PREAMP.4"
+  ],
+  "GND": [
+    "J_MAIN.2"
+  ],
+  "GNDA": [
+    "J_PREAMP.3"
+  ],
+  "TIA_REF_OUT": [
+    "J_PREAMP.1",
+    "C_FILT_REF.1"
+  ],
+  "TIA_MEAS_OUT": [
+    "J_PREAMP.2",
+    "C_FILT_MEAS.1"
+  ],
+  "ADC_REF_PA0": [
+    "C_FILT_REF.2",
+    "U1.PA0"
+  ],
+  "ADC_MEAS_PA1": [
+    "C_FILT_MEAS.2",
+    "U1.PA1"
+  ],
+  "UV_EN": [
+    "U1.PB1",
+    "Q_UV.G"
+  ],
+  "UV_PWM": [
+    "U1.PA8",
+    "U_UVDRV.PWM"
+  ],
+  "UV_FAULT": [
+    "U1.PB2",
+    "U_UVDRV.FAULT"
+  ],
+  "UV_LED_OUT": [
+    "U_UVDRV.OUT",
+    "J_UVCABLE.1"
+  ],
+  "PRESSURE_SDA": [
+    "U1.PB7",
+    "U_BMP390.SDA"
+  ],
+  "PRESSURE_SCL": [
+    "U1.PB6",
+    "U_BMP390.SCL"
+  ],
+  "TEMP_C": [
+    "U_BMP390.TEMP_INT"
+  ],
+  "FLOW_OK": [
+    "U1.PC0",
+    "J_SENSOR.1"
+  ],
+  "FLOW_ANALOG": [
+    "U1.PA2",
+    "J_SENSOR.2"
+  ],
+  "SWDIO": [
+    "U1.PA13",
+    "J_SWD.2"
+  ],
+  "SWCLK": [
+    "U1.PA14",
+    "J_SWD.4"
+  ],
+  "OLED_SDA": [
+    "U1.PB7"
+  ],
+  "OLED_SCL": [
+    "U1.PB6"
+  ],
+  "SW_ZERO": [
+    "U1.PC1",
+    "SW1.1"
+  ],
+  "SW_SPAN": [
+    "U1.PC2",
+    "SW2.1"
+  ],
+  "SW_PARAM": [
+    "U1.PC3",
+    "SW3.1"
+  ],
+  "DAC_OUT": [
+    "U1.PA4",
+    "J_MAIN.5"
+  ],
+  "ALARM_N": [
+    "U1.PB0",
+    "J_MAIN.6"
+  ],
+  "UART_TX": [
+    "U1.PA9",
+    "J_COMM.1"
+  ],
+  "UART_RX": [
+    "U1.PA10",
+    "J_COMM.2"
+  ],
+  "RS485_A": [
+    "U_RS485.A",
+    "J_COMM.3"
+  ],
+  "RS485_B": [
+    "U_RS485.B",
+    "J_COMM.4"
+  ],
+  "CAN_H": [
+    "U_CAN.H",
+    "J_COMM.5"
+  ],
+  "CAN_L": [
+    "U_CAN.L",
+    "J_COMM.6"
+  ],
+  "V_SAMPLE": [
+    "U1.PC4",
+    "Q_VSAMPLE.G"
+  ],
+  "V_ZERO": [
+    "U1.PC5",
+    "Q_VZERO.G"
+  ],
+  "V_PURGE": [
+    "U1.PC6",
+    "Q_VPURGE.G"
+  ],
+  "DESTRUCTOR_OK": [
+    "U1.PC7",
+    "J_SAFETY.1"
+  ],
+  "VALF_SAMPLE_OUT": [
+    "Q_VSAMPLE.D",
+    "J_VALF.1"
+  ],
+  "VALF_ZERO_OUT": [
+    "Q_VZERO.D",
+    "J_VALF.2"
+  ],
+  "VALF_PURGE_OUT": [
+    "Q_VPURGE.D",
+    "J_VALF.3"
+  ]
+}
+

@@ -1,0 +1,8 @@
+kicad-cli: NOT_FOUND
+kicad: NOT_FOUND
+freecadcmd: NOT_FOUND
+openscad: NOT_FOUND
+arm-none-eabi-gcc: NOT_FOUND
+STM32CubeIDE: NOT_FOUND
+gcc: /usr/bin/gcc
+cmake: /usr/bin/cmake

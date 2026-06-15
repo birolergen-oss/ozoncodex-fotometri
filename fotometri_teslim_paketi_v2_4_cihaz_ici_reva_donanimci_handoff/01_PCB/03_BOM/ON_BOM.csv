@@ -1,0 +1,16 @@
+RefDes,Adet,Deger/Parca,Paket,MPN/Alternatif,Not
+U1,1,STM32G431CBU6,UFQFPN-48,STM32G431CBU6,MCU
+U2,1,OPA2188 dual opamp,SOIC-8/SOT-23-5,OPA2188AID,2 kanal TIA
+PD1,1,Hamamatsu S12742-254,TO-5,S12742-254,Referans fotodiyot
+PD2,1,Hamamatsu S12742-254,TO-5,S12742-254,Ölçüm fotodiyot
+RFB1-RFB2,2,10 MOhm 0.1%,0603/0805,TBD,TIA geri besleme
+CFB1-CFB2,2,10 pF C0G,0603,TBD,TIA stabilite
+RADC1-RADC4,4,1 kOhm 1%,0603,TBD,ADC seri filtre
+CADC1-CADC4,4,100 nF X7R,0603,TBD,ADC filtre
+U3,1,LT3042 analog LDO,DFN/MSOP,LT3042,TIA analog besleme
+U4,1,AP2112K-3.3,SOT-23-5,AP2112K-3.3,Dijital 3V3
+D1,1,TVS diode,SMA/SMBJ,TBD,12V giriş koruması
+F1,1,Polyfuse 500mA,1206,TBD,Giriş koruması
+L1,1,Ferrite bead 600R@100MHz,0603,TBD,Analog/dijital izolasyon
+J1,1,8-pin kilitli konnektör,2.54mm/JST,TBD,Ana kart bağlantısı
+J2,1,Debug SWD,TagConnect/2x5,TBD,Programlama/debug

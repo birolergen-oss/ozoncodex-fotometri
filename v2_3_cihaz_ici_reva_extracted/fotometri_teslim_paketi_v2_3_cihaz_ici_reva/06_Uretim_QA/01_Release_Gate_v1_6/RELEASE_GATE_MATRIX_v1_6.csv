@@ -1,0 +1,13 @@
+Gate,Alan,Kriter,Kanıt Dosyası,Durum
+EVT Paket,Genel,Dokuman + firmware test + donanim notlari tamam,README/MANIFEST,Mevcut
+PCB Pilot,PCB,ERC/DRC 0 kritik hata,KiCad ERC/DRC raporu,Eksik
+PCB Pilot,PCB,Gerber/drill/pick-place uretilmis,Gerber klasoru,Eksik
+PCB Pilot,PCB,BOM/PnP/PCB referans eslesmesi %100,Referans kontrol raporu,Eksik
+Mekanik Pilot,Mekanik,STEP/DXF/PDF teknik resim tamam,Mekanik release klasoru,Eksik
+Firmware EVT,Firmware,STM32CubeIDE clean build,Build log,Eksik
+Firmware EVT,Firmware,Unit + host test PASS,Test log,Mevcut/kismi
+Sistem EVT,Entegrasyon,HV acikken ADC noise/drift testi PASS,EVT test raporu,Eksik
+Kalibrasyon EVT,Kalibrasyon,Zero/span proseduru dogrulanmis,Kalibrasyon logu,Eksik
+DVT,Sistem,8 saat drift ve sicaklik testi PASS,DVT raporu,Eksik
+PVT,Uretim,Test fiksturu ve seri no akisi dogrulanmis,PVT raporu,Eksik
+Seri Uretim,Kalite,FAI ve uretim kontrol listesi tamam,QA imza formu,Eksik

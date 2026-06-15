@@ -1,0 +1,2 @@
+serial_no,date,operator,temp_C,pressure_Pa,zero_adc_ref,zero_adc_meas,span_ref_ppm,measured_ppm_before,span_factor,k_lamp,result,notes
+FM-0001,2026-05-11,operator,20.0,101325,0,0,1.000,0.000,1.000,1.000,PASS,

@@ -1,0 +1,2 @@
+serial,fw_version,pcb_rev,test_name,timestamp,temp_C,pressure_Pa,adc_ref,adc_meas,vref_mV,vmeas_mV,absorbance,ppm,mg_m3,status,operator,note
+SN0001,1.7.0,EVT,zero_noise,,,,,,,,,,,,,

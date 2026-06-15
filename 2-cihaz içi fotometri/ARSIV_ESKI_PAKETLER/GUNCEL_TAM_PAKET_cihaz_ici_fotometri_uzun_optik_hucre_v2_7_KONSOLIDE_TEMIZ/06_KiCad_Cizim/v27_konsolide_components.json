@@ -1,0 +1,213 @@
+﻿{
+  "J_MAIN": {
+    "lib": "Connector:Conn_01x06_Pin",
+    "val": "i-mode_ana_kart",
+    "x": 10,
+    "y": 20,
+    "desc": "+12V,GND,+3V3,DAC_OUT,ALARM_N + spare"
+  },
+  "J_PREAMP": {
+    "lib": "Connector:Conn_01x05_Pin",
+    "val": "Preamp_kablo_5pin",
+    "x": 10,
+    "y": 60,
+    "desc": "TIA_REF_OUT,TIA_MEAS_OUT,GNDA,+3V3_A,SHIELD"
+  },
+  "J_UVCABLE": {
+    "lib": "Connector:Conn_01x02_Pin",
+    "val": "UV_kaynak_kablo",
+    "x": 10,
+    "y": 90,
+    "desc": "UV_LED_OUT, GND"
+  },
+  "J_VALF": {
+    "lib": "Connector:Conn_01x04_Pin",
+    "val": "Valf_kablo_demeti",
+    "x": 10,
+    "y": 110,
+    "desc": "V_SAMPLE,V_ZERO,V_PURGE,+12V_VALF"
+  },
+  "J_SENSOR": {
+    "lib": "Connector:Conn_01x04_Pin",
+    "val": "Sensor_konnektoru",
+    "x": 10,
+    "y": 140,
+    "desc": "FLOW_OK,FLOW_ANALOG,GND,+3V3"
+  },
+  "J_SAFETY": {
+    "lib": "Connector:Conn_01x02_Pin",
+    "val": "Destructor_interlock",
+    "x": 10,
+    "y": 165,
+    "desc": "DESTRUCTOR_OK, GND"
+  },
+  "J_COMM": {
+    "lib": "Connector:Conn_01x06_Pin",
+    "val": "Haberlesme_opsiyonel",
+    "x": 10,
+    "y": 185,
+    "desc": "UART_TX/RX,RS485_A/B,CAN_H/L"
+  },
+  "J_SWD": {
+    "lib": "Connector:Conn_01x04_Pin",
+    "val": "SWD_programlama",
+    "x": 10,
+    "y": 215,
+    "desc": "SWDIO,SWCLK,GND,+3V3"
+  },
+  "U_LDO5": {
+    "lib": "Regulator_Linear:AP2112K-5.0",
+    "val": "AP2112K-5.0",
+    "x": 50,
+    "y": 20,
+    "desc": "12V->5V, logic"
+  },
+  "U_LDO33D": {
+    "lib": "Regulator_Linear:AP2112K-3.3",
+    "val": "AP2112K-3.3",
+    "x": 50,
+    "y": 35,
+    "desc": "5V->3V3 dijital"
+  },
+  "U_LDO33A": {
+    "lib": "Regulator_Linear:LT3042",
+    "val": "LT3042",
+    "x": 50,
+    "y": 50,
+    "desc": "5V->3V3 analog, GNDA ile filtreli"
+  },
+  "C_FILT_REF": {
+    "lib": "Device:C",
+    "val": "100nF",
+    "x": 90,
+    "y": 60,
+    "desc": "TIA_REF_OUT ADC filtre"
+  },
+  "C_FILT_MEAS": {
+    "lib": "Device:C",
+    "val": "100nF",
+    "x": 90,
+    "y": 75,
+    "desc": "TIA_MEAS_OUT ADC filtre"
+  },
+  "U_UVDRV": {
+    "lib": "Driver_LED:Generic_LED_Driver",
+    "val": "UV_LED_CC_Driver",
+    "x": 90,
+    "y": 100,
+    "desc": "VLMU35CM s\u00fcr\u00fcc\u00fc, PWM/EN kontrol"
+  },
+  "Q_UV": {
+    "lib": "Transistor_FET:BSS138",
+    "val": "BSS138",
+    "x": 120,
+    "y": 100,
+    "desc": "UV_EN enable switch"
+  },
+  "U1": {
+    "lib": "MCU_ST_STM32G4:STM32G431CBUx",
+    "val": "STM32G431CBU6",
+    "x": 170,
+    "y": 80,
+    "desc": "Ana MCU \u2014 FreeRTOS"
+  },
+  "U_BMP390": {
+    "lib": "Sensor_Pressure:BMP390",
+    "val": "BMP390",
+    "x": 170,
+    "y": 130,
+    "desc": "Bas\u0131n\u00e7+s\u0131cakl\u0131k, I2C \u2014 REV-B-006 Gate B1"
+  },
+  "DSP1": {
+    "lib": "Display:SSD1306",
+    "val": "SSD1306_OLED",
+    "x": 220,
+    "y": 130,
+    "desc": "I2C OLED ekran"
+  },
+  "SW1": {
+    "lib": "Switch:SW_Push",
+    "val": "ZERO_CAL",
+    "x": 170,
+    "y": 160,
+    "desc": ""
+  },
+  "SW2": {
+    "lib": "Switch:SW_Push",
+    "val": "SPAN_CAL",
+    "x": 190,
+    "y": 160,
+    "desc": ""
+  },
+  "SW3": {
+    "lib": "Switch:SW_Push",
+    "val": "PARAM_MENU",
+    "x": 210,
+    "y": 160,
+    "desc": ""
+  },
+  "X1": {
+    "lib": "Device:Crystal",
+    "val": "8MHz",
+    "x": 170,
+    "y": 50,
+    "desc": "MCU clock"
+  },
+  "U_RS485": {
+    "lib": "Interface_UART:MAX485",
+    "val": "MAX485_opsiyonel",
+    "x": 260,
+    "y": 80,
+    "desc": "RS485 transceiver \u2014 opsiyonel footprint"
+  },
+  "U_CAN": {
+    "lib": "Interface_CAN_LIN:TCAN1042",
+    "val": "TCAN1042_opsiyonel",
+    "x": 260,
+    "y": 110,
+    "desc": "CAN transceiver \u2014 opsiyonel footprint"
+  },
+  "Q_VSAMPLE": {
+    "lib": "Transistor_FET:IRLZ44N",
+    "val": "IRLZ44N",
+    "x": 90,
+    "y": 200,
+    "desc": "V_SAMPLE valf s\u00fcr\u00fcc\u00fc"
+  },
+  "Q_VZERO": {
+    "lib": "Transistor_FET:IRLZ44N",
+    "val": "IRLZ44N",
+    "x": 130,
+    "y": 200,
+    "desc": "V_ZERO valf s\u00fcr\u00fcc\u00fc \u2014 auto-zero kritik"
+  },
+  "Q_VPURGE": {
+    "lib": "Transistor_FET:IRLZ44N",
+    "val": "IRLZ44N",
+    "x": 170,
+    "y": 200,
+    "desc": "V_PURGE valf s\u00fcr\u00fcc\u00fc"
+  },
+  "D_FB1": {
+    "lib": "Diode:1N5819",
+    "val": "1N5819",
+    "x": 90,
+    "y": 220,
+    "desc": "V_SAMPLE flyback"
+  },
+  "D_FB2": {
+    "lib": "Diode:1N5819",
+    "val": "1N5819",
+    "x": 130,
+    "y": 220,
+    "desc": "V_ZERO flyback"
+  },
+  "D_FB3": {
+    "lib": "Diode:1N5819",
+    "val": "1N5819",
+    "x": 170,
+    "y": 220,
+    "desc": "V_PURGE flyback"
+  }
+}
+
